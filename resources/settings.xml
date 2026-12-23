@@ -1,0 +1,1464 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<settings version="1">
+    <section id="plugin.video.tube_er">
+
+        <!-- Instance -->
+
+        <category id="instance" label="56005">
+            <group id="active_backend" label="56006">
+                <setting id="backend.type" type="string" label="56062" help="49931">
+                    <level>0</level>
+                    <default>tubehaus</default>
+                    <constraints><options>
+                        <option label="49933">tubehaus</option>
+                        <option label="49932">invidious</option>
+                    </options></constraints>
+                    <control type="list" format="string" />
+                </setting>
+            </group>
+            <group id="private_server" label="56007">
+                <setting id="selectInstance" type="action" label="56063" help="41112">
+                    <level>0</level>
+                    <data>RunScript($ID,selectInstance)</data>
+                    <control type="button" format="action" />
+                <dependencies><dependency type="enable" setting="backend.type" operator="is">invidious</dependency></dependencies>
+                </setting>
+                <setting id="instance.uri" type="string" label="41110" help="56064">
+                    <level>0</level>
+                    <default>http://192.168.200.100:53000</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                <dependencies><dependency type="enable" setting="backend.type" operator="is">invidious</dependency></dependencies>
+                </setting>
+                <setting id="instance.path" type="string" label="56065" help="56066">
+                    <level>0</level>
+                    <default>api/v1</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                <dependencies><dependency type="enable" setting="backend.type" operator="is">invidious</dependency></dependencies>
+                </setting>
+                <setting id="instance.proxy" type="boolean" label="41130" help="56067">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                <dependencies><dependency type="enable" setting="backend.type" operator="is">invidious</dependency></dependencies>
+                </setting>
+            </group>
+            <group id="network" label="56008">
+                <setting id="session.timeout" type="number" label="41310" help="56068">
+                    <level>0</level>
+                    <default>10.0</default>
+                    <constraints>
+                        <minimum>0.0</minimum>
+                        <step>10.0</step>
+                        <maximum>120.0</maximum>
+                    </constraints>
+                    <control type="spinner" format="number" />
+                </setting>
+            </group>
+            <group id="proxy_server" label="56009">
+                <setting id="session.proxies.http" type="string" label="56069" help="41323">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="session.proxies.https" type="string" label="56070" help="41323">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+        </category>
+
+        <!-- TUBEHAUS :: Native receiver settings, separate from Invidious credentials. -->
+        <!-- TUBEHAUS :: Category styling follows the original Invidious categories. -->
+        <category id="tubehaus" label="49910" help="56061">
+            <group id="tubehaus_account" label="56010">
+                <!-- TUBEHAUS :: url configuration. -->
+                <setting id="tubehaus.url" type="string" label="49914" help="56071">
+                    <level>0</level>
+                    <default>https://yt.south-fork.uk</default>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string" />
+                </setting>
+                <!-- TUBEHAUS :: username configuration. -->
+                <setting id="tubehaus.username" type="string" label="49915" help="56072">
+                    <level>0</level>
+                    <default></default>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string" />
+                </setting>
+                <!-- TUBEHAUS :: password configuration. -->
+                <setting id="tubehaus.password" type="string" label="49916" help="56073">
+                    <level>0</level>
+                    <default></default>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><hidden>true</hidden></control>
+                </setting>
+            </group>
+            <group id="tubehaus_receiver" label="56011">
+                <setting id="tubehaus.enabled" type="boolean" label="56074" help="49918">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                <dependencies><dependency type="enable" setting="backend.type" operator="is">tubehaus</dependency></dependencies>
+                </setting>
+                <setting id="tubehaus.cast.shared" type="boolean" label="56075" help="49922">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">tubehaus</dependency>
+                        <dependency type="enable" setting="tubehaus.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <!-- TUBEHAUS :: name configuration. -->
+                <setting id="tubehaus.name" type="string" label="49913" help="49919">
+                    <level>0</level>
+                    <default>[ TUBE.ER ] :: HOSTNAME</default>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">tubehaus</dependency>
+                        <dependency type="enable" setting="tubehaus.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <!-- TUBEHAUS :: Stable per-installation identity, not a credential. -->
+                <setting id="tubehaus.device_id" type="string" label="49917" help="56076">
+                    <level>3</level>
+                    <visible>false</visible>
+                    <default></default>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+            <group id="downloads" label="56012">
+                <setting id="tubehaus.download.path" type="path" label="56077" help="51026">
+                    <level>0</level>
+                    <default>special://userdata/DATA--TUBE/DOWNLOAD</default>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="button" format="path" />
+                    <dependencies><dependency type="enable" setting="backend.type" operator="is">tubehaus</dependency></dependencies>
+                </setting>
+            </group>
+            <group id="lists_autoplay" label="56013">
+                <setting id="tubehaus.select_playlist" type="action" label="56078" help="56079">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&amp;target=play_playlist_id)</data>
+                    <control type="button" format="action" />
+                    <dependencies><dependency type="enable" setting="backend.type" operator="is">tubehaus</dependency></dependencies>
+                </setting>
+                <setting id="tubehaus.play_playlist_id" type="string" label="30513" help="56080">
+                    <level>0</level><default></default>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string" />
+                    <dependencies><dependency type="enable" setting="backend.type" operator="is">tubehaus</dependency></dependencies>
+                </setting>
+            </group>
+            <group id="connect_gateway" label="56237">
+                <setting id="connect.page.size" type="integer" label="56272" help="56273">
+                    <level>0</level>
+                    <default>20</default>
+                    <constraints>
+                        <minimum>20</minimum>
+                        <step>20</step>
+                        <maximum>100</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+                <setting id="connect.audio.fast" type="boolean" label="56302" help="56303">
+                    <level>0</level><default>false</default><control type="toggle" />
+                </setting>
+                <setting id="connect.gateway.enabled" type="boolean" label="56238" help="56239">
+                    <level>0</level><default>false</default><control type="toggle" />
+                </setting>
+                <setting id="connect.gateway.url" type="string" label="56240">
+                    <level>0</level><default></default><constraints><allowempty>true</allowempty></constraints><control type="edit" format="string" />
+                </setting>
+                <setting id="connect.gateway.alternate" type="string" label="56250" help="56253">
+                    <level>0</level><default></default><constraints><allowempty>true</allowempty></constraints><control type="edit" format="string" />
+                    <dependencies><dependency type="enable" setting="connect.gateway.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+                <setting id="connect.gateway.bind" type="string" label="56241">
+                    <level>0</level><default>127.0.0.1</default><control type="edit" format="string" />
+                </setting>
+                <setting id="connect.gateway.port" type="integer" label="56242">
+                    <level>0</level><default>18765</default><constraints><minimum>1024</minimum><maximum>65535</maximum><step>1</step></constraints><control type="edit" format="integer" />
+                </setting>
+                <setting id="connect.gateway.sources" type="action" label="56288" help="56289">
+                    <level>0</level>
+                    <data>RunScript($ID,configureConnectSources)</data>
+                    <control type="button" format="action" />
+                    <dependencies><dependency type="enable" setting="connect.gateway.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+            </group>
+        </category>
+
+        <!-- Authentication -->
+
+        <category id="auth" label="56014">
+            <group id="cookie" label="56015">
+                <setting id="auth.enabled" type="boolean" label="56081" help="56082">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                <dependencies><dependency type="enable" setting="backend.type" operator="is">invidious</dependency></dependencies>
+                </setting>
+                <setting id="auth.username" type="string" label="30506" help="56083">
+                    <level>0</level>
+                    <default></default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="auth.password" type="string" label="30507" help="56084">
+                    <level>0</level>
+                    <default></default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string"><hidden>true</hidden></control>
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+            <group id="sid" label="56016">
+                <setting id="getSid" type="action" label="56085" help="56086">
+                    <level>0</level>
+                    <data>RunScript($ID,fetchSid)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="auth.sid" type="string" label="30503" help="56087">
+                    <level>0</level>
+                    <default></default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+            <group id="lists_favourite" label="56017">
+                <setting id="select_liked_playlist" type="action" label="56088" help="56089">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&amp;target=liked_playlist_id)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="liked_playlist_id" type="string" label="30512" help="56090">
+                    <level>0</level>
+                    <default></default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+            <group id="lists_autoplay" label="56013">
+                <setting id="select_play_playlist" type="action" label="56091" help="56092">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&amp;target=play_playlist_id)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="play_playlist_id" type="string" label="30513" help="56093">
+                    <level>0</level>
+                    <default></default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+        </category>
+
+        <!-- Search -->
+
+        <category id="search" label="56018">
+            <group id="history" label="56019">
+                <setting id="search.history" type="boolean" label="56094" help="56095">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="search_limits" label="56020">
+                <setting id="search.limit" type="integer" label="56096" help="56097">
+                    <level>0</level>
+                    <default>20</default>
+                    <constraints>
+                        <minimum>10</minimum>
+                        <step>5</step>
+                        <maximum>50</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer" />
+                    <!-- <control type="slider" format="integer" /> -->
+                </setting>
+                <setting id="af3.search.limit" type="integer" label="56098" help="41142">
+                    <level>0</level>
+                    <default>10</default>
+                    <constraints>
+                        <minimum>5</minimum>
+                        <step>5</step>
+                        <maximum>20</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer" />
+                    <!-- <control type="slider" format="integer" /> -->
+                </setting>
+                <setting id="af3.search.delay" type="integer" label="56099" help="56100">
+                    <level>0</level>
+                    <default>600</default>
+                    <constraints>
+                        <minimum>300</minimum>
+                        <step>100</step>
+                        <maximum>5000</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+            </group>
+            <group id="queries" label="56021">
+                <setting id="query.type" type="integer" label="42210" help="56101">
+                    <level>0</level>
+                    <default>1</default>
+                    <constraints>
+                        <options>
+                            <option label="42230">0</option>
+                            <option label="42211">1</option>
+                            <option label="42212">2</option>
+                            <option label="42213">3</option>
+                            <option label="42214">4</option>
+                            <option label="42215">5</option>
+                            <option label="42216">6</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="integer"/>
+                </setting>
+                <setting id="query.sort" type="integer" label="42220" help="56102">
+                    <level>0</level>
+                    <default>1</default>
+                    <constraints>
+                        <options>
+                            <option label="42230">0</option>
+                            <option label="42221">1</option>
+                            <option label="42222">2</option>
+                            <option label="42223">3</option>
+                            <option label="42224">4</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="integer"/>
+                </setting>
+            </group>
+            <group id="regional" label="56022">
+                <setting id="selectLocale" type="action" label="56103" help="56104">
+                    <level>0</level>
+                    <data>RunScript($ID,selectLocale)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="selectRegion" type="action" label="56105" help="56106">
+                    <level>0</level>
+                    <data>RunScript($ID,selectRegion)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="regional.locale" type="string" label="41211" help="56107">
+                    <level>0</level>
+                    <default>en-US</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="regional.locale.text" type="string" label="41211" help="56108">
+                    <level>0</level>
+                    <default>English (US)</default>
+                    <enable>false</enable>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="regional.region" type="string" label="41221" help="56109">
+                    <level>0</level>
+                    <default>US</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="regional.region.text" type="string" label="41221" help="56110">
+                    <level>0</level>
+                    <default>United States</default>
+                    <enable>false</enable>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+        </category>
+
+        <!-- Streaming -->
+
+        <category id="streaming" label="56023">
+
+            <group id="playback_routes" label="56024">
+                <setting id="streaming.playback_mode" type="string" label="45701" help="45702">
+                    <level>0</level>
+                    <default>auto</default>
+                    <constraints>
+                        <options>
+                            <option label="45703">auto</option>
+                            <option label="45704">server</option>
+                            <option label="45705">local</option>
+                            <option label="45706">service</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string" />
+                </setting>
+                <setting id="streaming.server_timeout" type="integer" label="56111" help="45708">
+                    <level>1</level>
+                    <default>3</default>
+                    <constraints><minimum>1</minimum><step>1</step><maximum>10</maximum></constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+                <setting id="streaming.verify_media" type="boolean" label="56112" help="45710">
+                    <level>1</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="streaming_dash" label="56025">
+                <setting id="streaming.use_dash" type="boolean" label="56113" help="56114">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="streaming.max_resolution" type="string" label="45120" help="56115">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="45130">0</option>
+                            <option label="45131">4320</option>
+                            <option label="45132">2160</option>
+                            <option label="45133">1440</option>
+                            <option label="45134">1080</option>
+                            <option label="45135">720</option>
+                            <option label="45136">480</option>
+                            <option label="45137">360</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+            </group>
+            <group id="streaming_hls" label="56026">
+                <setting id="streaming.disable_opus_hls" type="boolean" label="56116" help="56117">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="streaming.prefer_hls" type="boolean" label="56118" help="56119">
+                    <level>1</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+
+                <!-- Superseded by streaming.playback_mode:
+                <setting id="streaming.dash_fallback" type="boolean" label="45430">
+                    <level>1</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                -->
+            <group id="streaming_quality_options" label="56027">
+                <setting id="streaming.prompt_quality" type="boolean" label="56120" help="56121">
+                    <level>1</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="streaming.default_quality" type="string" label="45420" help="56122">
+                    <level>0</level>
+                    <default>best</default>
+                    <constraints>
+                        <options>
+                            <option label="45421">best</option>
+                            <option label="45422">bestvideo*</option>
+                            <option label="45423">1080p</option>
+                            <option label="45424">720p</option>
+                            <option label="45425">480p</option>
+                            <option label="45426">360p</option>
+                            <option label="45427">worst</option>
+                            <option label="45428">custom</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="streaming.quality_format" type="string" label="56123" help="56124">
+                    <level>1</level>
+                    <default>bestvideo+bestaudio/best</default>
+                    <control type="edit" format="string" />
+                    <dependencies>
+                        <dependency type="visible" setting="streaming.default_quality" operator="is">custom</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+
+            <!-- Previous overlapping legacy builder controls retained for rollback:
+            <group id="legacy_dash" label="56028">
+
+                <setting id="streaming.enable_dash_proxy" type="boolean" label="45435">
+                    <level>1</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="streaming.force_dash_builder" type="boolean" label="45431">
+                    <level>1</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="streaming.force_dash_hosts" type="string" label="45432" help="45433">
+                    <level>1</level>
+                    <default>yt.south-fork.uk,192.168.200.100</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+            -->
+            <group id="streaming_subtitles" label="56029">
+                <setting id="subtitles.enabled" type="boolean" label="56235" help="56236">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="subtitles.source" type="string" label="45504" help="45505">
+                    <level>0</level>
+                    <default>server</default>
+                    <constraints><options>
+                        <option label="45506">auto</option>
+                        <option label="45507">server</option>
+                        <option label="45508">youtube</option>
+                        <option label="45509">off</option>
+                    </options></constraints>
+                    <control type="spinner" format="string" />
+                    <dependencies><dependency type="enable" setting="subtitles.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+                <setting id="subtitles.english_fallback" type="boolean" label="45510" help="45511">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies><dependency type="enable" setting="subtitles.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+                <setting id="subtitles.auto_translate" type="boolean" label="56125" help="56126">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies><dependency type="enable" setting="subtitles.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+                <setting id="subtitles.target_lang" type="string" label="56127" help="56128">
+                    <level>0</level>
+                    <default>cs</default>
+                    <control type="edit" format="string" />
+                    <dependencies><dependency type="enable" setting="subtitles.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+                <setting id="subtitles.retention_hours" type="integer" label="56129" help="46001">
+                    <level>0</level>
+                    <default>24</default>
+                    <constraints>
+                        <minimum>0</minimum>
+                        <step>1</step>
+                        <maximum>168</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer"/>
+                    <dependencies><dependency type="enable" setting="subtitles.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+            </group>
+            <group id="watch_history" label="56030">
+                <setting id="history.sync.enabled" type="boolean" label="56130" help="56131">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="features" label="56031">
+                <setting id="sponsorblock.settings" type="action" label="56132" help="56133">
+                    <level>0</level>
+                    <data>Addon.OpenSettings(service.sponsorblock)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                    <dependencies>
+                        <dependency type="enable" on="property" name="infobool" operator="is">System.AddonIsEnabled(service.sponsorblock)</dependency>
+                        <dependency type="visible" setting="features.sponsorblock" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="sponsorblock.warning" type="action" label="56134" help="56135">
+                    <level>0</level>
+                    <control type="button" format="action">
+                        <hidevalue>true</hidevalue>
+                    </control>
+                    <dependencies>
+                        <dependency type="visible" on="property" name="infobool" operator="!is">System.AddonIsEnabled(service.sponsorblock)</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="features.sponsorblock" type="boolean" label="56136" help="56137">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="enable" on="property" name="infobool" operator="is">System.AddonIsEnabled(service.sponsorblock)</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+        </category>
+
+        <!-- Random / Radio features -->
+
+        <category id="radio" label="56032">
+            <group id="radio" label="56033">
+                <setting id="random.limit" type="integer" label="56138" help="56139">
+                    <level>0</level>
+                    <default>20</default>
+                    <constraints>
+                        <minimum>5</minimum>
+                        <step>5</step>
+                        <maximum>50</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer"/>
+                </setting>
+            </group>
+            <group id="random" label="56034">
+                <setting id="random.style" type="string" label="56140" help="56141">
+                    <level>0</level>
+                    <default>DISCO,METAL,ROCK,POP</default>
+                    <control type="edit" format="string"/>
+                </setting>
+                <setting id="random.pool.styles" type="string" label="56142" help="56143">
+                    <level>0</level>
+                    <default>GOTHIC METAL,ROCK,TRANCE,SKA,DNB,SYNTHWAVE,DEEP HOUSE,90s DANCE,90s DISCO,90s LOFI CITY</default>
+                    <control type="edit" format="string"/>
+                </setting>
+            </group>
+            <group id="radio_playlist_management" label="56035">
+                <setting id="playlist.cache.enabled" type="boolean" label="56144" help="56145">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="playlist.cache.open" type="action" label="56146" help="46165">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=cached_radio)</data>
+                    <control type="button" format="action"/>
+                    <dependencies>
+                        <dependency type="enable" setting="playlist.cache.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="playlist.cache.duration" type="integer" label="56147" help="56148">
+                    <level>0</level>
+                    <default>1</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>168</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer"/>
+                    <dependencies>
+                        <dependency type="enable" setting="playlist.cache.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+
+                <setting id="playlist.cache.max" type="integer" label="56149" help="56150">
+                    <level>0</level>
+                    <default>20</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>50</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer"/>
+                    <dependencies>
+                        <dependency type="enable" setting="playlist.cache.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+        </category>
+
+        <!-- Databáze a Cache (Pro AF3 Widgety) -->
+
+        <category id="database" label="56036">
+            <group id="quick_actions" label="56037">
+                <setting id="clearCache" type="action" label="56151" help="56152">
+                    <level>0</level>
+                    <data>RunScript($ID,clearCache)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+
+            <group id="db_config" label="56038">
+                <setting id="db.name" type="string" label="48110" help="48111">
+                    <level>0</level>
+                    <default>TUBE--DATABASE.sqlite</default>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+
+            <group id="cache_allow" label="56039">
+                <setting id="cache.enabled" type="boolean" label="56153" help="56154">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+
+            </group>
+
+            <group id="cache_ttl" label="56040">
+
+                <setting id="cache.ttl.search" type="integer" label="46169" help="46170">
+                    <level>0</level>
+                    <default>5</default>
+                    <constraints><minimum>0</minimum><step>1</step><maximum>60</maximum></constraints>
+                    <control type="spinner" format="integer" />
+                    <dependencies><dependency type="enable" setting="cache.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+
+                <setting id="cache.ttl.server" type="integer" label="48240" help="48241">
+                    <level>0</level>
+                    <default>5</default>
+                    <constraints><minimum>0</minimum><step>1</step><maximum>60</maximum></constraints>
+                    <control type="spinner" format="integer" />
+                    <dependencies><dependency type="enable" setting="cache.enabled" operator="is">true</dependency></dependencies>
+                </setting>
+
+                <setting id="cache.ttl.general" type="integer" label="56155" help="48211">
+                    <level>0</level>
+                    <default>24</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>168</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+
+                <setting id="cache.ttl.playlists" type="integer" label="56156" help="48221">
+                    <level>0</level>
+                    <default>24</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>168</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+
+                <setting id="cache.ttl.channels" type="integer" label="56157" help="48231">
+                    <level>0</level>
+                    <default>24</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>168</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+            </group>
+
+        </category>
+
+        <!-- Interface -->
+
+        <category id="interface" label="56041">
+            <group id="quick_actions" label="56037">
+                <setting id="home.music_widget" type="action" label="56159" help="50001">
+                    <level>0</level>
+                    <data>ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=music_recommendations&amp;preview=true,return)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+                <setting id="home.music_favourites" type="action" label="56160" help="50010">
+                    <level>0</level>
+                    <data>ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=tubehaus_music&amp;kind=likes,return)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+                <setting id="home.music_tips_shuffle" type="action" label="56161" help="50012">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=tubehaus_radio&amp;kind=all_tips&amp;mode=expanded_shuffle)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+            </group>
+            <group id="diagnostics" label="56220">
+                <setting id="showDiagnostics" type="action" label="56221" help="56222">
+                    <level>0</level>
+                    <data>RunScript($ID,showDiagnostics)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="interface_profiles" label="56042">
+                <setting id="interface.profile" type="string" label="45901" help="45902">
+                    <level>0</level>
+                    <default>custom</default>
+                    <constraints>
+                        <options>
+                            <option label="45903">custom</option>
+                            <option label="45904">full</option>
+                            <option label="45905">minimal</option>
+                            <option label="45906">widgets</option>
+                            <option label="45907">music</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string" />
+                </setting>
+            </group>
+            <group id="widgets" label="56043">
+                <setting id="home.music_widget.limit" type="integer" label="56162" help="50014">
+                    <level>0</level>
+                    <default>20</default>
+                    <constraints><minimum>1</minimum><step>1</step><maximum>30</maximum></constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+                <setting id="home.music_widget.refresh_hours" type="integer" label="56163" help="50007">
+                    <level>0</level>
+                    <default>12</default>
+                    <constraints><minimum>1</minimum><step>1</step><maximum>72</maximum></constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+                <setting id="home.recommendations.interval" type="integer" label="56164" help="49997">
+                    <level>0</level>
+                    <default>240</default>
+                    <constraints><minimum>5</minimum><step>5</step><maximum>240</maximum></constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+            </group>
+            <group id="menu_appearance" label="56213">
+                <setting id="home.menu_art" type="boolean" label="56168" help="45911">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="home" label="56044">
+                <setting id="home.server_management" type="boolean" label="56165" help="56166">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="home.server_switch" type="boolean" label="56167" help="56216">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="home.local_library" type="boolean" label="56169" help="56170">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="visible" setting="interface.profile" operator="is">custom</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="home.radio" type="boolean" label="56171" help="56172">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="visible" setting="interface.profile" operator="is">custom</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="home.feed" type="boolean" label="56173" help="56174">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="visible" setting="interface.profile" operator="is">custom</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="home.popular" type="boolean" label="56175" help="56176">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="visible" setting="interface.profile" operator="is">custom</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="home.trending" type="boolean" label="56177" help="56178">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="visible" setting="interface.profile" operator="is">custom</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="home.settings" type="boolean" label="56179" help="56180">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="visible" setting="interface.profile" operator="is">custom</dependency>
+                    </dependencies>
+                </setting>
+
+            </group>
+
+            <group id="content_lists" label="56045">
+                <setting id="playlist.limit" type="integer" label="41135" help="56181">
+                    <level>0</level>
+                    <default>20</default>
+                    <constraints>
+                        <minimum>5</minimum>
+                        <step>5</step>
+                        <maximum>50</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+                <setting id="features.hide_mixes" type="boolean" label="56182" help="49121">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="context" label="56046">
+                <setting id="ytdlp.settings" type="action" label="56183" help="56184">
+                    <level>0</level>
+                    <data>Addon.OpenSettings(service.yt-dlp)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                    <dependencies>
+                        <dependency type="enable" on="property" name="infobool" operator="is">System.AddonIsEnabled(service.yt-dlp)</dependency>
+                        <dependency type="visible" setting="context.fromyoutube" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="ytdlp.warning" type="action" label="56185" help="56186">
+                    <level>0</level>
+                    <control type="button" format="action">
+                        <hidevalue>true</hidevalue>
+                    </control>
+                    <dependencies>
+                        <dependency type="visible" on="property" name="infobool" operator="!is">System.AddonIsEnabled(service.yt-dlp)</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="context.fromyoutube" type="boolean" label="56214" help="56187">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="enable" on="property" name="infobool" operator="is">System.AddonIsEnabled(service.yt-dlp)</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="context.withyoutube" type="boolean" label="56215" help="56188">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+        </category>
+
+        <category id="local_library" label="56047">
+            <group id="quick_actions" label="56037">
+                <setting id="library.widgets.open" type="action" label="56189" help="46136">
+                    <level>0</level>
+                    <data>ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=local_playlists&amp;widgets=true,return)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+                <setting id="library.open" type="action" label="56190" help="46115">
+                    <level>0</level>
+                    <data>ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=local_playlists,return)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+                <setting id="library.import" type="action" label="56191" help="56192">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=library_manage&amp;op=import)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+                <setting id="library.export" type="action" label="56193" help="56194">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=library_manage&amp;op=export)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+            </group>
+            <group id="local_library_actions" label="56048">
+                <setting id="library.widget.limit" type="integer" label="56195" help="46136">
+                    <level>0</level>
+                    <default>20</default>
+                    <constraints><minimum>1</minimum><step>1</step><maximum>200</maximum></constraints>
+                    <control type="spinner" format="integer" />
+                </setting>
+                <setting id="library.widget.thumbnails" type="boolean" label="56196" help="46138">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="library.widget.background" type="boolean" label="46176" help="46177">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="library.widget.art_quality" type="string" label="48316" help="48317">
+                    <level>0</level>
+                    <default>balanced</default>
+                    <constraints><options>
+                            <option label="48318">inherit</option>
+                            <option label="48303">high</option>
+                            <option label="48304">balanced</option>
+                            <option label="48305">economy</option>
+                            <option label="48306">local</option>
+                    </options></constraints>
+                    <control type="list" format="string" />
+                </setting>
+            </group>
+        </category>
+
+        <!-- RUNTIME -->
+
+        <category id="runtime" label="56049">
+            <group id="quick_actions" label="56037">
+                <setting id="js.check_runtimes" type="action" label="56197" help="56198">
+                    <level>0</level>
+                    <data>RunScript($ID,checkRuntimes)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="js.help" type="action" label="56199" help="56200">
+                    <level>0</level>
+                    <data>RunScript($ID,showRuntimeHelp)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+
+            <group id="js_runtimes" label="56050">
+                <setting id="js.enabled" type="boolean" label="56201" help="56202">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="js.runtime" type="string" label="56203" help="56204">
+                    <level>0</level>
+                    <default>auto</default>
+                    <constraints>
+                        <options>
+                            <option label="49603">deno</option>
+                            <option label="49604">qjs</option>
+                            <option label="49605">auto</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                    <dependencies>
+                        <dependency type="enable" setting="js.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+
+            <group id="ytdlp_advanced" label="56051">
+                <!-- Superseded by streaming.playback_mode:
+                <setting id="ytdlp.local_mode" type="boolean" label="49661" help="49662">
+                    <level>1</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                -->
+                <setting id="ytdlp.remote_components" type="boolean" label="56205" help="49664">
+                    <level>1</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                    <dependencies>
+                        <dependency type="enable" setting="js.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="ytdlp.player_clients" type="string" label="56206" help="49666">
+                    <level>1</level>
+                    <default>default,tv,android</default>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="ytdlp.runtime.stable" type="action" label="56991">
+                    <level>1</level>
+                    <data>RunScript($ID,manageYtDlpRuntime,stable)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="ytdlp.runtime.nightly" type="action" label="56992">
+                    <level>1</level>
+                    <data>RunScript($ID,manageYtDlpRuntime,nightly)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="ytdlp.runtime.rollback" type="action" label="56993">
+                    <level>1</level>
+                    <data>RunScript($ID,manageYtDlpRuntime,rollback)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+
+            <group id="youtube_auth" label="56052">
+                <setting id="auth.youtube_cookies" type="string" label="56207" help="49552">
+                    <level>0</level>
+                    <default>special://masterprofile/DATA--TUBE/COOKIES/cookies.txt</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+        </category>
+
+        <!-- VIEWTYPES : Arctic Fuse 3 -->
+
+        <category id="skin_views" label="56053">
+            <group id="af3_tweaks" label="56054">
+                <setting id="view.content_type" type="string" label="49701" help="56208">
+                    <level>0</level>
+                    <default>episodes</default>
+                    <constraints>
+                        <options>
+                            <option label="49703">videos</option>
+                            <option label="49704">episodes</option>
+                            <option label="49705">movies</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="view.force_view_id" type="string" label="56209" help="49706">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="view.search_view_id" type="string" label="56210" help="50017">
+                    <level>0</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+            <group id="af3_section_views" label="56055">
+                <setting id="view.section.search" type="string" label="50020" help="50030">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="50027">0</option>
+                            <option label="50028">581</option>
+                            <option label="50029">585</option>
+                            <option label="50032">501</option>
+                            <option label="50033">511</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="view.section.history" type="string" label="56211" help="50030">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="50027">0</option>
+                            <option label="50028">581</option>
+                            <option label="50029">585</option>
+                            <option label="50032">501</option>
+                            <option label="50033">511</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="view.section.following" type="string" label="50022" help="50030">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="50027">0</option>
+                            <option label="50028">581</option>
+                            <option label="50029">585</option>
+                            <option label="50032">501</option>
+                            <option label="50033">511</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="view.section.watch_later" type="string" label="50023" help="50030">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="50027">0</option>
+                            <option label="50028">581</option>
+                            <option label="50029">585</option>
+                            <option label="50032">501</option>
+                            <option label="50033">511</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="view.section.playlists" type="string" label="50024" help="50030">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="50027">0</option>
+                            <option label="50028">581</option>
+                            <option label="50029">585</option>
+                            <option label="50032">501</option>
+                            <option label="50033">511</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="view.section.recommendations" type="string" label="50025" help="50030">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="50027">0</option>
+                            <option label="50028">581</option>
+                            <option label="50029">585</option>
+                            <option label="50032">501</option>
+                            <option label="50033">511</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="view.section.channel" type="string" label="50026" help="50030">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="50027">0</option>
+                            <option label="50028">581</option>
+                            <option label="50029">585</option>
+                            <option label="50032">501</option>
+                            <option label="50033">511</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+            </group>
+            <group id="artwork" label="56056">
+                <setting id="interface.art_quality" type="string" label="48300" help="48301">
+                    <level>0</level>
+                    <default>balanced</default>
+                    <constraints><options>
+                            <option label="48302">legacy</option>
+                            <option label="48303">high</option>
+                            <option label="48304">balanced</option>
+                            <option label="48305">economy</option>
+                            <option label="48306">local</option>
+                    </options></constraints>
+                    <control type="list" format="string" />
+                </setting>
+                <setting id="interface.poster_style" type="string" label="48307" help="48308">
+                    <level>0</level>
+                    <default>thumbnail</default>
+                    <constraints><options>
+                            <option label="48309">portrait</option>
+                            <option label="48310">thumbnail</option>
+                    </options></constraints>
+                    <control type="list" format="string" />
+                </setting>
+                <setting id="interface.art_background" type="string" label="48311" help="48312">
+                    <level>0</level>
+                    <default>video</default>
+                    <constraints><options>
+                            <option label="48313">video</option>
+                            <option label="48314">brand</option>
+                            <option label="48315">none</option>
+                    </options></constraints>
+                    <control type="list" format="string" />
+                </setting>
+                <setting id="interface.high_res_art" type="boolean" label="43120" help="43121">
+                    <level>4</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="af3_metadata" label="56057">
+                <setting id="interface.channel_as_studio" type="boolean" label="56212" help="45802">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+        </category>
+        <category id="starter" label="56058">
+            <group id="starter_dialogs" label="56059">
+                <setting id="starter_selectInstance" type="action" label="56063" help="55310">
+                    <level>0</level>
+                    <data>RunScript(plugin.video.tube_er,selectInstance)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="starter_getSid" type="action" label="56085" help="55311">
+                    <level>0</level>
+                    <data>RunScript(plugin.video.tube_er,fetchSid)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="starter_select_liked_playlist" type="action" label="56088" help="55312">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&amp;target=liked_playlist_id)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="starter_select_play_playlist" type="action" label="56091" help="55313">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&amp;target=play_playlist_id)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">invidious</dependency>
+                        <dependency type="enable" setting="auth.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="starter_tubehaus.select_playlist" type="action" label="56078" help="55314">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&amp;target=play_playlist_id)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="backend.type" operator="is">tubehaus</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="starter_selectLocale" type="action" label="56103" help="55315">
+                    <level>0</level>
+                    <data>RunScript(plugin.video.tube_er,selectLocale)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="starter_selectRegion" type="action" label="56105" help="55316">
+                    <level>0</level>
+                    <data>RunScript(plugin.video.tube_er,selectRegion)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="starter_playlist.cache.open" type="action" label="56146" help="55318">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=cached_radio)</data>
+                    <control type="button" format="action" />
+                    <dependencies>
+                        <dependency type="enable" setting="playlist.cache.enabled" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="starter_showDiagnostics" type="action" label="56221" help="56222">
+                    <level>0</level>
+                    <data>RunScript(plugin.video.tube_er,showDiagnostics)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="starter_home.music_widget" type="action" label="56159" help="55320">
+                    <level>0</level>
+                    <data>ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=music_recommendations&amp;preview=true,return)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="starter_home.music_favourites" type="action" label="56160" help="55321">
+                    <level>0</level>
+                    <data>ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=tubehaus_music&amp;kind=likes,return)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="starter_ytdlp.settings" type="action" label="56183" help="55323">
+                    <level>0</level>
+                    <data>Addon.OpenSettings(service.yt-dlp)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                    <dependencies>
+                        <dependency type="enable" on="property" name="infobool" operator="is">System.AddonIsEnabled(service.yt-dlp)</dependency>
+                        <dependency type="visible" setting="context.fromyoutube" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+                <setting id="starter_library.widgets.open" type="action" label="56189" help="55324">
+                    <level>0</level>
+                    <data>ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=local_playlists&amp;widgets=true,return)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="starter_library.open" type="action" label="56190" help="55325">
+                    <level>0</level>
+                    <data>ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=local_playlists,return)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="starter_library.import" type="action" label="56191" help="55326">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=library_manage&amp;op=import)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="starter_js.help" type="action" label="56199" help="55329">
+                    <level>0</level>
+                    <data>RunScript(plugin.video.tube_er,showRuntimeHelp)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="starter_sponsorblock.settings" type="action" label="56132" help="55330">
+                    <level>0</level>
+                    <data>Addon.OpenSettings(service.sponsorblock)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                    <dependencies>
+                        <dependency type="enable" on="property" name="infobool" operator="is">System.AddonIsEnabled(service.sponsorblock)</dependency>
+                        <dependency type="visible" setting="features.sponsorblock" operator="is">true</dependency>
+                    </dependencies>
+                </setting>
+            </group>
+            <group id="starter_actions" label="56060">
+                <setting id="starter_clearCache" type="action" label="56151" help="55317">
+                    <level>0</level>
+                    <data>RunScript(plugin.video.tube_er,clearCache)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="starter_home.music_tips_shuffle" type="action" label="56161" help="55322">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=tubehaus_radio&amp;kind=all_tips&amp;mode=expanded_shuffle)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="starter_library.export" type="action" label="56193" help="55327">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.tube_er/?action=library_manage&amp;op=export)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="starter_js.check_runtimes" type="action" label="56197" help="55328">
+                    <level>0</level>
+                    <data>RunScript(plugin.video.tube_er,checkRuntimes)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+        </category>
+    </section>
+</settings>

@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+
+<addon id="plugin.video.tube_er"
+       version="11.01.50"
+       name="[B][COLOR orange]| TUBE.ER |[/COLOR][/B]"
+       provider-name="[COLOR orange][  Mau!X ER  ][/COLOR]">
+
+
+    <requires>
+        <import addon="xbmc.python" version="3.1.0"/>
+        <import addon="xbmc.addon" version="21.90.801"/>
+
+        <!-- CRITICAL ADDON REQUIRES -->
+
+        <import addon="script.module.requests" version="2.25.1"/>
+        <import addon="script.module.pysocks" version="1.7.0"/>
+        <import addon="script.module.iapc" version="2.4.2"/>
+
+        <!-- YT-DLP & JS-RUNTIMES AND SUBTITLES -->
+
+        <import addon="service.yt-dlp" version="1.4.2"/>
+        <import addon="script.module.yt-dlp" version="2026.06.09-1"/>
+        <import addon="script.yatse.kodi" version="11.10.01" optional="true"/>
+        <import addon="script.module.inputstreamhelper" version="0.7.0" optional="true"/>
+
+        <!-- IMPORT YOUTUBE REDIRECTOR -->
+
+        <import addon="plugin.video.youtube" version="99.99.95"/>
+
+
+        <!-- OPTIONAL ADDONS -->
+
+        <!-- <import addon="service.sponsorblock" version="1.4.2" optional="true"/> -->
+        <!-- <import addon="script.service.sponsorblock" version="10.00.10" optional="true"/> -->
+
+    </requires>
+
+
+    <extension point="xbmc.python.pluginsource" library="lib/connect_entry.py">
+        <provides>video audio</provides>
+    </extension>
+
+
+    <extension point="xbmc.service" library="lib/service.py"/>
+    <extension point="xbmc.python.script" library="lib/scripts.py"/>
+
+
+    <extension point="xbmc.addon.metadata">
+
+
+        <summary lang="cs_CZ">[COLOR orange]TUBE.ER PRO KODI[/COLOR]</summary>
+        <summary lang="en_GB">[COLOR orange]TUBE.ER FOR KODI[/COLOR]</summary>
+
+
+        <description lang="cs_CZ">
+            [B][COLOR orange][  TUBE.ER PRO KODI  ][/COLOR][/B]
+            Kodi klient pro vlastní ZMRD|HAUS server. Server ZMRD|HAUS je výchozí.
+
+            [B][COLOR orange][  FUNKCE  ][/COLOR][/B]
+            • PŘEHRÁVÁNÍ, KNIHOVNA, ODBĚRY, HISTORIE A CAST
+            • VIDEO A ZVUK NA SERVER, ZAŘÍZENÍ NEBO OBOJÍ
+            • AUDIO PLAYLISTY M4A / WEBM, BITRATE A ZIP
+            • 10 ŽEBŘÍČKŮ YOUTUBE MUSIC A VYHLEDÁVÁNÍ
+            • ROZHRANÍ A WIDGETY PRO KODI / ARCTIC FUSE 3
+
+            ••• Zdrojový kód pod licencí GPL 3.0 •••
+        </description>
+
+
+        <description lang="en_GB">
+            [B][COLOR orange][  TUBE.ER FOR KODI  ][/COLOR][/B]
+            Kodi client for your ZMRD|HAUS server. ZMRD|HAUS is the default backend.
+
+            [B][COLOR orange][  FEATURES  ][/COLOR][/B]
+            • PLAYBACK, LIBRARY, SUBSCRIPTIONS, HISTORY AND CAST
+            • VIDEO AND AUDIO TO SERVER, DEVICE OR BOTH
+            • M4A / WEBM PLAYLIST AUDIO, BITRATE AND ZIP
+            • 10 YOUTUBE MUSIC CHARTS AND SEARCH
+            • KODI / ARCTIC FUSE 3 MENUS AND WIDGETS
+
+            ••• GPL 3.0 licensed source code •••
+        </description>
+
+
+        <!-- TUBEHAUS :: Previous release notes retained; visible branding unified below.
+
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.22  ][/COLOR][/B]
+
+            • NEW : CENTRÁLNÍ PŘEPÍNAČ INVIDIOUS / ZMRD|HAUS ( TUBEHAUS )
+            • NEW : NATIVNÍ PLAYLISTY, ODBĚRY, HISTORIE A IMPORT / EXPORT TUBEHAUS
+            • NEW : TV PŘIJÍMAČ / ODESÍLAČ, VLASTNÍ NÁZEV XBMC : HOSTNAME
+            • NEW : RADIO / HUDBA TUBEHAUS, MIXY, NÁVRHY, ALBA A INTERPRETI
+
+            • FIX : ODDĚLENÉ ÚČTY, CACHE A HISTORIE PRO JEDNOTLIVÉ SERVERY
+            • FIX : CHRÁNĚNÉ NÁHLEDY A MÉDIA, SOUKROMÉ PLAYLISTY A TV FRONTY
+            • FIX : TEXTY CS / EN A MODERNÍ NASTAVENÍ PRO KODI 22 PIERS
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous UI release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.23  ][/COLOR][/B]
+
+            • FIX : SJEDNOCENÝ NÁZEV SERVERU ZMRD|HAUS A TEXTY CS / EN
+            • FIX : KATEGORIE ZMRD|HAUS PŘÍMO POD PROVIDER
+            • FIX : JEDINÉ VIDITELNÉ TLAČÍTKO PRO PŘEPNUTÍ SERVERU
+            • FIX : HLAVNÍ MENU PODLE PŮVODNÍHO STYLU INVIDIOUS
+            • FIX : SYMBOLY, TUČNÉ PÍSMO A BARVY BEZ OBRÁZKOVÝCH IKON
+
+            • KEEP : PŘEHRÁVÁNÍ, TITULKY, PLAYLISTY A TV PŘIJÍMAČ / ODESÍLAČ
+            • KEEP : ODDĚLENÉ ÚČTY, CACHE, HISTORIE A UŽIVATELSKÁ NASTAVENÍ
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous menu release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.24  ][/COLOR][/B]
+
+            • FIX : POŘADÍ HLAVNÍHO MENU SERVER / SPRÁVA / PŘEHRÁT POZDĚJI / RADIO
+            • FIX : ORANŽOVÝ NÁZEV ZMRD|HAUS U SERVERU A RÁDIA
+            • FIX : DIALOG SPRÁVY SERVERU, POŘADÍ A ZJEDNODUŠENÉ TEXTY CS / EN
+            • FIX : ORANŽOVÉ SYMBOLY, DVĚ MEZERY A BÍLÉ TEXTY V DIALOGU
+
+            • KEEP : PŮVODNÍ FUNKCE, ÚČTY, PLAYLISTY, TITULKY A PŘEHRÁVÁNÍ
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous label release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.25  ][/COLOR][/B]
+
+            • FIX : PŘEHRÁT POZDĚJI POD RADIO : SHUFFLED!
+            • FIX : ČESKÁ DIAKRITIKA V HLAVNÍM MENU A SPRÁVĚ SERVERU
+            • KEEP : SYMBOLY, TUČNÉ PÍSMO, BARVY A VŠECHNY AKCE
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous label release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.26  ][/COLOR][/B]
+
+            • FIX : SERVER : SPRÁVA, ORANŽOVÉ ZVÝRAZNĚNÍ A TUČNÝ TEXT
+            • FIX : HUDEBNÍ PODMENU [  PROHLEDÁVAT  ] CELÉ ORANŽOVĚ
+            • FIX : RADIO : SKLADBA / INTERPRET A NÁVRHY : POSLEDNÍ VIDEO
+            • KEEP : PŮVODNÍ AKCE, SYMBOLY, ÚČTY A UŽIVATELSKÁ NASTAVENÍ
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous radio fix release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.27  ][/COLOR][/B]
+
+            • FIX : RADIO PODLE SKLADBY / INTERPRETA NEPOSÍLÁ TEXT JAKO ID VIDEA
+            • FIX : VYHLEDÁNÍ A VÝBĚR SKLADBY PŘED SPUŠTĚNÍM MIXU
+            • FIX : ZRUŠENÍ A PRÁZDNÉ VÝSLEDKY BEZ NEPLATNÉHO POŽADAVKU
+            • KEEP : PŘÍMÉ RADIO Z VIDEA, PŮVODNÍ MENU A UŽIVATELSKÁ NASTAVENÍ
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous uppercase release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.28  ][/COLOR][/B]
+
+            • FIX : NÁZVY SERVEROVÝCH SEKCÍ V MENU RADIO VELKÝMI PÍSMENY
+            • KEEP : BARVY, FORMÁTOVÁNÍ, OBRÁZKY A AKCE BEZE ZMĚNY
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous search wording release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.29  ][/COLOR][/B]
+
+            • FIX : HUDEBNÍ HLEDÁNÍ POJMENOVÁNO [  PROHLEDÁVAT HUDBU  ]
+            • KEEP : SEKCE RÁDIA VELKÝMI PÍSMENY, PŮVODNÍ BARVY A FORMÁTOVÁNÍ
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous presentation release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.30  ][/COLOR][/B]
+
+            • FIX : PROHLEDÁVAT HUDBU VE STEJNÉM STYLU JAKO NOVÉ HLEDÁNÍ
+            • FIX : NÁZEV SEKCE ARTIST ON THE RISE - TRENDING
+            • KEEP : OSTATNÍ HUDEBNÍ POLOŽKY A AKCE BEZE ZMĚNY
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- TUBEHAUS :: Previous artwork release notes retained.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.31  ][/COLOR][/B]
+
+            • FIX : NÁHLEDY Z INTERNÍ ADRESY SERVERU PŘES PŘIHLÁŠENÉ HTTPS
+            • FIX : HTTP 401 U OBRÁZKŮ VIDEÍ BEZ ÚNIKU PŘIHLAŠOVACÍCH ÚDAJŮ
+            • KEEP : FUNKČNÍ ČESKÉ TITULKY A JEJICH NÁHRADNÍ STAHOVÁNÍ
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!-- Previous release notes.
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.32  ][/COLOR][/B]
+
+            • FIX : NÁZVY VIDEÍ V IMPORTOVANÝCH PLAYLISTECH MÍSTO VIDEO ID
+            • FIX : DOPLNĚNÍ CHYBĚJÍCÍCH METADAT JEN PRO ZOBRAZENOU STRÁNKU
+            • NEW : CACHE NÁZVŮ, ZACHOVANÉ POŘADÍ A VLASTNÍ POPISKY
+            • KEEP : HROMADNÁ FRONTA A CAST BEZ ZBYTEČNÉHO NAČÍTÁNÍ NÁZVŮ
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!--
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.51  ][/COLOR][/B]
+
+            • FIX : KRATŠÍ POPISKY WIDGETŮ PLAYLISTŮ A CACHE V NASTAVENÍ (CZ/EN)
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </news>
+        -->
+        <!--
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.52  ][/COLOR][/B]
+
+            • NEW : DENO A QUICKJS-NG ZE SPRÁVCE YATS.ER
+            • NEW : ODKAZY TUBEHAUS A ŘAZENÍ PLAYLISTŮ A KANÁLŮ Z YATS.ER
+        </news>
+        -->
+        <!--
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.53  ][/COLOR][/B]
+
+            • FIX : VÝBĚR KVALITNÍ MINIATURY PŘI PŘEHRÁVÁNÍ
+            • FIX : PLAKÁTY, ŠIROKÉ KARTY A POZADÍ PRO ARCTIC FUSE 3
+            • FIX : SJEDNOCENÁ GRAFIKA SEZNAMŮ, MULTISEARCH A WIDGETŮ
+        </news>
+        -->
+        <!--
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.54  ][/COLOR][/B]
+
+            • FIX : CHYBA PŘI STARTU KODI A NAČÍTÁNÍ LOKÁLNÍCH PLAYLISTŮ
+            • FIX : VYKRESLENÍ GRAFIKY VIDEÍ V PLAYLISTECH A WIDGETECH
+        </news>
+        -->
+        <!--
+        <news>
+            [B][COLOR orange][  UPDATE 11.00.55  ][/COLOR][/B]
+
+            • FIX : UVOLNĚNÍ PŘEHRÁVAČŮ A MONITORU PŘI UKONČENÍ SLUŽBY
+            • FIX : DOKONČENÍ ÚKLIDU SLUŽBY I PŘI CHYBĚ NĚKTERÉ ČÁSTI
+        </news>
+        -->
+
+        <news>
+            [B][COLOR orange][  UPDATE 11.01.43  ][/COLOR][/B]
+            • YATSE CONNECT — VOLITELNÉ RYCHLÉ M4A JAKO V CHROME A RYCHLEJŠÍ OTEVÍRÁNÍ PLAYLISTŮ
+
+            [B][COLOR orange][  UPDATE 11.01.42  ][/COLOR][/B]
+            • YATSE CONNECT — SJEDNOCENÝ VZHLED VOLBY VYHLEDAT HUDBU
+
+            [B][COLOR orange][  UPDATE 11.01.41  ][/COLOR][/B]
+            • MUSIC FEED — VLASTNÍ PLAYLISTY PŘÍMO V MOJE HUDEBNÍ PLAYLISTY
+            • PŘEDAT DO KODI — OBNOVENÍ POSLEDNÍ FRONTY CONNECT A POZICE V KODI
+
+            [B][COLOR orange][  UPDATE 11.01.40  ][/COLOR][/B]
+            • YATSE CONNECT — PŘÍPRAVA DALŠÍ SKLADBY A OBNOVA ODKAZU SE ZACHOVÁNÍM POZICE
+            • HUDBA — SDÍLENÍ ÚDAJŮ O SKLADBÁCH, INTERPRETECH A ALBECH V RÁMCI PROFILU
+            • ODBĚRY — SAMOSTATNÁ SLOŽKA NEZAŘAZENÝCH KANÁLŮ
+            • IMPORT — PLAYLIST ZE SOUBORU TXT S ODKAZY NA VIDEA YOUTUBE
+            • ZMRD|HAUS — SPOLEČNÁ MEZIPAMĚŤ PODPOROVANÝCH FUNKCÍ SERVERU
+
+            [B][COLOR orange][  UPDATE 11.01.39  ][/COLOR][/B]
+            • MOJE HUDEBNÍ PLAYLISTY, HUDBA V TOMTO VIDEU A KAPACITA OBLÍBENÝCH
+            • NASTAVENÍ YATSE CONNECT — DOPLNĚNÍ ZDROJE AUDIA PRO KODI VFS
+
+            [B][COLOR orange][  UPDATE 11.01.38  ][/COLOR][/B]
+            • YATSE CONNECT — PŘEHRÁT VŠE A PŘEHRÁT VŠE NÁHODNĚ V KONTEXTOVÉ NABÍDCE
+
+            [B][COLOR orange][  UPDATE 11.01.37  ][/COLOR][/B]
+            • YATSE CONNECT — ČERVENÁ SVISLÁ ČÁRA U POLOŽEK Z KARTY HUDBA NA TUBEHAUS
+
+            [B][COLOR orange][  UPDATE 11.01.36  ][/COLOR][/B]
+            • YATSE CONNECT — NÁZVY PLAYLISTŮ JAKO NOW-FAVOURITE SE ZOBRAZUJÍ BĚŽNÝM PÍSMEM
+
+            [B][COLOR orange][  UPDATE 11.01.35  ][/COLOR][/B]
+            • YATSE CONNECT — JEDNOTNÉ ORANŽOVÉ TEČKY V KONTEXTOVÉ NABÍDCE A KRATŠÍ NÁZEV PŘIDAT OBLÍBENÉ
+
+            [B][COLOR orange][  UPDATE 11.01.34  ][/COLOR][/B]
+            • HUDEBNÍ OSD AF3 — PŘESKOK NA VYBRANOU SKLADBU BEZ ZNOVUNAČTENÍ FRONTY
+            • YATSE CONNECT — SKRYTA VOLBA PŘEHRÁT NÁHODNĚ VE VŠECH SEZNAMECH
+
+            [B][COLOR orange][  UPDATE 11.01.33  ][/COLOR][/B]
+            • DOPLNĚNÍ CHYBĚJÍCÍCH NÁZVŮ A INTERPRETŮ V HISTORII A OBLÍBENÝCH Z MEZIPAMĚTI PLAYLISTŮ
+
+            [B][COLOR orange][  UPDATE 11.01.32  ][/COLOR][/B]
+            • YATSE CONNECT — PŘIDÁNÍ A ODEBRÁNÍ OBLÍBENÝCH SKLADEB Z KONTEXTOVÉ NABÍDKY KODI
+            • HUDEBNÍ FRONTĚ A DOPLŇKŮM SE PŘEDÁVÁ TAKÉ INTERPRET ALBA A POŘADÍ SKLADBY
+
+            [B][COLOR orange][  UPDATE 11.01.31  ][/COLOR][/B]
+            • MUSIC FEED PODLE TUBEHAUS — RYCHLÝ VÝBĚR, HISTORIE, ALBA, INTERPRETI A PLAYLISTY
+            • NABÍDKA BEZ ČEKÁNÍ NA SERVER, HUDEBNÍ VIDEA YOUTUBE V SAMOSTATNÉ SEKCI
+
+            [B][COLOR orange][  UPDATE 11.01.30  ][/COLOR][/B]
+            • YATSE CONNECT — VOLBA 20, 40, 60, 80 NEBO 100 SKLADEB NA STRÁNKU
+
+            [B][COLOR orange][  UPDATE 11.01.29  ][/COLOR][/B]
+            • RYCHLEJŠÍ VÝPIS SKLADEB V YATSE PŘES VIDEODOPLŇKY
+            • VÝBĚR SKLADEB V YATSE, PŘEHRÁT NÁHODNĚ A DALŠÍ SKLADBY
+
+            [B][COLOR orange][  UPDATE 11.01.28  ][/COLOR][/B]
+            • OBNOVENÍ METADAT HUDEBNÍ FRONTY PŘI NÁVRATU Z YATSE
+            • KONTROLA ADRES M4A BEZ OTEVÍRÁNÍ STREAMU KAŽDÉ SKLADBY
+
+            [B][COLOR orange][  UPDATE 11.01.27  ][/COLOR][/B]
+            • RYCHLEJŠÍ OTEVÍRÁNÍ VLASTNÍCH PLAYLISTŮ, HISTORIE A OBLÍBENÝCH
+            • PŘEHRÁT SKLADBY, PŘEHRÁT NÁHODNĚ A ORANŽOVÁ VOLBA DALŠÍ SKLADBY
+
+            [B][COLOR orange][  UPDATE 11.01.26  ][/COLOR][/B]
+            • HUDEBNÍ FRONTA PO SPUŠTĚNÍ PŘES YATSE A CHORUS
+            • DOPLNĚNÍ NÁZVU, INTERPRETA A OBALU PŘI PŘÍMÉM PŘEHRÁVÁNÍ M4A
+            • RYCHLEJŠÍ STRÁNKOVÁNÍ A OBNOVENÍ POSLEDNÍ FRONTY V KODI
+
+            [B][COLOR orange][  UPDATE 11.01.25  ][/COLOR][/B]
+            • HUDBA  |  YATSE CONNECT, KODI A CHORUS
+            • VYHLEDÁVÁNÍ, ŽEBŘÍČKY TUBEHAUS A 20 SKLADEB NA STRÁNKU
+            • PŘEHRÁT VŠECHNO, NÁHODNÉ PŘEHRÁVÁNÍ A HUDEBNÍ ZKRATKY
+            • OBLÍBENÉ, UKLÁDÁNÍ PLAYLISTŮ A HISTORIE SKLADEB TUBEHAUS
+            • RYCHLEJŠÍ NAČÍTÁNÍ A OPAKOVANÉ OTEVŘENÍ AUDIO STREAMU
+
+            [B][COLOR orange][  UPDATE 11.01.15  ][/COLOR][/B]
+            • NEW : VLASTNÍ ODDĚLENÝ YT-DLP S EJS PRO LOKÁLNÍ FALLBACK
+            • NEW : AKTUALIZACE STABLE / NIGHTLY A NÁVRAT K PŘEDCHOZÍ VERZI V NASTAVENÍ
+            • KEEP : TUBEHAUS, COOKIES A DENO / QUICKJS Z YATS.ER
+
+            [B][COLOR orange][  UPDATE 11.01.12  ][/COLOR][/B]
+            • FIX : CHYBA DOPORUČENÍ NEBLOKUJE PŘEHRÁVÁNÍ
+
+            [B][COLOR orange][  UPDATE 11.01.11  ][/COLOR][/B]
+            • NEW : TITULKY DOPLŇKU LZE ZAPNOUT V NASTAVENÍ
+
+            [B][COLOR orange][  UPDATE 11.01.10  ][/COLOR][/B]
+            • FIX : OCHRANA SOUKROMÍ V DIAGNOSTICE HUDBY
+
+            [B][COLOR orange][  UPDATE 11.01.09  ][/COLOR][/B]
+            • INFO : PŘESNĚJŠÍ DIAGNOSTIKA HUDBY A ZDROJŮ
+
+            [B][COLOR orange][  UPDATE 11.01.08  ][/COLOR][/B]
+            • FIX : ODMÍTNUTÉ VIDEO NEPOZASTAVÍ SERVER PRO DALŠÍ VIDEO
+
+            [B][COLOR orange][  UPDATE 11.01.07  ][/COLOR][/B]
+            • OPT : MÉNĚ PRÁCE PŘI HLEDÁNÍ AF3 A PŘI SPUŠTĚNÍ TITULKŮ
+
+            [B][COLOR orange][  UPDATE 11.01.06  ][/COLOR][/B]
+            • NEW : DIAGNOSTIKA ODEZVY PŘEHRÁVÁNÍ A WIDGETŮ
+
+            [B][COLOR orange][  UPDATE 11.01.05  ][/COLOR][/B]
+            • UI : OZNAČENÍ POLOŽEK NABÍDEK K ZOBRAZENÍ
+
+            [B][COLOR orange][  UPDATE 11.01.04  ][/COLOR][/B]
+            • UI : SJEDNOCENÉ NASTAVENÍ, SKUPINY A NÁPOVĚDA
+
+            [B][COLOR orange][  UPDATE 11.01.03  ][/COLOR][/B]
+            • OPT : OBNOVA PLAYLISTU ZACHOVÁ ZNÁMÉ NÁZVY VIDEÍ
+
+            [B][COLOR orange][  UPDATE 11.01.02  ][/COLOR][/B]
+            • FIX : JEDEN ODLOŽENÝ POKUS PŘI CHYBĚ ZÁPISU POZICE PO ZASTAVENÍ
+
+            [B][COLOR orange][  UPDATE 11.01.01  ][/COLOR][/B]
+            • OPT : TUBEHAUS PŘEHRÁVÁ OD ZAČÁTKU BEZ DOTAZU NA POZICI
+
+            [B][COLOR orange][  UPDATE 11.01.00  ][/COLOR][/B]
+            • INFO : AKTUALIZOVANÝ NÁVOD AF3 A POPIS PŘEVODU DAT
+
+            [B][COLOR orange][  UPDATE 11.00.99  ][/COLOR][/B]
+            • OPT : DOPORUČENÍ OBNOVUJÍ ULOŽENÉ TRENDY NA POZADÍ
+
+            [B][COLOR orange][  UPDATE 11.00.98  ][/COLOR][/B]
+            • FIX : POMOCNÁ DATA A KNIHOVNA POD DATA--TUBE
+
+            [B][COLOR orange][  UPDATE 11.00.97  ][/COLOR][/B]
+            • OPT : NEJVÝŠ ČTYŘI NOVÁ DOHLEDÁNÍ NÁZVŮ NA STRÁNKU PLAYLISTU
+
+            [B][COLOR orange][  UPDATE 11.00.96  ][/COLOR][/B]
+            • FIX : ULOŽENÍ ZMĚNĚNÉ POZICE PŘI ZASTAVENÍ
+
+            [B][COLOR orange][  UPDATE 11.00.95  ][/COLOR][/B]
+            • FIX : POKRAČOVÁNÍ OVĚŘÍ AKTUÁLNÍ POZICI A ČTE NEJVÝŠ 36 ZÁZNAMŮ
+
+            [B][COLOR orange][  UPDATE 11.00.94  ][/COLOR][/B]
+            • OPT : HLEDÁNÍ AF3 ZACHOVÁVÁ ID KANÁLU
+
+            [B][COLOR orange][  UPDATE 11.00.93  ][/COLOR][/B]
+            • FIX : SJEDNOCENÉ KONTEXTOVÉ AKCE VIDEÍ A WIDGETŮ
+
+            [B][COLOR orange][  UPDATE 11.00.92  ][/COLOR][/B]
+            • FIX : PŘED PŘESUNEM OVĚŘIT POLOŽKU PLAYLISTU
+
+            [B][COLOR orange][  UPDATE 11.00.91  ][/COLOR][/B]
+            • INFO : STRUČNÝ NÁVOD PRO WIDGETY ARCTIC FUSE 3
+
+            [B][COLOR orange][  UPDATE 11.00.90  ][/COLOR][/B]
+            • FIX : CACHE AF3 RESPEKTUJE ZVOLENOU CESTU API
+
+            [B][COLOR orange][  UPDATE 11.00.89  ][/COLOR][/B]
+            • NEW : VIEWTYPES AF3 NABÍZEJÍ LANDSCAPE ROW A LANDSCAPE WALL
+
+            [B][COLOR orange][  UPDATE 11.00.88  ][/COLOR][/B]
+            • OPT : HISTORIE POUŽIJE METADATA Z PŘEHRÁVÁNÍ NA TUBEHAUS
+
+            [B][COLOR orange][  UPDATE 11.00.87  ][/COLOR][/B]
+            • NEW : AF3 WIDGET POKRAČOVAT VE SLEDOVÁNÍ
+
+            [B][COLOR orange][  UPDATE 11.00.86  ][/COLOR][/B]
+            • FIX : VIEWTYPES AF3 SE POUŽIJÍ PO DOKONČENÍ CÍLOVÉHO ADRESÁŘE
+
+            [B][COLOR orange][  UPDATE 11.00.85  ][/COLOR][/B]
+            • OPT : AF3 WIDGET ODBĚRŮ NAČÍTÁ JEN POTŘEBNÉ KARTY
+
+            [B][COLOR orange][  UPDATE 11.00.84  ][/COLOR][/B]
+            • OPT : HISTORIE TUBEHAUS NEODESÍLÁ OPAKOVANĚ STEJNOU POZICI
+
+            [B][COLOR orange][  UPDATE 11.00.83  ][/COLOR][/B]
+            • OPT : AF3 MULTISEARCH ZOBRAZUJE VÝSLEDKY Z CACHE BEZ PRODLEVY
+
+            [B][COLOR orange][  UPDATE 11.00.82  ][/COLOR][/B]
+            • CAST : STAV PŘEHRÁVÁNÍ, PAUZA, OBNOVENÍ A POSUN NA ZVOLENÝ ČAS Z APLIKACE TUBEHAUS
+            • CAST : OVLÁDÁNÍ JEN VLASTNÍHO CAST PŘEHRÁVÁNÍ; PLNÉ OVLÁDÁNÍ SDÍLENÉHO KODI VYŽADUJE PODPORU SERVERU
+            • MENU : OBNOVEN NÁZEV HUDBA : ZMRD|HAUS
+
+            [B][COLOR orange][  UPDATE 11.00.81  ][/COLOR][/B]
+            • NOVÉ : VOLITELNÝ PŘÍJEM STREAMŮ ZE VŠECH PŘIHLÁŠENÝCH ÚČTŮ (VYŽADUJE PODPORU SERVERU)
+            • OPRAVA : NÁZEV TUBE.ER V KODI A JEDNOTNÝ FORMÁT LOGU
+            • STAHOVÁNÍ : VÝCHOZÍ SLOŽKA DATA--TUBE/DOWNLOAD A SJEDNOCENÉ POPISKY
+
+            [B][COLOR orange][  UPDATE 11.00.80  ][/COLOR][/B]
+            • FIX : OTEVÍRÁNÍ HUDEBNÍCH MIXŮ A SEZNAMŮ VIDEÍ ZMRD|HAUS V KODI A AF3
+            • FIX : STAHOVÁNÍ VIDEA PŘEDÁVÁ ID VIDEA SERVERU TUBEHAUS 2.7.0
+            • FIX : PŘERUŠENÉ STAHOVÁNÍ DO ZAŘÍZENÍ ZACHOVÁ DŘÍVE ULOŽENÝ SOUBOR
+
+            [B][COLOR orange][  UPDATE 11.00.79  ][/COLOR][/B]
+            • STAHOVÁNÍ: VIDEO A AUDIO NA SERVER, ZAŘÍZENÍ NEBO OBOJÍ; AUDIO PLAYLISTY M4A / WEBM, BITRATE A ZIP
+            • HUDBA: 10 STEJNÝCH ŽEBŘÍČKŮ YOUTUBE MUSIC JAKO NA ZMRD|HAUS SERVERU
+            • AF3: ZACHOVÁNY STÁVAJÍCÍ WIDGETY, POLOŽKY A KONTEXTOVÉ AKCE
+
+            [B][COLOR orange][  UPDATE 11.00.76  ][/COLOR][/B]
+            • HUDBA: přehled doporučení, žebříčky, náhodné přehrávání, oblíbené a sjednocený styl hledání.
+            • AF3: nastavitelný počet skladeb widgetu, výchozích 20.
+            • PŘEHRÁVÁNÍ: zkratka pro oblíbené rozpozná skladbu i po spuštění streamu.
+
+            [B][COLOR orange][  UPDATE 11.00.75  ][/COLOR][/B]
+
+            • MENU : HUDBA ZMRD|HAUS, DOPORUČENÍ, VIDEOKLIPY A ŽEBŘÍČKY
+            • AF3 : GRAFIKA HUDBY A HLEDÁNÍ, RYCHLÝ WIDGET S NASTAVITELNOU OBNOVOU
+            • NEW : ULOŽENÍ AUDIA SKLADEB A PLAYLISTŮ NA SERVER
+            • FIX : PŘI HLEDÁNÍ NEJDŘÍV KANÁLY, PAK PLAYLISTY A SKLADBY
+            • SETUP : SERVER MANAGEMENT JE VE VÝCHOZÍM NASTAVENÍ SKRYTÝ
+
+            [B][COLOR orange][  UPDATE 11.00.74  ][/COLOR][/B]
+
+            • FIX : VYKRESLENÍ SKLADEB S PŘIPRAVENOU GRAFIKOU V HUDBĚ A AF3 WIDGETU
+
+            [B][COLOR orange][  UPDATE 11.00.73  ][/COLOR][/B]
+
+            • FIX : POSLECHNOUT ZNOVU UKLÁDÁ SKLADBY Z RADIO, WIDGETŮ I HUDEBNÍCH ŽEBŘÍČKŮ
+            • MENU : HUDEBNÍ TIPY POUŽÍVAJÍ AMERICKÝ REGION A ŽEBŘÍČEK USA
+
+            [B][COLOR orange][  UPDATE 11.00.72  ][/COLOR][/B]
+
+            • FIX : HUDEBNÍ VYHLEDÁVÁNÍ A PŮVODNÍ POPISEK PROHLEDÁVAT HUDBU
+            • FIX : HUDEBNÍ TIPY MOHOU NAČÍST ČESKÝ TOP 100 I BEZ HISTORIE
+
+            [B][COLOR orange][  UPDATE 11.00.71  ][/COLOR][/B]
+
+            • MENU : DOPORUČENO POD PŘEHRÁT POZDĚJI
+            • MENU : SJEDNOCENÉ POPISKY RADIO A ŽEBŘÍČKY V JEDNÉ SLOŽCE
+            • NEW : HUDEBNÍ TIPY JAKO SAMOSTATNÝ ZDROJ WIDGETU AF3
+
+            [B][COLOR orange][  UPDATE 11.00.70  ][/COLOR][/B]
+
+            • FIX : RADIO LZE OTEVŘÍT I PŘI NEDOSTUPNÉM NÁHLEDU MIXU NEBO HUDEBNÍ SEKCE
+            • FIX : CHYBA ZOBRAZENÍ NABÍDKY SE NEHLÁSÍ JAKO CHYBA PŘIHLÁŠENÍ
+
+            [B][COLOR orange][  UPDATE 11.00.69  ][/COLOR][/B]
+
+            • NEW : DOPORUČENÍ PRO DOMŮ A AF3 WIDGET S NASTAVITELNÝM INTERVALEM OBNOVY
+            • NEW : SKLADBY PŘÍMO V HUDBĚ A PRŮBĚŽNÉ DOPLNĚNÍ FRONTY RADIO
+
+            [B][COLOR orange][  UPDATE 11.00.68  ][/COLOR][/B]
+
+            • FIX : HUDEBNÍ VYHLEDÁVÁNÍ POUŽIJE ZÁLOŽNÍ VÝSLEDKY PŘI PRÁZDNÉ ODPOVĚDI
+            • NEW : HUDEBNÍ ŽEBŘÍČKY A RYCHLÉ TIPY Z POSLECHU V KODI
+
+            [B][COLOR orange][  UPDATE 11.00.67  ][/COLOR][/B]
+
+            • FIX : PŘEPÍNÁNÍ SERVERŮ A NASTAVENÍ ÚČTU BEZ PŘEDCHOZÍHO PŘIHLÁŠENÍ
+            • MENU : ZMRD|HAUS JE VÝCHOZÍ SERVER, INVIDIOUS ZŮSTÁVÁ VOLITELNÝ
+
+            [B][COLOR orange][  UPDATE 11.00.66  ][/COLOR][/B]
+
+            • NEW : HUDBA NABÍZÍ AŽ TŘI MIXY PODLE NAPOSLEDY POSLOUCHANÝCH SKLADEB
+            • NEW : POSLECHNOUT ZNOVU, OBLÍBENÉ SKLADBY Z ÚČTU TUBEHAUS A PŘEHRÁT VŠE
+            • OPT : MIXY SE NAČÍTAJÍ AŽ PO OTEVŘENÍ A VYUŽÍVAJÍ ÚČTOVOU CACHE
+
+            [B][COLOR orange][  UPDATE 11.00.60  ][/COLOR][/B]
+
+            • FIX : AF3 MULTISEARCH ROZPOZNÁ NÁHLEDY Z PŘEDCHOZÍ INSTANCE LOKÁLNÍ PROXY
+
+            [B][COLOR orange][  UPDATE 11.00.58  ][/COLOR][/B]
+
+            • MENU : VOLITELNÝ PŘEPÍNAČ SERVERU VE STYLU POLOŽEK HLAVNÍ NABÍDKY
+
+            [B][COLOR orange][  UPDATE 11.00.56  ][/COLOR][/B]
+
+            • NEW : PŘEPÍNAČ POZADÍ VIDEÍ KNIHOVNY V NASTAVENÍ IMPORTŮ
+            • FIX : POZADÍ VYBRANÉHO VIDEA VE WIDGETECH AF3 Z ULOŽENÝCH OBRÁZKŮ
+        </news>
+
+
+        <disclaimer lang="cs_CZ">••• SOUTH-FORK NETWORK [ KODI 22 PIERS ] •••</disclaimer>
+        <disclaimer lang="en_GB">••• SOUTH-FORK NETWORK [ KODI 22 PIERS ] •••</disclaimer>
+
+
+        <!-- AF3 WIDGET - KODI CRASH -->
+
+        <!-- <reuselanguageinvoker>true</reuselanguageinvoker> -->
+
+
+        <license>GPL-3.0</license>
+        <language>cs_cz</language>
+        <platform>all</platform>
+
+        <author>Mau!X ER</author>
+        <email>griperstone@gmail.com</email>
+        <website>https://xbmc.south-fork.uk/repo</website>
+        <source>https://gitea.south-fork.uk/mauix/plugin.video.tube_er</source>
+
+        <assets>
+            <icon>resources/ADDON--TUBE-ER.webp</icon>
+            <banner>resources/banner.webp</banner>
+            <fanart>resources/fanart.webp</fanart>
+            <clearlogo>resources/clearlogo.webp</clearlogo>
+
+            <screenshot>resources/screenshots/SCREENSHOT-01.jpg</screenshot>
+            <screenshot>resources/screenshots/SCREENSHOT-02.jpg</screenshot>
+            <screenshot>resources/screenshots/SCREENSHOT-03.jpg</screenshot>
+            <screenshot>resources/screenshots/SCREENSHOT-04.jpg</screenshot>
+        </assets>
+    </extension>
+</addon>

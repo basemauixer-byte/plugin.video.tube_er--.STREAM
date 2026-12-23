@@ -1,0 +1,3604 @@
+# Addon Name: TUBE.ER
+# Addon id: plugin.video.tube_er
+
+msgid ""
+msgstr ""
+
+"Project-Id-Version: plugin.video.tube_er\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+
+# ============================================================================== #
+# === 1. SETTINGS CATEGORIES (MAIN TABS) ======================================= #
+# ============================================================================== #
+
+
+msgctxt "#41000"
+msgid "[COLOR orange]►[/COLOR] INSTANCE"
+msgstr ""
+
+msgctxt "#30500"
+msgid "[COLOR orange]►[/COLOR] PROVIDER"
+msgstr ""
+
+msgctxt "#10037"
+msgid "[COLOR orange]►[/COLOR] SEARCH"
+msgstr ""
+
+msgctxt "#45000"
+msgid "[COLOR orange]►[/COLOR] STREAM"
+msgstr ""
+
+msgctxt "#49500"
+msgid "[COLOR orange]►[/COLOR] RADIOS"
+msgstr ""
+
+msgctxt "#48000"
+msgid "[COLOR orange]►[/COLOR] DATABASE"
+msgstr ""
+
+msgctxt "#43000"
+msgid "[COLOR orange]►[/COLOR] INTERFACE"
+msgstr ""
+
+msgctxt "#49650"
+msgid "[COLOR orange]►[/COLOR] RUNTIMES"
+msgstr ""
+
+msgctxt "#49700"
+msgid "[COLOR orange]►[/COLOR] VIEWTYPES"
+msgstr ""
+
+msgctxt "#49000"
+msgid "[COLOR orange]►[/COLOR] SPECIALS"
+msgstr ""
+
+
+# ============================================================================== #
+# === 2. SETTINGS GROUPS ======================================================= #
+# ============================================================================== #
+
+
+msgctxt "#41100"
+msgid "[COLOR limegreen][    INSTANCE CONNECTION    ][/COLOR]"
+msgstr ""
+
+msgctxt "#41101"
+msgid "[COLOR limegreen][    PRIVATE  /  PUBLIC SERVER    ][/COLOR]"
+msgstr ""
+
+msgctxt "#41300"
+msgid "[COLOR limegreen][    NETWORK SETTINGS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#41301"
+msgid "[COLOR limegreen][    PROXY SERVER SETTINGS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#30501"
+msgid "[COLOR limegreen][    SERVER LOGIN    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49546"
+msgid "[COLOR limegreen][    SID COOKIES    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49547"
+msgid "[COLOR limegreen][    SERVER PLAYLISTS  :  FAVOURITES    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49548"
+msgid "[COLOR limegreen][    SERVER PLAYLISTS  :  AUTOMATIC PLAY    ][/COLOR]"
+msgstr ""
+
+msgctxt "#42100"
+msgid "[COLOR limegreen][    HISTORY SETTINGS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#41143"
+msgid "[COLOR limegreen][    SEARCH LIMIT  :  ADDON / THEME ARCTIC FUSE 3    ][/COLOR]"
+msgstr ""
+
+msgctxt "#41200"
+msgid "[COLOR limegreen][    ITEM LIMITS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#42200"
+msgid "[COLOR limegreen][    QUERIES PARAMETERS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#14222"
+msgid "[COLOR limegreen][    REGIONAL SETTINGS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#45100"
+msgid "[COLOR limegreen][    ADAPTIVE STREAMING  ( MPEG-DASH )    ][/COLOR]"
+msgstr ""
+
+msgctxt "#45200"
+msgid "[COLOR limegreen][    HLS STREAMING    ][/COLOR]"
+msgstr ""
+
+msgctxt "#45400"
+msgid "[COLOR orange]•  [/COLOR]  ADVANCED SETTINGS"
+msgstr ""
+
+msgctxt "#45300"
+msgid "[COLOR limegreen][    VIDEO QUALITY    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49520"
+msgid "[COLOR limegreen][    PLAYLIST LIMITS  /  RADIO ITEMS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49510"
+msgid "[COLOR limegreen][    RADIO SETTINGS  :  RANDOM PLAYLISTS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#44131"
+msgid "[COLOR limegreen][    CACHE MANAGEMENT    ][/COLOR]"
+msgstr ""
+
+msgctxt "#44100"
+msgid "[COLOR limegreen][    CACHE SETTINGS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49530"
+msgid "[COLOR limegreen][    CACHE  :  RADIO PLAYLIST MANAGEMENT    ][/COLOR]"
+msgstr ""
+
+msgctxt "#48100"
+msgid "[COLOR limegreen][    SQLITE  :  CACHING DATABASE SETTINGS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#48200"
+msgid "[COLOR limegreen][    WIDGET DATA TTL EXPIRATION  ( HOURS )    ][/COLOR]"
+msgstr ""
+
+msgctxt "#43100"
+msgid "[COLOR limegreen][    MENU ITEMS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#43200"
+msgid "[COLOR limegreen][    CONTEXT MENU    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49652"
+msgid "[COLOR limegreen][    EXECUTABLE SCRIPTS  ( CHECK AND HELP )    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49653"
+msgid "[COLOR orange]•  [/COLOR]  EXECUTABLE SCRIPTS  ( INSTALL )"
+msgstr ""
+
+msgctxt "#49600"
+msgid "[COLOR limegreen][    JAVA-SCRIPT  :  JS-RUNTIMES  ( YT-DLP )    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49651"
+msgid "[COLOR orange]•  [/COLOR]  FILE LOCATIONS  ( JAVASCRIPT RUNTIMES )"
+msgstr ""
+
+msgctxt "#49550"
+msgid "[COLOR limegreen][    YT-DLP  :  YOUTUBE AUTHENTICATION  ( 18+ )    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49710"
+msgid "[COLOR limegreen][    ARCTIC FUSE 3   : THEME TWEAKS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49100"
+msgid "[COLOR limegreen][    ADVANCED FEATURES    ][/COLOR]"
+msgstr ""
+
+msgctxt "#49660"
+msgid "[COLOR limegreen][    YT-DLP  :  ADVANCED OPTIONS  /  COMMANDS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#45500"
+msgid "[COLOR limegreen][    AUTOMATIC SUBTITLES  ( LIVE TRANSLATION )    ][/COLOR]"
+msgstr ""
+
+msgctxt "#45503"
+msgid "[COLOR limegreen][    ARCTIC FUSE 3 : ARTWORK    ][/COLOR]"
+msgstr ""
+
+
+
+# ============================================================================== #
+# === 3. SETTINGS ITEMS (XML) ================================================== #
+# ============================================================================== #
+
+
+
+msgctxt "#41111"
+msgid "[B][COLOR orange][ SELECT ]  :  [/COLOR][/B][COLOR white]PUBLIC INSTANCE[/COLOR]"
+msgstr ""
+
+msgctxt "#41110"
+msgid "URL"
+msgstr ""
+
+msgctxt "#41120"
+msgid "API PATH"
+msgstr ""
+
+msgctxt "#41130"
+msgid "PROXY VIDEOS"
+msgstr ""
+
+msgctxt "#41310"
+msgid "TIMEOUT"
+msgstr ""
+
+msgctxt "#41321"
+msgid "PROXY  [ HTTP ]"
+msgstr ""
+
+msgctxt "#41322"
+msgid "PROXY  [ HTTPS ]"
+msgstr ""
+
+msgctxt "#30502"
+msgid "[COLOR white]CONNECT TO SERVER[/COLOR]"
+msgstr ""
+
+msgctxt "#30506"
+msgid "USERNAME"
+msgstr ""
+
+msgctxt "#30507"
+msgid "PASSWORD"
+msgstr ""
+
+msgctxt "#30508"
+msgid "[COLOR orange]► SERVER LOGIN : [/COLOR][COLOR white]SID COOKIE[/COLOR]"
+msgstr ""
+
+msgctxt "#30503"
+msgid "SID COOKIES"
+msgstr ""
+
+msgctxt "#30510"
+msgid "[B][COLOR orange][ SELECT PLAYLIST ]  :  [/COLOR][/B][COLOR white]FAVOURITES[/COLOR]"
+msgstr ""
+
+msgctxt "#30512"
+msgid "LIKED PLAYLIST ID"
+msgstr ""
+
+msgctxt "#30511"
+msgid "[B][COLOR orange][ SELECT PLAYLIST ]  :  [/COLOR][/B][COLOR white]AUTOPLAY[/COLOR]"
+msgstr ""
+
+msgctxt "#30513"
+msgid "AUTOPLAY PLAYLIST ID"
+msgstr ""
+
+msgctxt "#49544"
+msgid "[COLOR white]SYNC WATCHED HISTORY[/COLOR]"
+msgstr ""
+
+msgctxt "#42110"
+msgid "SAVE SEARCH QUERY HISTORY"
+msgstr ""
+
+msgctxt "#41140"
+msgid "LIMIT : SEARCH  [ TUBE.ER MENU ]"
+msgstr ""
+
+msgctxt "#41141"
+msgid "LIMIT : SEARCH  [ ARCTIC FUSE 3 ]"
+msgstr ""
+
+msgctxt "#41146"
+msgid "DELAY : TYPING  [ ARCTIC FUSE 3 ]"
+msgstr ""
+
+msgctxt "#41135"
+msgid "LIMIT : PLAYLIST ITEM"
+msgstr ""
+
+msgctxt "#42210"
+msgid "QUERY TYPE"
+msgstr ""
+
+msgctxt "#42211"
+msgid "ALL"
+msgstr ""
+
+msgctxt "#42212"
+msgid "VIDEO"
+msgstr ""
+
+msgctxt "#42213"
+msgid "CHANNEL"
+msgstr ""
+
+msgctxt "#42214"
+msgid "PLAYLIST"
+msgstr ""
+
+msgctxt "#42215"
+msgid "MOVIE"
+msgstr ""
+
+msgctxt "#42216"
+msgid "SHOW"
+msgstr ""
+
+msgctxt "#42220"
+msgid "SORT ORDER"
+msgstr ""
+
+msgctxt "#42221"
+msgid "RELEVANCE"
+msgstr ""
+
+msgctxt "#42222"
+msgid "UPLOAD DATE"
+msgstr ""
+
+msgctxt "#42223"
+msgid "VIEW COUNT"
+msgstr ""
+
+msgctxt "#42224"
+msgid "RATING"
+msgstr ""
+
+msgctxt "#42230"
+msgid "ALWAYS ASK"
+msgstr ""
+
+msgctxt "#41210"
+msgid "[B][COLOR orange][ SELECT ]  :  [/COLOR][/B][COLOR white]LANGUAGE[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ]  :  [/COLOR][/B][COLOR white]LANGUAGE[/COLOR]"
+
+msgctxt "#41211"
+msgid "LOCALE"
+msgstr ""
+
+msgctxt "#41212"
+msgid "LOCALES"
+msgstr ""
+
+msgctxt "#41220"
+msgid "[B][COLOR orange][ SELECT ]  :  [/COLOR][/B][COLOR white]REGION[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ]  :  [/COLOR][/B][COLOR white]REGION[/COLOR]"
+
+msgctxt "#41221"
+msgid "REGION"
+msgstr ""
+
+msgctxt "#41222"
+msgid "REGIONS"
+msgstr ""
+
+msgctxt "#45110"
+msgid "[COLOR white]ENABLE  :  [ MPEG-DASH ][/COLOR]"
+msgstr ""
+
+msgctxt "#45120"
+msgid "MAXIMUM RESOLUTION"
+msgstr ""
+
+msgctxt "#45130"
+msgid "[ UNLIMITED ]"
+msgstr ""
+
+msgctxt "#45431"
+msgid "FORCE : INTERNAL DASH BUILDER"
+msgstr ""
+
+msgctxt "#45435"
+msgid "ENABLE : DASH PROXY"
+msgstr ""
+
+msgctxt "#45432"
+msgid "FORCE : FOR HOSTS"
+msgstr ""
+
+msgctxt "#45436"
+msgid "[COLOR orange]•  [/COLOR]  LEGACY MPEG-DASH  :  WITHOUT JAVASCRIPT"
+msgstr ""
+
+msgctxt "#45433"
+msgid "Comma-separated hosts/IPs to force internal DASH builder (e.g. yt.south-fork.uk,192.168.200.100)"
+msgstr ""
+
+msgctxt "#45131"
+msgid "[ 8K : 4320P ]"
+msgstr ""
+
+msgctxt "#45132"
+msgid "[ 4K : 2160P ]"
+msgstr ""
+
+msgctxt "#45133"
+msgid "[ 2K : 1440P ]"
+msgstr ""
+
+msgctxt "#45134"
+msgid "[ FHD : 1080P ]"
+msgstr ""
+
+msgctxt "#45135"
+msgid "[ HD : 720P ]"
+msgstr ""
+
+msgctxt "#45136"
+msgid "[ SD : 480P ]"
+msgstr ""
+
+msgctxt "#45137"
+msgid "[ SD : 360P ]"
+msgstr ""
+
+# Previous label: DISABLE CODEC [ OPUS ] IN HLS
+msgctxt "#45210"
+msgid "PREFER AAC AUDIO (EXCLUDE OPUS)"
+msgstr ""
+
+msgctxt "#45220"
+msgid "PREFER HLS  ( HTTP LIVE STREAM )"
+msgstr ""
+
+msgctxt "#45410"
+msgid "PROMPT QUALITY ON PLAY"
+msgstr ""
+
+msgctxt "#45420"
+msgid "DEFAULT QUALITY"
+msgstr ""
+
+msgctxt "#45421"
+msgid "[ BEST ]"
+msgstr ""
+
+msgctxt "#45422"
+msgid "[ BEST VIDEO ]"
+msgstr ""
+
+msgctxt "#45423"
+msgid "[ FHD 1080P ]"
+msgstr ""
+
+msgctxt "#45424"
+msgid "[ HD 720P ]"
+msgstr ""
+
+msgctxt "#45425"
+msgid "[ SD 480P ]"
+msgstr ""
+
+msgctxt "#45426"
+msgid "[ SD 360P ]"
+msgstr ""
+
+msgctxt "#45427"
+msgid "[ WORST ]"
+msgstr ""
+
+msgctxt "#45428"
+msgid "[ CUSTOM ]"
+msgstr ""
+
+msgctxt "#45430"
+msgid "MPEG-DASH FALLBACK"
+msgstr ""
+
+msgctxt "#45310"
+msgid "FORMAT SELECTOR"
+msgstr ""
+
+msgctxt "#49512"
+msgid "RADIO / RANDOM : PLAYLIST SIZE"
+msgstr ""
+
+msgctxt "#49511"
+msgid "RADIO  [ STYLES / TAGS ]"
+msgstr ""
+
+msgctxt "#49513"
+msgid "RANDOM  [ MUSIC POOL STYLE ]"
+msgstr ""
+
+msgctxt "#44130"
+msgid "[B][COLOR red][ CACHE ]  :  [/COLOR][/B][COLOR white]CLEAR NOW[/COLOR]"
+msgstr ""
+
+msgctxt "#44110"
+msgid "ENABLE : CACHE ADDON DATA"
+msgstr ""
+
+msgctxt "#49531"
+msgid "ENABLE : CACHE RADIO PLAYLIST"
+msgstr ""
+
+msgctxt "#49533"
+msgid "TTL EXPIRATION : RADIO  ( H )"
+msgstr ""
+
+msgctxt "#49532"
+msgid "CACHE : MAX RADIO PLAYLISTS"
+msgstr ""
+
+msgctxt "#48110"
+msgid "SQLITE DATABASE NAME"
+msgstr ""
+
+msgctxt "#48210"
+msgid "TTL EXPIRATION : GENERAL  ( H )"
+msgstr ""
+
+msgctxt "#48220"
+msgid "TTL EXPIRATION : PLAYLIST  ( H )"
+msgstr ""
+
+msgctxt "#48230"
+msgid "TTL EXPIRATION : STREAMS  ( H )"
+msgstr ""
+
+msgctxt "#30100"
+msgid "[COLOR orange]►  MY FEEDS[/COLOR]"
+msgstr ""
+
+msgctxt "#30200"
+msgid "[COLOR orange]►  POPULAR[/COLOR]"
+msgstr ""
+
+msgctxt "#30300"
+msgid "[COLOR orange]►  TRENDING[/COLOR]"
+msgstr ""
+
+msgctxt "#43110"
+msgid "[B][COLOR limegreen][ SETTINGS ][/COLOR][/B]"
+msgstr ""
+
+msgctxt "#43211"
+msgid "TO USE THIS FEATURE YOU MUST INSTALL AND ENABLE THE  'SERVICE.YT-DLP'  ADDON"
+msgstr "TO USE THIS FEATURE YOU MUST INSTALL AND ENABLE THE  'SERVICE.YT-DLP'  ADDON"
+
+msgctxt "#43209"
+msgid "PLAY FROM YOUTUBE"
+msgstr ""
+
+msgctxt "#43212"
+msgid "[B][COLOR orange][ CONFIGURE ]  :  [/COLOR][/B][COLOR white]YT-DLP[/COLOR]"
+msgstr ""
+
+msgctxt "#43221"
+msgid "PLAY WITH YOUTUBE"
+msgstr ""
+
+msgctxt "#49613"
+msgid "[B][COLOR orange][ RUNTIME ]  :  [/COLOR][/B][COLOR white]RUN EXECUTION TESTS[/COLOR]"
+msgstr ""
+
+msgctxt "#49610"
+msgid "[B][COLOR orange][ RUNTIME ]  :  [/COLOR][/B][COLOR white]HELP AND INFO[/COLOR]"
+msgstr ""
+
+msgctxt "#49611"
+msgid "[COLOR orange]►  RUNTIME  :  [/COLOR][COLOR limegreen]INSTALL [/COLOR][COLOR white] [ DENO ][/COLOR]"
+msgstr ""
+
+msgctxt "#49612"
+msgid "[COLOR orange]►  RUNTIME  :  [/COLOR][COLOR limegreen]INSTALL [/COLOR][COLOR white] [ QUICK-JS ][/COLOR]"
+msgstr ""
+
+msgctxt "#49601"
+msgid "ENABLE JS-RUNTIMES  ( DENO / Q-JS )"
+msgstr ""
+
+msgctxt "#49602"
+msgid "PREFERRED JS-RUNTIME"
+msgstr ""
+
+msgctxt "#49603"
+msgid "[ DENO ]"
+msgstr ""
+
+msgctxt "#49604"
+msgid "[ QUICK-JS ]"
+msgstr ""
+
+msgctxt "#49605"
+msgid "[ BOTH / AUTO ]"
+msgstr ""
+
+msgctxt "#49661"
+msgid "YT-DLP : LOCAL ENGINE  ( BYPASS SERVICE )"
+msgstr ""
+
+msgctxt "#49663"
+msgid "YT-DLP : REMOTE COMPONENTS  ( E-JS SOLVER )"
+msgstr ""
+
+msgctxt "#49665"
+msgid "YT-DLP : PLAYER CLIENTS  ( , )"
+msgstr ""
+
+msgctxt "#49606"
+msgid "[COLOR orange]PATH : [/COLOR][COLOR white]DENO  ( EXEC )[/COLOR]"
+msgstr ""
+
+msgctxt "#49607"
+msgid "[COLOR orange]PATH : [/COLOR][COLOR white]QUICK-JS  ( EXEC )[/COLOR]"
+msgstr ""
+
+msgctxt "#49551"
+msgid "[COLOR orange]PATH : [/COLOR][COLOR white]COOKIES.TXT[/COLOR]"
+msgstr ""
+
+msgctxt "#49701"
+msgid "CONTENT TYPE ( UNLOCKS VIEWS )"
+msgstr ""
+
+msgctxt "#49702"
+msgid "FORCE SPECIFIC VIEW ID"
+msgstr ""
+
+msgctxt "#49703"
+msgid "[ VIDEOS - DEFAULT ]"
+msgstr ""
+
+msgctxt "#49704"
+msgid "[ EPISODES - AF3 ]"
+msgstr ""
+
+msgctxt "#49705"
+msgid "[ MOVIES - POSTER ]"
+msgstr ""
+
+msgctxt "#49120"
+msgid "HIDE AUTO-GENERATED MIXES ( RD PLAYLISTS )"
+msgstr ""
+
+msgctxt "#49111"
+msgid "TO USE THIS FEATURE YOU MUST INSTALL AND ENABLE THE  'SERVICE.SPONSORBLOCK'  ADDON"
+msgstr "TO USE THIS FEATURE YOU MUST INSTALL AND ENABLE THE  'SERVICE.SPONSORBLOCK'  ADDON"
+
+msgctxt "#49110"
+msgid "ENABLE SUPPORT FOR SPONSOR-BLOCK"
+msgstr ""
+
+msgctxt "#49112"
+msgid "[B][COLOR orange][ CONFIGURE ]  :  [/COLOR][/B][COLOR white]SPONSOR-BLOCK[/COLOR]"
+msgstr ""
+
+msgctxt "#43120"
+msgid "ENABLE : HIGH RESOLUTION  ( FANARTS )"
+msgstr ""
+
+msgctxt "#45501"
+msgid "[COLOR white]SUBTITLES  :  AUTOMATIC TRANSLATION[/COLOR]"
+msgstr ""
+
+msgctxt "#45502"
+msgid "TRANSLATION LANGUAGE  ( CS, EN )"
+msgstr "TRANSLATION LANGUAGE  ( CS, EN )"
+
+
+# ============================================================================== #
+# === 4. UI / ADDON / BUTTON ITEMS ============================================= #
+# ============================================================================== #
+
+
+msgctxt "#30000"
+msgid "[B][COLOR orange]| TUBE.ER |[/COLOR]"
+msgstr ""
+
+msgctxt "#30001"
+msgid "[B][COLOR orange]◄ ••• PREVIOUS •• [|[/COLOR][/B]"
+msgstr ""
+
+msgctxt "#30002"
+msgid "[B][COLOR orange]|] ••• NEXT •••• ►[/COLOR][/B]"
+msgstr ""
+
+msgctxt "#90005"
+msgid "[B][COLOR orange]◄  BACK  |[/COLOR]"
+msgstr ""
+
+msgctxt "#90006"
+msgid "[B][COLOR orange]|  NEXT  ►[/COLOR]"
+msgstr ""
+
+msgctxt "#41144"
+msgid "[COLOR orange]|  ►  [/COLOR]"
+msgstr ""
+
+msgctxt "#41145"
+msgid "[COLOR orange]|[/COLOR][COLOR red]  ►  [/COLOR]"
+msgstr ""
+
+msgctxt "#32001"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  FAVOURITES[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32002"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  PLAYLIST[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32003"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  STREAMS[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32004"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  SUBSCRIPTIONS[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32005"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  POPULAR[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32006"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  TRENDING[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32007"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR orange][B]  MUSIC[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32008"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR orange][B]  GAMES[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32009"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR orange][B]  MOVIE[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32010"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  HISTORY[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#32011"
+msgid "[B][COLOR white][[COLOR orange]    SEARCH    [/COLOR][COLOR white]][/COLOR][/B]"
+msgstr ""
+
+msgctxt "#32012"
+msgid "[COLOR orange] ○   ENTER NEW  [ FUCKING ]  NAME   ○ [/COLOR]"
+msgstr ""
+
+msgctxt "#32013"
+msgid "[COLOR orange] ○   SELECT  [ FUCKING ]  PLAYLIST   ○ [/COLOR]"
+msgstr ""
+
+msgctxt "#32014"
+msgid "Unavailable Playlist"
+msgstr ""
+
+msgctxt "#32015"
+msgid "UNKNOWN VIDEO"
+msgstr ""
+
+msgctxt "#32016"
+msgid "Error"
+msgstr ""
+
+msgctxt "#32017"
+msgid "Playlist is empty or could not be loaded from the server."
+msgstr ""
+
+msgctxt "#32018"
+msgid "Select playlist"
+msgstr ""
+
+msgctxt "#32019"
+msgid "YouTube Creator"
+msgstr ""
+
+msgctxt "#32020"
+msgid "Video"
+msgstr ""
+
+msgctxt "#60205"
+msgid "[COLOR orange]✓ [/COLOR]Add to playlist"
+msgstr ""
+
+msgctxt "#60206"
+msgid "[COLOR orange]✗ [/COLOR]Remove from playlist"
+msgstr ""
+
+msgctxt "#60207"
+msgid "UNKNOWN CHANNEL"
+msgstr ""
+
+msgctxt "#60208"
+msgid "[COLOR orange]▷ [/COLOR]Play playlist"
+msgstr ""
+
+msgctxt "#60209"
+msgid "[COLOR orange]⇄ [/COLOR]Play random"
+msgstr ""
+
+msgctxt "#60210"
+msgid "[COLOR orange]⟳ [/COLOR]Reload from server"
+msgstr ""
+
+msgctxt "#60211"
+msgid "[COLOR orange]✐ [/COLOR]Rename playlist"
+msgstr ""
+
+msgctxt "#60212"
+msgid "[COLOR orange]✗ [/COLOR]Delete this playlist"
+msgstr ""
+
+msgctxt "#60213"
+msgid "[COLOR orange]☆ [/COLOR]SET FREQUENCY[COLOR orange] ☆[/COLOR]"
+msgstr ""
+
+msgctxt "#49555"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  RADIO  : [/COLOR][COLOR 80FFB347][UPPERCASE] {} [/UPPERCASE][/COLOR][/B]"
+msgstr ""
+
+msgctxt "#49556"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  RADIO  :  [/COLOR][COLOR orange]NOW-PLAY[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#49557"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  RADIO  :  [/COLOR][COLOR orange]SHUFFLED![/B][/COLOR]"
+msgstr ""
+
+msgctxt "#49558"
+msgid "WARNING  ::  STYLE POOL IS EMPTY - CHECK SETTINGS ..."
+msgstr ""
+
+msgctxt "#49559"
+msgid "ERROR  ::  HTTP  {}"
+msgstr ""
+
+msgctxt "#49560"
+msgid "ERROR  ::  {}"
+msgstr ""
+
+msgctxt "#49562"
+msgid "Timeout : {}"
+msgstr ""
+
+msgctxt "#60101"
+msgid "[COLOR orange]• [/COLOR]Query type  [ {_type_} ]"
+msgstr ""
+
+msgctxt "#60102"
+msgid "[COLOR orange]• [/COLOR]Sort order : {_sort_}"
+msgstr ""
+
+msgctxt "#60103"
+msgid "[COLOR orange]• [/COLOR]Remove item"
+msgstr ""
+
+msgctxt "#60104"
+msgid "[COLOR orange]• [/COLOR]Clear search history"
+msgstr ""
+
+msgctxt "#60201"
+msgid "[COLOR orange]• [/COLOR]Go to channel"
+msgstr ""
+
+msgctxt "#60202"
+msgid "[COLOR orange]• [/COLOR]Add channel to feed"
+msgstr ""
+
+msgctxt "#60203"
+msgid "[COLOR orange]• [/COLOR]Add to favourites"
+msgstr ""
+
+msgctxt "#60204"
+msgid "[COLOR orange]• [/COLOR]View comments"
+msgstr ""
+
+msgctxt "#60301"
+msgid "[COLOR orange]• [/COLOR]Remove channel from feed"
+msgstr ""
+
+msgctxt "#60302"
+msgid "[COLOR orange]• [/COLOR]Clear all channels feed"
+msgstr ""
+
+msgctxt "#30410"
+msgid "[B][COLOR orange][ NEW SEARCH ][/COLOR][/B]"
+msgstr ""
+
+msgctxt "#30110"
+msgid "[COLOR orange]►  MY CHANNELS[/COLOR]"
+msgstr ""
+
+msgctxt "#31200"
+msgid "[COLOR orange]►  LIVE STREAMS[/COLOR]"
+msgstr ""
+
+msgctxt "#31300"
+msgid "[COLOR orange]►  SHORTS[/COLOR]"
+msgstr ""
+
+msgctxt "#30111"
+msgid "[COLOR orange]►  FEED : CHANNELS[/COLOR]"
+msgstr ""
+
+msgctxt "#30120"
+msgid "[COLOR orange]►  SUBSCRIPTIONS[/COLOR]"
+msgstr ""
+
+msgctxt "#30310"
+msgid "[COLOR orange]►  MUSIC[/COLOR]"
+msgstr ""
+
+msgctxt "#30320"
+msgid "[COLOR orange]►  GAMES[/COLOR]"
+msgstr ""
+
+msgctxt "#30330"
+msgid "[COLOR orange]►  MOVIE[/COLOR]"
+msgstr ""
+
+msgctxt "#30514"
+msgid "LIKED VIDEOS"
+msgstr ""
+
+msgctxt "#30504"
+msgid "[COLOR orange]► MY PLAYLISTS[/COLOR]"
+msgstr ""
+
+msgctxt "#31100"
+msgid "[COLOR orange]►  PLAYLISTS[/COLOR]"
+msgstr ""
+
+msgctxt "#43210"
+msgid "[COLOR orange]• [/COLOR]PLAY FROM YOUTUBE"
+msgstr ""
+
+msgctxt "#43220"
+msgid "[COLOR orange]• [/COLOR]PLAY WITH YOUTUBE"
+msgstr ""
+
+msgctxt "#50101"
+msgid "Published {}"
+msgstr ""
+
+msgctxt "#50102"
+msgid "{} views"
+msgstr ""
+
+msgctxt "#50103"
+msgid "{} likes"
+msgstr ""
+
+msgctxt "#50201"
+msgid "{} subscribers"
+msgstr ""
+
+msgctxt "#50301"
+msgid "{} videos"
+msgstr ""
+
+msgctxt "#50302"
+msgid "Last updated {}"
+msgstr ""
+
+msgctxt "#90001"
+msgid "[B][COLOR orange]►[/COLOR]  [COLOR red]THIS ACTION DELETE ALL CONTENT ...[/COLOR] \n\n  [COLOR white] ACTUALLY  [/COLOR][COLOR orange][ FUCKING ][/COLOR]  [COLOR white]CONTINUE ?[/COLOR]"
+msgstr ""
+
+msgctxt "#90002"
+msgid "[COLOR limegreen]INFO[/COLOR]  [ ADDED TO STREAMU  : '{}' ]"
+msgstr ""
+
+msgctxt "#90003"
+msgid "[COLOR limegreen]INFO[/COLOR]  [ SEARCH HISTORY CLEARED ... ]"
+msgstr ""
+
+msgctxt "#90004"
+msgid "To use this feature you must install and enable the following addon : \n\n'{}'"
+msgstr ""
+
+msgctxt "#90007"
+msgid "INSTANCE URL"
+msgstr ""
+
+msgctxt "#90008"
+msgid "USERNAME"
+msgstr ""
+
+msgctxt "#90009"
+msgid "PASSWORD"
+msgstr ""
+
+msgctxt "#90101"
+msgid "No public instance available"
+msgstr ""
+
+msgctxt "#90010"
+msgid "[COLOR limegreen]INFO[/COLOR]  [ VIDEO ADDED TO FAVOURITES ... ]"
+msgstr ""
+
+msgctxt "#90011"
+msgid "Failed to add video to playlist"
+msgstr ""
+
+msgctxt "#90012"
+msgid "Playlist ID is not set. Please set it in the addon settings"
+msgstr ""
+
+msgctxt "#90013"
+msgid "No comments found for this video"
+msgstr ""
+
+msgctxt "#90014"
+msgid "Failed to fetch comments"
+msgstr ""
+
+msgctxt "#49540"
+msgid "[COLOR orange]WARNING[/COLOR]  [ AUTO-DETECT RADIO : MISSING VIDEO ID ... ]"
+msgstr ""
+
+msgctxt "#49541"
+msgid "No recommended videos found for this ID"
+msgstr ""
+
+msgctxt "#49542"
+msgid "Failed to create playlist"
+msgstr ""
+
+msgctxt "#49543"
+msgid "TIMEOUT"
+msgstr ""
+
+msgctxt "#32025"
+msgid "[COLOR orange]WARNING[/COLOR]  [ MISSING VIDEO-ID : NOT PLAYED BY TUBE.ER ... ]"
+msgstr ""
+
+msgctxt "#32024"
+msgid "[COLOR orange] ○   DEEP RUNTIME DIAGNOSTICS   ○ [/COLOR]"
+msgstr ""
+
+msgctxt "#32023"
+msgid "[COLOR orange]FOLDER : [/COLOR]special://.../script.module.js_runtimes/ \n\n[COLOR orange]DENO[/COLOR]  [COLOR white]AVAILABLE  :  [/COLOR]{}\n[COLOR orange]QUICK-JS[/COLOR]  [COLOR white]AVAILABLE  :  [/COLOR]{}\n\n[B][COLOR limegreen]YES[/COLOR][/B][COLOR white] = EXISTS AND HAS EXECUTION RIGHTS IN FLATPAK ...[/COLOR]"
+msgstr ""
+
+msgctxt "#32022"
+msgid " |   RUNTIME SETUP HELP   | "
+msgstr ""
+
+msgctxt "#46000"
+msgid "TTL EXPIRATION : SUBTITLES  ( H )"
+msgstr ""
+
+msgctxt "#46001"
+msgid "SET THE TIME AFTER WHICH OLD SUBTITLES ARE AUTOMATICALLY DELETED. 0 TO DISABLE."
+msgstr ""
+
+
+# ============================================================================== #
+# === 5. HELP TEXTS (XML help= OR DIALOG VIEWER) =============================== #
+# ============================================================================== #
+
+
+msgctxt "#41112"
+msgid "Displays a list of public instances, along with the region the server is hosted in. Selecting one will update the \"Uri\" setting.\nEXAMPLE URL : http://192.168.200.100:3000 \nEXAMPLE URL : https://inv.thepixora.com"
+msgstr ""
+
+msgctxt "#41323"
+msgid "Follow the 'scheme://user:pass@host:port' pattern. \nUse 'socks5' (client side dns resolution) or 'socks5h' (proxy side dns resolution) as the scheme if you want to use a SOCKS proxy."
+msgstr ""
+
+msgctxt "#41142"
+msgid "Limit the number of results returned during instant searching in [ ARCTIC FUSE 3 ] . Lower values significantly speed up search response.\nIn AF3, use this URL as a Multisearch source: plugin://plugin.video.tube_er/?action=af3_search&q= . Keep the final q= so AF3 can append the search term."
+msgstr ""
+
+msgctxt "#49552"
+msgid "To bypass age restrictions, you must provide a  [ cookies.txt ]  file from an 18+ YouTube account. Use a browser extension  ( like 'Get cookies.txt LOCALLY' )  on your PC to export it."
+msgstr ""
+
+msgctxt "#49121"
+msgid "Filters out YouTube automatically generated mixes starting with  [ 'RD' ]  which frequently cause API server errors."
+msgstr ""
+
+msgctxt "#49706"
+msgid "Force a view in ordinary lists with mostly playable items. 0 disables forcing. The search-specific setting takes priority. Widgets and AF3 Multisearch keep their own view."
+msgstr ""
+
+msgctxt "#48111"
+msgid "Specify the name of the local SQLite database file. Restart Kodi after changing it."
+msgstr "Specify the name of the local SQLite database file. Restart Kodi after changing it."
+
+msgctxt "#48211"
+msgid "Time in hours to keep general data like Trending or Popular cached."
+msgstr ""
+
+msgctxt "#48221"
+msgid "Time in hours to keep playlist items cached."
+msgstr ""
+
+msgctxt "#48231"
+msgid "Time in hours to keep channel videos cached."
+msgstr ""
+
+msgctxt "#49662"
+msgid "OFF = VIDEO/AUDIO OSD STREAM SELECT. If enabled, tube_er will load yt-dlp directly instead of calling the external [ service.yt-dlp ]. This is required for EJS solver and [ JS-runtimes ] to work correctly."
+msgstr ""
+
+msgctxt "#49664"
+msgid "Downloads the remote JS solver to decrypt n-challenge signatures. Essential for playing DASH formats and 1080p+ videos."
+msgstr ""
+
+msgctxt "#49666"
+msgid "Use default to include the YouTube clients selected by yt-dlp. Additional clients are comma separated. yt-dlp skips clients that do not support account cookies when signed in."
+msgstr ""
+
+msgctxt "#43121"
+msgid "Upgrade low resolution YouTube thumbnails to sharp HD images. Ideal for Arctic Fuse 3. May slow loading on slower internet connections."
+msgstr ""
+
+# Fast playback source selection
+
+msgctxt "#45700"
+msgid "[COLOR limegreen][    PLAYBACK    ][/COLOR]"
+msgstr ""
+
+msgctxt "#45701"
+msgid "PLAYBACK SOURCE"
+msgstr ""
+
+msgctxt "#45702"
+msgid "Automatic uses your instance and the internal builder first, then local yt-dlp if needed. Subtitles load in the background. Custom format selectors use local yt-dlp."
+msgstr ""
+
+msgctxt "#45703"
+msgid "AUTOMATIC (FAST SERVER, LOCAL FALLBACK)"
+msgstr ""
+
+msgctxt "#45704"
+msgid "SERVER ONLY + INTERNAL BUILDER"
+msgstr ""
+
+msgctxt "#45705"
+msgid "LOCAL YT-DLP + INTERNAL BUILDER"
+msgstr ""
+
+msgctxt "#45706"
+msgid "YT-DLP SERVICE (COMPATIBILITY)"
+msgstr ""
+
+msgctxt "#45707"
+msgid "SERVER RESPONSE TIMEOUT (SECONDS)"
+msgstr ""
+
+msgctxt "#45708"
+msgid "Maximum wait for video metadata before automatic playback tries local extraction."
+msgstr ""
+
+msgctxt "#45709"
+msgid "CHECK SERVER MEDIA BEFORE PLAYBACK"
+msgstr ""
+
+msgctxt "#45710"
+msgid "Checks one byte of video and audio in parallel. Detects unavailable media before starting playback. Disabling saves these requests."
+msgstr ""
+
+# AF3 presentation and local diagnostics
+
+msgctxt "#45800"
+msgid "[COLOR limegreen][    AF3 / METADATA    ][/COLOR]"
+msgstr ""
+
+msgctxt "#45801"
+msgid "CHANNEL AS STUDIO [ SKIN LOGOS ]"
+msgstr ""
+
+msgctxt "#45802"
+msgid "Enable only if you want the skin to look up studio logos using channel names. The author remains available when disabled."
+msgstr ""
+
+msgctxt "#45803"
+msgid "ARCTIC FUSE 3 DIAGNOSTICS"
+msgstr "[COLOR orange]► [/COLOR][COLOR white]ARCTIC FUSE 3 DIAGNOSTICS[/COLOR]"
+
+msgctxt "#45804"
+msgid "LAST PLAYBACK PREPARATION"
+msgstr ""
+
+msgctxt "#45805"
+msgid "LAST AF3 SEARCH"
+msgstr ""
+
+msgctxt "#45806"
+msgid "Session data only. Shows existing operations; opening this view sends no network requests. Playback time measures source preparation, not the first video frame."
+msgstr ""
+
+msgctxt "#45807"
+msgid "No data yet in this session."
+msgstr ""
+
+msgctxt "#45808"
+msgid "Recorded {} seconds ago."
+msgstr ""
+
+msgctxt "#45809"
+msgid "Show the latest playback route, preparation time and AF3 search cache usage. No server checks are performed."
+msgstr ""
+
+msgctxt "#45810"
+msgid "INVIDIOUS SERVER"
+msgstr ""
+
+msgctxt "#45811"
+msgid "LOCAL YT-DLP"
+msgstr ""
+
+msgctxt "#45812"
+msgid "YT-DLP SERVICE"
+msgstr ""
+
+msgctxt "#45813"
+msgid "LOCAL CACHE"
+msgstr ""
+
+msgctxt "#45814"
+msgid "READY"
+msgstr ""
+
+msgctxt "#45815"
+msgid "NO RESULTS"
+msgstr ""
+
+msgctxt "#45816"
+msgid "ERROR"
+msgstr ""
+
+msgctxt "#45817"
+msgid "UNAVAILABLE"
+msgstr ""
+
+# Reversible AF3 menu profiles
+
+msgctxt "#45900"
+msgid "[COLOR limegreen][    MENU PROFILES    ][/COLOR]"
+msgstr ""
+
+msgctxt "#45901"
+msgid "INTERFACE PROFILE"
+msgstr ""
+
+msgctxt "#45902"
+msgid "Custom uses your individual switches. Full shows all available sections; Minimal shows personal lists and search. Widgets only keeps settings and leaves direct widget links working. Music menu shows radio, music trends and regular search; it does not change playback into audio-only. Presets do not overwrite your switches or context menus and do not preload section content. Settings remains visible in presets."
+msgstr ""
+
+msgctxt "#45903"
+msgid "CUSTOM (SWITCHES)"
+msgstr ""
+
+msgctxt "#45904"
+msgid "FULL MENU"
+msgstr ""
+
+msgctxt "#45905"
+msgid "MINIMAL MENU"
+msgstr ""
+
+msgctxt "#45906"
+msgid "WIDGETS ONLY"
+msgstr ""
+
+msgctxt "#45907"
+msgid "MUSIC MENU"
+msgstr ""
+
+msgctxt "#45908"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  RADIOS[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#45909"
+msgid "MUSIC TRENDS"
+msgstr ""
+
+msgctxt "#45910"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  HOME MENU ARTWORK[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#45911"
+msgid "Show artwork for server, radio, watch later, local playlists and music shortcuts in the home menu."
+msgstr ""
+
+# Local playlist library
+
+msgctxt "#46100"
+msgid "LOCAL PLAYLISTS"
+msgstr ""
+
+msgctxt "#46101"
+msgid "[COLOR white]|[/COLOR][COLOR red]  ►[/COLOR][COLOR orange][B]  IMPORT MANAGER[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#46102"
+msgid "ADD PLAYLIST BY LINK"
+msgstr ""
+
+msgctxt "#46103"
+msgid "YOUTUBE / YOUTUBE MUSIC PLAYLIST LINK OR ID"
+msgstr ""
+
+msgctxt "#46104"
+msgid "[COLOR orange]↻ [/COLOR]Refresh saved content"
+msgstr ""
+
+msgctxt "#46105"
+msgid "[COLOR orange]↵ [/COLOR]Rename local playlist"
+msgstr ""
+
+msgctxt "#46106"
+msgid "[COLOR orange]↑ [/COLOR]Move up"
+msgstr ""
+
+msgctxt "#46107"
+msgid "[COLOR orange]↓ [/COLOR]Move down"
+msgstr ""
+
+msgctxt "#46108"
+msgid "[COLOR orange]↗ [/COLOR]Show widget link"
+msgstr ""
+
+msgctxt "#46109"
+msgid "[COLOR orange]✗ [/COLOR]Remove from local library"
+msgstr ""
+
+msgctxt "#46110"
+msgid "LOCAL PLAYLIST NAME"
+msgstr ""
+
+msgctxt "#46111"
+msgid "Remove this saved playlist? YouTube will not be changed."
+msgstr ""
+
+msgctxt "#46112"
+msgid "[COLOR orange]► LIBRARY  : [/COLOR][COLOR white] IMPORT LINKS / BACKUPS[/COLOR]"
+msgstr ""
+
+msgctxt "#46113"
+msgid "[COLOR orange]► LIBRARY  : [/COLOR][COLOR white] EXPORT PLAYLIST BACKUP[/COLOR]"
+msgstr ""
+
+msgctxt "#46114"
+msgid "LIBRARY HELP"
+msgstr ""
+
+msgctxt "#46115"
+msgid "Add a public or unlisted YouTube / YouTube Music playlist by link. Content loads on add or manual Refresh in the playlist context menu. Opening saved lists uses local metadata. Rename, reorder and remove lists locally in their context menu; widget links remain stable. JSON backups include saved videos. TXT/M3U accepts one playlist link or ID per line and needs a manual refresh. Imports preserve existing entries. Private account lists, likes and automatic mixes are not supported. Incomplete or cancelled refreshes keep saved content. Metadata only, no downloaded media."
+msgstr ""
+
+msgctxt "#46116"
+msgid "No saved content yet. Use Refresh in the playlist context menu."
+msgstr ""
+
+msgctxt "#46117"
+msgid "{} saved videos. Refresh manually in the playlist context menu."
+msgstr ""
+
+msgctxt "#46118"
+msgid "Loading playlist from your instance…"
+msgstr ""
+
+msgctxt "#46119"
+msgid "Loaded {} of {} videos"
+msgstr ""
+
+msgctxt "#46120"
+msgid "Refresh failed or the response was incomplete. Previous saved content was kept. Check playlist availability and your instance."
+msgstr ""
+
+msgctxt "#46121"
+msgid "Enter a YouTube / YouTube Music playlist link containing list=, or a playlist ID. Private lists, likes and automatic mixes are not supported."
+msgstr ""
+
+msgctxt "#46122"
+msgid "Added {} playlists. Existing entries were kept. Imported links need a manual refresh before videos appear."
+msgstr ""
+
+msgctxt "#46123"
+msgid "Library backup saved to:"
+msgstr ""
+
+msgctxt "#46124"
+msgid "This playlist is already in your library. Its name and content were kept."
+msgstr ""
+
+msgctxt "#46125"
+msgid "Operation failed. Check the file or storage permissions. Import supports TUBE.ER JSON backups and TXT/M3U playlist links up to 50 MiB."
+msgstr ""
+
+msgctxt "#46126"
+msgid "[COLOR limegreen][    LOCAL LIBRARY    ][/COLOR]"
+msgstr ""
+
+msgctxt "#46127"
+msgid "[B][COLOR orange][ LIBRARY ]  :  [/COLOR][/B][COLOR white]SHOW PLAYLISTS[/COLOR]"
+msgstr ""
+
+msgctxt "#46128"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  LIBRARY[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#46129"
+msgid "[COLOR orange]▷ [/COLOR]Play all"
+msgstr ""
+
+msgctxt "#46130"
+msgid "[COLOR orange]↔ [/COLOR]Play randomly"
+msgstr ""
+
+msgctxt "#46131"
+msgid "No saved videos. Refresh this playlist first."
+msgstr ""
+
+msgctxt "#46132"
+msgid "Preparing playback queue…"
+msgstr ""
+
+msgctxt "#46133"
+msgid "LIBRARY"
+msgstr ""
+
+msgctxt "#46134"
+msgid "[COLOR orange]►[/COLOR] IMPORTS"
+msgstr ""
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49910"
+msgid "[COLOR orange]►[/COLOR] ZMRD|HAUS"
+msgstr "[COLOR orange]►[/COLOR] ZMRD|HAUS"
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49911"
+msgid "[COLOR limegreen][    RECEIVER / CAST    ][/COLOR]"
+msgstr "[COLOR limegreen][    RECEIVER / CAST    ][/COLOR]"
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49912"
+msgid "ENABLE RECEIVER"
+msgstr "ENABLE RECEIVER"
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49913"
+msgid "DEVICE NAME"
+msgstr "DEVICE NAME"
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49914"
+msgid "URL ADDRESS"
+msgstr "URL ADDRESS"
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49915"
+msgid "USERNAME"
+msgstr "USERNAME"
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49916"
+msgid "PASSWORD"
+msgstr "PASSWORD"
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49917"
+msgid "RECEIVER DEVICE ID"
+msgstr "RECEIVER DEVICE ID"
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49918"
+msgid "Enable this device to receive streams through the server. Disabling the receiver leaves playback running; the device disappears within 75 seconds."
+msgstr "Enable this device to receive streams through the server. Disabling the receiver leaves playback running; the device disappears within 75 seconds."
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49919"
+msgid "HOSTNAME is replaced by the short hostname without its domain. You can enter your own name."
+msgstr "HOSTNAME is replaced by the short hostname without its domain. You can enter your own name."
+
+
+# TUBEHAUS :: Native cast receiver setting/help.
+msgctxt "#49920"
+msgid "Use your ZMRD|HAUS account. On the local network, enter 192.168.200.100 or http://192.168.200.100:58080. Use HTTPS away from home."
+msgstr "Use your ZMRD|HAUS account. On the local network, enter 192.168.200.100 or http://192.168.200.100:58080. Use HTTPS away from home."
+
+msgctxt "#49921"
+msgid "RECEIVE STREAMS FROM ALL SERVER ACCOUNTS"
+msgstr "RECEIVE STREAMS FROM ALL SERVER ACCOUNTS"
+
+msgctxt "#49922"
+msgid "Requires server support. Any signed-in account on this server can start a video on this device. With this off, only the linked account can send streams."
+msgstr "Requires server support. Any signed-in account on this server can start a video on this device. With this off, only the linked account can send streams."
+
+msgctxt "#49930"
+msgid "[COLOR orange]► SELECT : [/COLOR][COLOR white]ACTIVE SERVER[/COLOR]"
+msgstr "[COLOR orange]► SELECT : [/COLOR][COLOR white]ACTIVE SERVER[/COLOR]"
+
+msgctxt "#49931"
+msgid "Only the selected server is used. Accounts, library and cache are separate."
+msgstr "Only the selected server is used. Accounts, library and cache are separate."
+
+msgctxt "#49932"
+msgid "INVIDIOUS"
+msgstr "INVIDIOUS"
+
+msgctxt "#49933"
+msgid "ZMRD|HAUS"
+msgstr "ZMRD|HAUS"
+
+msgctxt "#49934"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white]CREATE PLAYLIST[/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white]CREATE PLAYLIST[/COLOR]"
+
+msgctxt "#49935"
+msgid "[COLOR orange]► MANAGE : [/COLOR][COLOR white]ACTIVE SERVER[/COLOR]"
+msgstr "[COLOR orange]► MANAGE : [/COLOR][COLOR white]ACTIVE SERVER[/COLOR]"
+
+msgctxt "#49936"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white]WATCH LATER[/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white]WATCH LATER[/COLOR]"
+
+msgctxt "#49937"
+msgid "[COLOR orange]► MARK : [/COLOR][COLOR white]DISLIKE[/COLOR]"
+msgstr "[COLOR orange]► MARK : [/COLOR][COLOR white]DISLIKE[/COLOR]"
+
+msgctxt "#49938"
+msgid "[COLOR orange]► MOVE : [/COLOR][COLOR white]POSITION (FROM 1)[/COLOR]"
+msgstr "[COLOR orange]► MOVE : [/COLOR][COLOR white]POSITION (FROM 1)[/COLOR]"
+
+msgctxt "#49940"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white]SEND TV / DEVICE[/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white]SEND TV / DEVICE[/COLOR]"
+
+msgctxt "#49941"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white]CONTROL OTHER DEVICE[/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white]CONTROL OTHER DEVICE[/COLOR]"
+
+msgctxt "#49942"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white]EXPORT LIBRARY[/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white]EXPORT LIBRARY[/COLOR]"
+
+msgctxt "#49943"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white]IMPORT LIBRARY / TXT PLAYLIST[/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white]IMPORT LIBRARY / TXT PLAYLIST[/COLOR]"
+
+msgctxt "#49945"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white][B]VERIFY SIGN-IN[/B][/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white][B]VERIFY SIGN-IN[/B][/COLOR]"
+
+msgctxt "#49946"
+msgid "Server operation failed. Check sign-in and selected server."
+msgstr "Server operation failed. Check sign-in and selected server."
+
+msgctxt "#49947"
+msgid "No other devices. Enable receiving on the target device and check its account and sharing settings."
+msgstr "No other devices. Enable receiving on the target device and check its account and sharing settings."
+
+msgctxt "#49948"
+msgid "YOUTUBE VIDEO ID"
+msgstr "YOUTUBE VIDEO ID"
+
+msgctxt "#49949"
+msgid "[COLOR orange]► PLAY / PAUSE[/COLOR]"
+msgstr "[COLOR orange]► PLAY / PAUSE[/COLOR]"
+
+msgctxt "#49950"
+msgid "[COLOR orange]► SEEK BACK : [/COLOR][COLOR white]10 SECONDS[/COLOR]"
+msgstr "[COLOR orange]► SEEK BACK : [/COLOR][COLOR white]10 SECONDS[/COLOR]"
+
+msgctxt "#49951"
+msgid "[COLOR orange]► SEEK FORWARD : [/COLOR][COLOR white]10 SECONDS[/COLOR]"
+msgstr "[COLOR orange]► SEEK FORWARD : [/COLOR][COLOR white]10 SECONDS[/COLOR]"
+
+msgctxt "#49952"
+msgid "[COLOR orange]► SEEK BACK : [/COLOR][COLOR white]60 SECONDS[/COLOR]"
+msgstr "[COLOR orange]► SEEK BACK : [/COLOR][COLOR white]60 SECONDS[/COLOR]"
+
+msgctxt "#49953"
+msgid "[COLOR orange]► SEEK FORWARD : [/COLOR][COLOR white]60 SECONDS[/COLOR]"
+msgstr "[COLOR orange]► SEEK FORWARD : [/COLOR][COLOR white]60 SECONDS[/COLOR]"
+
+msgctxt "#49954"
+msgid "RELATIVE SEEK IN SECONDS (-3600 TO 3600)"
+msgstr "RELATIVE SEEK IN SECONDS (-3600 TO 3600)"
+
+msgctxt "#49955"
+msgid "[COLOR orange]► PAUSE ON DEVICE[/COLOR]"
+msgstr "[COLOR orange]► PAUSE ON DEVICE[/COLOR]"
+
+msgctxt "#49957"
+msgid "ZMRD|HAUS uses its own liked videos list; the Invidious selection is preserved."
+msgstr "ZMRD|HAUS uses its own liked videos list; the Invidious selection is preserved."
+
+msgctxt "#49960"
+msgid "[B][COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white] HUDBA  : [/COLOR][COLOR red] ZMRD|HAUS[/COLOR][/B]"
+msgstr "[B][COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white] HUDBA  : [/COLOR][COLOR red] ZMRD|HAUS[/COLOR][/B]"
+
+msgctxt "#49961"
+msgid "[B][COLOR orange][ SEARCH MUSIC ][/COLOR][/B]"
+msgstr "[B][COLOR orange][ SEARCH MUSIC ][/COLOR][/B]"
+
+msgctxt "#49962"
+msgid "RADIO : SONG / ARTIST"
+msgstr "RADIO : SONG / ARTIST"
+
+msgctxt "#49963"
+msgid "QUICK PICKS : LAST VIDEO"
+msgstr "QUICK PICKS : LAST VIDEO"
+
+msgctxt "#49964"
+msgid "MUSIC PICKS : YOUTUBE"
+msgstr "MUSIC PICKS : YOUTUBE"
+
+msgctxt "#49965"
+msgid "PLAY ALL SONGS"
+msgstr "PLAY ALL SONGS"
+
+msgctxt "#49966"
+msgid "The server returned no radio tracks."
+msgstr "The server returned no radio tracks."
+
+msgctxt "#49968"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white]LIKED VIDEOS[/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white]LIKED VIDEOS[/COLOR]"
+
+msgctxt "#49969"
+msgid "[COLOR orange]►[/COLOR]  [COLOR white]DISLIKED VIDEOS[/COLOR]"
+msgstr "[COLOR orange]►[/COLOR]  [COLOR white]DISLIKED VIDEOS[/COLOR]"
+
+msgctxt "#49970"
+msgid "[COLOR orange]► REMOVE : [/COLOR][COLOR white]VIDEO FROM SERVER HISTORY[/COLOR]"
+msgstr "[COLOR orange]► REMOVE : [/COLOR][COLOR white]VIDEO FROM SERVER HISTORY[/COLOR]"
+
+
+# TUBEHAUS :: Match the original Invidious section and home-menu typography.
+msgctxt "#49971"
+msgid "[COLOR limegreen][    ACTIVE SERVER    ][/COLOR]"
+msgstr "[COLOR limegreen][    ACTIVE SERVER    ][/COLOR]"
+
+
+# TUBEHAUS :: Match the original Invidious section and home-menu typography.
+msgctxt "#49972"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][B][COLOR white]  SERVER  :  [/COLOR][COLOR orange]{0}[/COLOR][/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][B][COLOR white]  SERVER  :  [/COLOR][COLOR orange]{0}[/COLOR][/B]"
+
+
+# TUBEHAUS :: Match the original Invidious section and home-menu typography.
+msgctxt "#49973"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][B][COLOR white]  SERVER  :  [/COLOR][COLOR orange]MANAGEMENT[/COLOR][/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][B][COLOR white]  SERVER  :  [/COLOR][COLOR orange]MANAGEMENT[/COLOR][/B]"
+
+
+# TUBEHAUS :: Match the original Invidious section and home-menu typography.
+msgctxt "#49975"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][B][COLOR white]  WATCH LATER[/COLOR][/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][B][COLOR white]  WATCH LATER[/COLOR][/B]"
+
+msgctxt "#45504"
+msgid "SUBTITLE SOURCE"
+msgstr "SUBTITLE SOURCE"
+
+msgctxt "#45505"
+msgid "AUTO USES THE PLAYBACK SOURCE AND YT-DLP AS A FALLBACK. SERVER AND YOUTUBE MODES USE ONLY THE SELECTED SOURCE."
+msgstr "AUTO USES THE PLAYBACK SOURCE AND YT-DLP AS A FALLBACK. SERVER AND YOUTUBE MODES USE ONLY THE SELECTED SOURCE."
+
+msgctxt "#45506"
+msgid "AUTO (PLAYBACK SOURCE + YT-DLP)"
+msgstr "AUTO (PLAYBACK SOURCE + YT-DLP)"
+
+msgctxt "#45507"
+msgid "ACTIVE SERVER ONLY"
+msgstr "ACTIVE SERVER ONLY"
+
+msgctxt "#45508"
+msgid "YOUTUBE / YT-DLP ONLY"
+msgstr "YOUTUBE / YT-DLP ONLY"
+
+msgctxt "#45509"
+msgid "OFF"
+msgstr "OFF"
+
+msgctxt "#45510"
+msgid "ALLOW ENGLISH FALLBACK"
+msgstr "ALLOW ENGLISH FALLBACK"
+
+msgctxt "#45511"
+msgid "IF THE TARGET LANGUAGE IS UNAVAILABLE, ALLOW YT-DLP TO USE ENGLISH CAPTIONS."
+msgstr "IF THE TARGET LANGUAGE IS UNAVAILABLE, ALLOW YT-DLP TO USE ENGLISH CAPTIONS."
+
+msgctxt "#48240"
+msgid "SERVER CACHE (MIN, 0 = OFF)"
+msgstr "SERVER CACHE (MIN, 0 = OFF)"
+
+msgctxt "#48241"
+msgid "Caches server library, subscriptions, feed, topics and music metadata. Library edits clear this cache. External changes appear after expiry; Refresh or Clear cache loads them immediately. Streams, captions, history, positions and cast polling stay live. The main cache switch also applies."
+msgstr "Caches server library, subscriptions, feed, topics and music metadata. Library edits clear this cache. External changes appear after expiry; Refresh or Clear cache loads them immediately. Streams, captions, history, positions and cast polling stay live. The main cache switch also applies."
+
+msgctxt "#46135"
+msgid "SAVED PLAYLIST WIDGET: LIMIT"
+msgstr "SAVED PLAYLIST WIDGET: LIMIT"
+
+msgctxt "#46136"
+msgid "Applies to saved playlist links with widgets=true. Reads only the requested rows from local SQLite, without server metadata requests or a Next page item. Add or refresh the playlist manually in Library first.\nIn the Library, save a playlist and choose Show widget link in its context menu. Use that link as the AF3 widget source. Template: plugin://plugin.video.tube_er/?action=local_playlist&playlistId=PLAYLIST_ID&widgets=true . The playlist list is available at plugin://plugin.video.tube_er/?action=local_playlists&widgets=true ."
+msgstr "Applies to saved playlist links with widgets=true. Reads only the requested rows from local SQLite, without server metadata requests or a Next page item. Add or refresh the playlist manually in Library first.\nIn the Library, save a playlist and choose Show widget link in its context menu. Use that link as the AF3 widget source. Template: plugin://plugin.video.tube_er/?action=local_playlist&playlistId=PLAYLIST_ID&widgets=true . The playlist list is available at plugin://plugin.video.tube_er/?action=local_playlists&widgets=true ."
+
+msgctxt "#46137"
+msgid "PLAYLIST WIDGET: THUMBNAILS"
+msgstr "PLAYLIST WIDGET: THUMBNAILS"
+
+msgctxt "#46138"
+msgid "Disable to use local addon artwork in saved playlist widgets. Kodi may download remote images when enabled; video metadata always stays local until manual refresh."
+msgstr "Disable to use local addon artwork in saved playlist widgets. Kodi may download remote images when enabled; video metadata always stays local until manual refresh."
+
+msgctxt "#46139"
+msgid "[B][COLOR orange][ OPEN ]  :  [/COLOR][/B][COLOR white]WIDGET PLAYLISTS[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ]  :  [/COLOR][/B][COLOR white]WIDGET PLAYLISTS[/COLOR]"
+
+msgctxt "#48250"
+msgid "Show lyrics (server)"
+msgstr "[COLOR orange]► [/COLOR][COLOR white]SHOW LYRICS (SERVER)[/COLOR]"
+
+msgctxt "#48251"
+msgid "No lyrics found for this recording."
+msgstr "No lyrics found for this recording."
+
+msgctxt "#46140"
+msgid "Save to local library"
+msgstr "[COLOR orange]► [/COLOR][COLOR white]SAVE TO LOCAL LIBRARY[/COLOR]"
+
+msgctxt "#48300"
+msgid "IMAGE QUALITY"
+msgstr "IMAGE QUALITY"
+
+msgctxt "#48301"
+msgid "Selects video thumbnails in directories and during playback. High uses the largest available, balanced targets 640 px and economy 320 px. Small known video thumbnails are replaced with addon artwork when no usable variant exists. Local artwork uses only bundled or local images. Automatic follows the previous high-resolution preference. Reload the directory or reopen the video after a change."
+msgstr "Selects video thumbnails in directories and during playback. High uses the largest available, balanced targets 640 px and economy 320 px. Small known video thumbnails are replaced with addon artwork when no usable variant exists. Local artwork uses only bundled or local images. Automatic follows the previous high-resolution preference. Reload the directory or reopen the video after a change."
+
+msgctxt "#48302"
+msgid "AUTOMATIC (PREVIOUS PREFERENCE)"
+msgstr "AUTOMATIC (PREVIOUS PREFERENCE)"
+
+msgctxt "#48303"
+msgid "HIGH — LARGEST AVAILABLE"
+msgstr "HIGH — LARGEST AVAILABLE"
+
+msgctxt "#48304"
+msgid "BALANCED — TARGET 640 PX"
+msgstr "BALANCED — TARGET 640 PX"
+
+msgctxt "#48305"
+msgid "ECONOMY — TARGET 320 PX"
+msgstr "ECONOMY — TARGET 320 PX"
+
+msgctxt "#48306"
+msgid "LOCAL ADDON ARTWORK"
+msgstr "LOCAL ADDON ARTWORK"
+
+msgctxt "#48307"
+msgid "POSTER STYLE"
+msgstr "POSTER STYLE"
+
+msgctxt "#48308"
+msgid "Portrait uses the addon posters. Thumbnail deliberately uses the video or playlist preview as its poster. Video rows and wide cards have separate artwork and Arctic Fuse 3 square channel cards use the channel avatar. The skin controls cropping and layout."
+msgstr "Portrait uses the addon posters. Thumbnail deliberately uses the video or playlist preview as its poster. Video rows and wide cards have separate artwork and Arctic Fuse 3 square channel cards use the channel avatar. The skin controls cropping and layout."
+
+msgctxt "#48309"
+msgid "PORTRAIT ADDON POSTERS"
+msgstr "PORTRAIT ADDON POSTERS"
+
+msgctxt "#48310"
+msgid "VIDEO / PLAYLIST THUMBNAIL"
+msgstr "VIDEO / PLAYLIST THUMBNAIL"
+
+msgctxt "#48311"
+msgid "BACKGROUND ARTWORK"
+msgstr "BACKGROUND ARTWORK"
+
+msgctxt "#48312"
+msgid "Video background uses an available wide image of at least 960 px in high or balanced mode, with the local addon background as fallback. Addon background always uses the local image. Skin background lets the skin decide. This also applies to legacy fanart properties."
+msgstr "Video background uses an available wide image of at least 960 px in high or balanced mode, with the local addon background as fallback. Addon background always uses the local image. Skin background lets the skin decide. This also applies to legacy fanart properties."
+
+msgctxt "#48313"
+msgid "VIDEO ARTWORK"
+msgstr "VIDEO ARTWORK"
+
+msgctxt "#48314"
+msgid "ADDON BACKGROUND"
+msgstr "ADDON BACKGROUND"
+
+msgctxt "#48315"
+msgid "SKIN BACKGROUND"
+msgstr "SKIN BACKGROUND"
+
+msgctxt "#48316"
+msgid "WIDGET: IMAGE QUALITY"
+msgstr "WIDGET: IMAGE QUALITY"
+
+msgctxt "#48317"
+msgid "Applies to local playlist widget links with widgets=true. Uses stored image variants without fetching metadata. Refresh old snapshots once to save variants. Disabled widget thumbnails and global local-art mode take precedence."
+msgstr "Applies to local playlist widget links with widgets=true. Uses stored image variants without fetching metadata. Refresh old snapshots once to save variants. Disabled widget thumbnails and global local-art mode take precedence."
+
+msgctxt "#48318"
+msgid "USE GENERAL IMAGE QUALITY"
+msgstr "USE GENERAL IMAGE QUALITY"
+
+
+msgctxt "#46160"
+msgid "Saved radios"
+msgstr "[COLOR orange]► [/COLOR][COLOR white]SAVED RADIOS[/COLOR]"
+
+msgctxt "#46161"
+msgid "No unexpired saved radio is available. Generate a radio first."
+msgstr "No unexpired saved radio is available. Generate a radio first."
+
+msgctxt "#46162"
+msgid "Radio playlist cache is disabled."
+msgstr "Radio playlist cache is disabled."
+
+msgctxt "#46163"
+msgid "{title} · {count} tracks · {date}"
+msgstr "{title} · {count} tracks · {date}"
+
+msgctxt "#46164"
+msgid "Saved radio could not be loaded. See the Kodi log for details."
+msgstr "Saved radio could not be loaded. See the Kodi log for details."
+
+msgctxt "#46165"
+msgid "Replay a saved radio in its original order without generating a new mix. Uses the radio cache lifetime and selected server/account."
+msgstr "Replay a saved radio in its original order without generating a new mix. Uses the radio cache lifetime and selected server/account."
+
+
+msgctxt "#46166"
+msgid "The complete playlist could not be prepared (limit: 10,000 videos / 200 pages). The current queue was kept. Check availability and the Kodi log."
+msgstr "The complete playlist could not be prepared (limit: 10,000 videos / 200 pages). The current queue was kept. Check availability and the Kodi log."
+
+msgctxt "#46167"
+msgid "Refresh channel"
+msgstr "[COLOR orange]► [/COLOR][COLOR white]REFRESH CHANNEL[/COLOR]"
+
+msgctxt "#46168"
+msgid "Refresh search results"
+msgstr "[COLOR orange]► [/COLOR][COLOR white]REFRESH SEARCH RESULTS[/COLOR]"
+
+msgctxt "#46169"
+msgid "SEARCH CACHE (MIN, 0 = OFF)"
+msgstr "SEARCH CACHE (MIN, 0 = OFF)"
+
+msgctxt "#46170"
+msgid "Reuses ordinary search and channel-search pages for this server/account, language, region and query. Default: 5 minutes. Use Refresh search results in search history or Clear cache for fresh data. AF3 multisearch uses the general cache lifetime. The main cache switch also applies."
+msgstr "Reuses ordinary search and channel-search pages for this server/account, language, region and query. Default: 5 minutes. Use Refresh search results in search history or Clear cache for fresh data. AF3 multisearch uses the general cache lifetime. The main cache switch also applies."
+
+msgctxt "#46171"
+msgid "Search this channel"
+msgstr "[COLOR orange]► [/COLOR][COLOR white]SEARCH THIS CHANNEL[/COLOR]"
+
+msgctxt "#46172"
+msgid "Search in: {0}"
+msgstr "Search in: {0}"
+
+msgctxt "#46173"
+msgid "Search in this channel is currently unavailable."
+msgstr "Search in this channel is currently unavailable."
+
+msgctxt "#46174"
+msgid "Loading the complete public playlist directly from YouTube…"
+msgstr "Loading the complete public playlist directly from YouTube…"
+
+msgctxt "#46175"
+msgid "Saved {} available videos. {} unavailable items were omitted."
+msgstr "Saved {} available videos. {} unavailable items were omitted."
+
+msgctxt "#46176"
+msgid "LIBRARY VIDEO BACKGROUNDS"
+msgstr "LIBRARY VIDEO BACKGROUNDS"
+
+msgctxt "#46177"
+msgid "Use the selected video's saved background, wide thumbnail or thumbnail in local library playlists and AF3 widgets. Disable to use addon artwork. No extra video metadata requests; Kodi caches the images. Global background and artwork quality settings and the widget thumbnails switch still apply."
+msgstr "Use the selected video's saved background, wide thumbnail or thumbnail in local library playlists and AF3 widgets. Disable to use addon artwork. No extra video metadata requests; Kodi caches the images. Global background and artwork quality settings and the widget thumbnails switch still apply."
+
+msgctxt "#49979"
+msgid "Select the TubeHaus server that owns this link in TUBE.ER."
+msgstr ""
+
+msgctxt "#49980"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  SERVER SWITCH[/B][/COLOR]"
+msgstr ""
+
+msgctxt "#49981"
+msgid "Show the SERVER entry for switching backends in the TUBE.ER main menu."
+msgstr ""
+
+msgctxt "#49982"
+msgid "QUICK PICKS"
+msgstr "QUICK PICKS"
+
+msgctxt "#49983"
+msgid "LISTEN AGAIN"
+msgstr "LISTEN AGAIN"
+
+msgctxt "#49984"
+msgid "LIKED SONGS"
+msgstr "LIKED SONGS"
+
+msgctxt "#49985"
+msgid "No tracks available."
+msgstr "No tracks available."
+
+msgctxt "#49986"
+msgid "The selected server URL is invalid. Correct it in settings."
+msgstr "The selected server URL is invalid. Correct it in settings."
+
+msgctxt "#49987"
+msgid "Could not save the selected server."
+msgstr "Could not save the selected server."
+
+msgctxt "#49988"
+msgid "MUSIC CHARTS"
+msgstr "MUSIC CHARTS"
+
+msgctxt "#49989"
+msgid "TOP 100 MUSIC VIDEOS : CZECHIA"
+msgstr "TOP 100 MUSIC VIDEOS : CZECHIA"
+
+msgctxt "#49990"
+msgid "CHILLED DANCE ANTHEMS"
+msgstr "CHILLED DANCE ANTHEMS"
+
+msgctxt "#49991"
+msgid "FIND GLOBAL CHARTS"
+msgstr "FIND GLOBAL CHARTS"
+
+msgctxt "#49992"
+msgid "FIND CHARTS : SLOVAKIA"
+msgstr "FIND CHARTS : SLOVAKIA"
+
+msgctxt "#49993"
+msgid "FIND CHARTS : GERMANY"
+msgstr "FIND CHARTS : GERMANY"
+
+msgctxt "#49994"
+msgid "Music search is temporarily unavailable."
+msgstr "Music search is temporarily unavailable."
+
+msgctxt "#49995"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  RECOMMENDED[/B][/COLOR]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  RECOMMENDED[/B][/COLOR]"
+
+msgctxt "#49996"
+msgid "RECOMMENDATIONS REFRESH (MINUTES)"
+msgstr "RECOMMENDATIONS REFRESH (MINUTES)"
+
+msgctxt "#49997"
+msgid "Minimum interval between requests for trending videos in recommendations."
+msgstr "Minimum interval between requests for trending videos in recommendations."
+
+msgctxt "#49998"
+msgid "Could not display this music section."
+msgstr "Could not display this music section."
+
+msgctxt "#49999"
+msgid "RADIO : FROM THIS SONG"
+msgstr "RADIO : FROM THIS SONG"
+
+msgctxt "#50000"
+msgid "RECOMMENDED MUSIC"
+msgstr "MUSIC PICKS"
+
+msgctxt "#50001"
+msgid "In Arctic Fuse 3, edit a Home widget and set its source to plugin://plugin.video.tube_er/?action=music_recommendations . The widget shows 20 playable songs by default. Add &limit=15 to change the count. Add &source=tips to use the tracks from All Tips instead of the general music feed."
+msgstr "In Arctic Fuse 3, edit a Home widget and set its source to plugin://plugin.video.tube_er/?action=music_recommendations . The widget shows 20 playable songs by default. Add &limit=15 to change the count."
+
+msgctxt "#50002"
+msgid "No music history yet. Search for a song or play one from Music Picks."
+msgstr "No music history yet. Search for a song or play one from Music Picks."
+
+
+msgctxt "#50003"
+msgid "SHOW SERVER : MANAGEMENT"
+msgstr ""
+
+
+msgctxt "#50004"
+msgid "DOWNLOAD AUDIO TO SERVER"
+msgstr ""
+
+
+msgctxt "#50005"
+msgid "The download was queued on the server."
+msgstr ""
+
+msgctxt "#50006"
+msgid "REFRESH MUSIC RECOMMENDATIONS (HOURS)"
+msgstr ""
+
+msgctxt "#50007"
+msgid "Applies only to the AF3 Recommended Music widget, per server profile. The default is 12 hours. New recommendations load the next time Kodi opens the widget after its cache expires. Use Refresh recommended music now in the context menu to refresh immediately. The music folders, favourites, history, search and home recommendations have their own refresh rules."
+msgstr ""
+
+msgctxt "#50008"
+msgid "REFRESH MUSIC RECOMMENDATIONS NOW"
+msgstr ""
+
+msgctxt "#50009"
+msgid "[B][COLOR orange][ OPEN ]  :  [/COLOR][/B][COLOR white]FAVOURITE SONGS[/COLOR]"
+msgstr ""
+
+msgctxt "#50010"
+msgid "On a track or video, choose Add to favourites in the context menu. Works in music search, recommendations, generated playlists, history, music videos and the AF3 music widget. Uses the active ZMRD|HAUS account. Open a playlist to add its individual tracks."
+msgstr ""
+
+msgctxt "#50011"
+msgid "[B][COLOR orange][ PLAY ]  :  [/COLOR][/B][COLOR white]SHUFFLE ALL TIPS[/COLOR]"
+msgstr ""
+
+msgctxt "#50012"
+msgid "RunPlugin(plugin://plugin.video.tube_er/?action=tubehaus_radio&kind=all_tips&mode=expanded_shuffle)\nPlays the recommended tracks and tracks from all generated playlists in random order. Repeated tracks are played once."
+msgstr ""
+
+msgctxt "#50013"
+msgid "NUMBER OF TRACKS IN THE MUSIC WIDGET"
+msgstr ""
+
+msgctxt "#50014"
+msgid "Default number of tracks in the AF3 Recommended Music widget (1–30). An explicit &limit= in the widget URL overrides this setting."
+msgstr ""
+
+msgctxt "#50015"
+msgid "Show full title"
+msgstr ""
+
+msgctxt "#50016"
+msgid "KODI VIEW ID FOR SEARCH RESULTS"
+msgstr ""
+
+msgctxt "#50017"
+msgid "Normal and channel search only. In AF3 3.5.12, 581 is List Poster and 585 is List Square. The skin must allow that view for the content type. 0 uses the normal add-on rules."
+msgstr ""
+
+msgctxt "#50018"
+msgid "Save playing track to playlist"
+msgstr ""
+
+msgctxt "#50019"
+msgid "[COLOR limegreen][    AF3 VIEWS BY SECTION    ][/COLOR]"
+msgstr ""
+
+msgctxt "#50020"
+msgid "SEARCH RESULTS"
+msgstr ""
+
+msgctxt "#50021"
+msgid "PLAYBACK HISTORY AND LISTEN AGAIN"
+msgstr ""
+
+msgctxt "#50022"
+msgid "STREAM AND SUBSCRIPTIONS"
+msgstr ""
+
+msgctxt "#50023"
+msgid "WATCH LATER"
+msgstr ""
+
+msgctxt "#50024"
+msgid "PLAYLISTS AND FAVOURITES"
+msgstr ""
+
+msgctxt "#50025"
+msgid "RECOMMENDATIONS"
+msgstr ""
+
+msgctxt "#50026"
+msgid "CHANNELS AND ARTISTS"
+msgstr ""
+
+msgctxt "#50027"
+msgid "USE EXISTING SETTINGS"
+msgstr ""
+
+msgctxt "#50028"
+msgid "POSTER LIST"
+msgstr ""
+
+msgctxt "#50029"
+msgid "SQUARE LIST"
+msgstr ""
+
+msgctxt "#50030"
+msgid "The active skin must support this view for the selected content type. Widgets and AF3 multisearch use their own layout."
+msgstr ""
+
+msgctxt "#55201"
+msgid "[B][COLOR orange][ SERVER LOGIN ]  :  [/COLOR][/B][COLOR white]SID COOKIE[/COLOR]"
+msgstr ""
+
+msgctxt "#55200"
+msgid "[COLOR limegreen][    ADVANCED SETTINGS    ][/COLOR]"
+msgstr ""
+
+msgctxt "#55202"
+msgid "[B][COLOR orange][ AF3 ]  :  [/COLOR][/B][COLOR white]DIAGNOSTICS[/COLOR]"
+msgstr "[B][COLOR orange][ AF3 ]  :  [/COLOR][/B][COLOR white]DIAGNOSTICS[/COLOR]"
+
+msgctxt "#55203"
+msgid "[B][COLOR orange][ LIBRARY ]  :  [/COLOR][/B][COLOR white]IMPORT LINKS / BACKUPS[/COLOR]"
+msgstr ""
+
+msgctxt "#55204"
+msgid "[B][COLOR orange][ LIBRARY ]  :  [/COLOR][/B][COLOR white]EXPORT PLAYLIST BACKUP[/COLOR]"
+msgstr ""
+
+msgctxt "#55205"
+msgid "[B][COLOR orange][ OPEN ]  :  [/COLOR][/B][COLOR white]SAVED RADIOS[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ]  :  [/COLOR][/B][COLOR white]SAVED RADIOS[/COLOR]"
+
+msgctxt "#55206"
+msgid "[B][COLOR orange][ OPEN ]  :  [/COLOR][/B][COLOR white]RECOMMENDED MUSIC[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ]  :  [/COLOR][/B][COLOR white]MUSIC PICKS[/COLOR]"
+
+msgctxt "#55300"
+msgid "[COLOR orange]►[/COLOR] STARTER"
+msgstr "[COLOR orange]►[/COLOR] STARTER"
+
+msgctxt "#55301"
+msgid "[B][COLOR limegreen][ DIALOGS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ DIALOGS ][/COLOR][/B]"
+
+msgctxt "#55302"
+msgid "[B][COLOR limegreen][ TOOLS AND MAINTENANCE ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ TOOLS AND MAINTENANCE ][/COLOR][/B]"
+
+msgctxt "#55310"
+msgid "RunScript(plugin.video.tube_er,selectInstance)\n[ SELECT ]  :  PUBLIC INSTANCE"
+msgstr "RunScript(plugin.video.tube_er,selectInstance)\n[ SELECT ]  :  PUBLIC INSTANCE"
+
+msgctxt "#55311"
+msgid "RunScript(plugin.video.tube_er,fetchSid)\n[ SERVER LOGIN ]  :  SID COOKIE"
+msgstr "RunScript(plugin.video.tube_er,fetchSid)\n[ SERVER LOGIN ]  :  SID COOKIE"
+
+msgctxt "#55312"
+msgid "RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&target=liked_playlist_id)\n[ SELECT PLAYLIST ]  :  FAVOURITES"
+msgstr "RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&target=liked_playlist_id)\n[ SELECT PLAYLIST ]  :  FAVOURITES"
+
+msgctxt "#55313"
+msgid "RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&target=play_playlist_id)\n[ SELECT PLAYLIST ]  :  AUTOPLAY"
+msgstr "RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&target=play_playlist_id)\n[ SELECT PLAYLIST ]  :  AUTOPLAY"
+
+msgctxt "#55314"
+msgid "RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&target=play_playlist_id)\n[ SELECT PLAYLIST ]  :  AUTOPLAY"
+msgstr "RunPlugin(plugin://plugin.video.tube_er/?action=select_playlist_dialog&target=play_playlist_id)\n[ SELECT PLAYLIST ]  :  AUTOPLAY"
+
+msgctxt "#55315"
+msgid "RunScript(plugin.video.tube_er,selectLocale)\n[ SELECT ]  :  LANGUAGE"
+msgstr "RunScript(plugin.video.tube_er,selectLocale)\n[ SELECT ]  :  LANGUAGE"
+
+msgctxt "#55316"
+msgid "RunScript(plugin.video.tube_er,selectRegion)\n[ SELECT ]  :  REGION"
+msgstr "RunScript(plugin.video.tube_er,selectRegion)\n[ SELECT ]  :  REGION"
+
+msgctxt "#55317"
+msgid "RunScript(plugin.video.tube_er,clearCache)\n[ CACHE ]  :  CLEAR NOW"
+msgstr "RunScript(plugin.video.tube_er,clearCache)\n[ CACHE ]  :  CLEAR NOW"
+
+msgctxt "#55318"
+msgid "RunPlugin(plugin://plugin.video.tube_er/?action=cached_radio)\n[ OPEN ]  :  SAVED RADIOS"
+msgstr "RunPlugin(plugin://plugin.video.tube_er/?action=cached_radio)\n[ OPEN ]  :  SAVED RADIOS"
+
+msgctxt "#55319"
+msgid "RunScript(plugin.video.tube_er,showDiagnostics)\n[ AF3 ]  :  DIAGNOSTICS"
+msgstr "RunScript(plugin.video.tube_er,showDiagnostics)\n[ AF3 ]  :  DIAGNOSTICS"
+
+msgctxt "#55320"
+msgid "ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=music_recommendations&preview=true,return)\n[ OPEN ]  :  RECOMMENDED MUSIC"
+msgstr "ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=music_recommendations&preview=true,return)\n[ OPEN ]  :  MUSIC PICKS"
+
+msgctxt "#55321"
+msgid "ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=tubehaus_music&kind=likes,return)\n[ OPEN ]  :  FAVOURITE SONGS"
+msgstr "ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=tubehaus_music&kind=likes,return)\n[ OPEN ]  :  FAVOURITE SONGS"
+
+msgctxt "#55322"
+msgid "RunPlugin(plugin://plugin.video.tube_er/?action=tubehaus_radio&kind=all_tips&mode=expanded_shuffle)\n[ PLAY ]  :  SHUFFLE ALL TIPS"
+msgstr "RunPlugin(plugin://plugin.video.tube_er/?action=tubehaus_radio&kind=all_tips&mode=expanded_shuffle)\n[ PLAY ]  :  SHUFFLE ALL TIPS"
+
+msgctxt "#55323"
+msgid "Addon.OpenSettings(service.yt-dlp)\n[ CONFIGURE ]  :  YT-DLP"
+msgstr "Addon.OpenSettings(service.yt-dlp)\n[ CONFIGURE ]  :  YT-DLP"
+
+msgctxt "#55324"
+msgid "ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=local_playlists&widgets=true,return)\n[ OPEN ]  :  WIDGET PLAYLISTS"
+msgstr "ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=local_playlists&widgets=true,return)\n[ OPEN ]  :  WIDGET PLAYLISTS"
+
+msgctxt "#55325"
+msgid "ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=local_playlists,return)\n[ LIBRARY ]  :  SHOW PLAYLISTS"
+msgstr "ActivateWindow(Videos,plugin://plugin.video.tube_er/?action=local_playlists,return)\n[ LIBRARY ]  :  SHOW PLAYLISTS"
+
+msgctxt "#55326"
+msgid "RunPlugin(plugin://plugin.video.tube_er/?action=library_manage&op=import)\n[ LIBRARY ]  :  IMPORT LINKS / BACKUPS"
+msgstr "RunPlugin(plugin://plugin.video.tube_er/?action=library_manage&op=import)\n[ LIBRARY ]  :  IMPORT LINKS / BACKUPS"
+
+msgctxt "#55327"
+msgid "RunPlugin(plugin://plugin.video.tube_er/?action=library_manage&op=export)\n[ LIBRARY ]  :  EXPORT PLAYLIST BACKUP"
+msgstr "RunPlugin(plugin://plugin.video.tube_er/?action=library_manage&op=export)\n[ LIBRARY ]  :  EXPORT PLAYLIST BACKUP"
+
+msgctxt "#55328"
+msgid "RunScript(plugin.video.tube_er,checkRuntimes)\n[ RUNTIME ]  :  RUN EXECUTION TESTS"
+msgstr "RunScript(plugin.video.tube_er,checkRuntimes)\n[ RUNTIME ]  :  RUN EXECUTION TESTS"
+
+msgctxt "#55329"
+msgid "RunScript(plugin.video.tube_er,showRuntimeHelp)\n[ RUNTIME ]  :  HELP AND INFO"
+msgstr "RunScript(plugin.video.tube_er,showRuntimeHelp)\n[ RUNTIME ]  :  HELP AND INFO"
+
+msgctxt "#55330"
+msgid "Addon.OpenSettings(service.sponsorblock)\n[ CONFIGURE ]  :  SPONSOR-BLOCK"
+msgstr "Addon.OpenSettings(service.sponsorblock)\n[ CONFIGURE ]  :  SPONSOR-BLOCK"
+
+msgctxt "#51000"
+msgid "Daily music videos · Global"
+msgstr "Daily music videos · Global"
+
+msgctxt "#51001"
+msgid "Top 100 songs · Global"
+msgstr "Top 100 songs · Global"
+
+msgctxt "#51002"
+msgid "Top 100 songs · UK"
+msgstr "Top 100 songs · UK"
+
+msgctxt "#51003"
+msgid "Top 100 songs · Germany"
+msgstr "Top 100 songs · Germany"
+
+msgctxt "#51004"
+msgid "Top 100 songs · Japan"
+msgstr "Top 100 songs · Japan"
+
+msgctxt "#51005"
+msgid "Top 50 pop videos · US"
+msgstr "Top 50 pop videos · US"
+
+msgctxt "#51006"
+msgid "Top 50 rock videos · US"
+msgstr "Top 50 rock videos · US"
+
+msgctxt "#51007"
+msgid "Top 50 hip-hop videos · US"
+msgstr "Top 50 hip-hop videos · US"
+
+msgctxt "#51008"
+msgid "Top 50 dance videos · US"
+msgstr "Top 50 dance videos · US"
+
+msgctxt "#51009"
+msgid "Top live performances · US"
+msgstr "Top live performances · US"
+
+msgctxt "#51010"
+msgid "DOWNLOADS"
+msgstr "DOWNLOADS"
+
+msgctxt "#51011"
+msgid "Choose audio or video"
+msgstr "Choose audio or video"
+
+msgctxt "#51012"
+msgid "Audio only"
+msgstr "Audio only"
+
+msgctxt "#51013"
+msgid "DOWNLOAD LOCATION"
+msgstr "DOWNLOAD LOCATION"
+
+msgctxt "#51014"
+msgid "ZMRD|HAUS SERVER"
+msgstr "ZMRD|HAUS SERVER"
+
+msgctxt "#51015"
+msgid "THIS KODI DEVICE"
+msgstr "THIS KODI DEVICE"
+
+msgctxt "#51016"
+msgid "SERVER AND DEVICE"
+msgstr "SERVER AND DEVICE"
+
+msgctxt "#51017"
+msgid "AUDIO FORMAT"
+msgstr "AUDIO FORMAT"
+
+msgctxt "#51018"
+msgid "AUDIO BITRATE"
+msgstr "AUDIO BITRATE"
+
+msgctxt "#51019"
+msgid "Highest available"
+msgstr "Highest available"
+
+msgctxt "#51020"
+msgid "SAVED"
+msgstr "SAVED"
+
+msgctxt "#51022"
+msgid "WAITING FOR SERVER DOWNLOAD"
+msgstr "WAITING FOR SERVER DOWNLOAD"
+
+msgctxt "#51023"
+msgid "Download continues on the server"
+msgstr "Download continues on the server"
+
+msgctxt "#51024"
+msgid "DOWNLOADS"
+msgstr "DOWNLOADS"
+
+msgctxt "#51025"
+msgid "PATH : DOWNLOADS"
+msgstr "PATH : DOWNLOADS"
+
+msgctxt "#51026"
+msgid "Used for device or both destinations. Leave empty to save under the add-on profile. Playlist downloads are ZIP files."
+msgstr "Used for device or both destinations. Leave empty to save under the add-on profile. Playlist downloads are ZIP files."
+
+msgctxt "#51027"
+msgid "M4A"
+msgstr "M4A"
+
+msgctxt "#51028"
+msgid "WebM"
+msgstr "WebM"
+
+msgctxt "#51029"
+msgid "Video"
+msgstr "Video"
+
+msgctxt "#51030"
+msgid "VIDEO QUALITY"
+msgstr "VIDEO QUALITY"
+
+msgctxt "#55303"
+msgid "[B][COLOR limegreen][ QUICK ACTIONS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ QUICK ACTIONS ][/COLOR][/B]"
+
+msgctxt "#50031"
+msgid "CONTINUE WATCHING"
+msgstr ""
+
+msgctxt "#50032"
+msgid "LANDSCAPE ROW"
+msgstr ""
+
+msgctxt "#50033"
+msgid "LANDSCAPE WALL"
+msgstr ""
+
+msgctxt "#50034"
+msgid "The move could not be completed. Refresh the playlist and check the position."
+msgstr ""
+
+msgctxt "#50035"
+msgid "SEND PLAYLIST TO DEVICE"
+msgstr ""
+
+msgctxt "#50036"
+msgid "REMOVE FROM CONTINUE WATCHING"
+msgstr ""
+
+msgctxt "#50037"
+msgid "The account changed. Reopen the list and try again."
+msgstr ""
+
+msgctxt "#50038"
+msgid "Remove the saved position and keep the watch history?"
+msgstr ""
+
+# Settings menu: headings, labels and help.
+
+msgctxt "#56005"
+msgid "[COLOR orange]►[/COLOR] CONNECTION"
+msgstr "[COLOR orange]►[/COLOR] CONNECTION"
+
+msgctxt "#56006"
+msgid "[B][COLOR limegreen][ ACTIVE SERVER ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ ACTIVE SERVER ][/COLOR][/B]"
+
+msgctxt "#56007"
+msgid "[B][COLOR limegreen][ INVIDIOUS SERVER ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ INVIDIOUS SERVER ][/COLOR][/B]"
+
+msgctxt "#56008"
+msgid "[B][COLOR limegreen][ NETWORK SETTINGS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ NETWORK SETTINGS ][/COLOR][/B]"
+
+msgctxt "#56009"
+msgid "[B][COLOR limegreen][ PROXY SERVER SETTINGS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ PROXY SERVER SETTINGS ][/COLOR][/B]"
+
+msgctxt "#56010"
+msgid "[B][COLOR limegreen][ TUBEHAUS ACCOUNT ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ TUBEHAUS ACCOUNT ][/COLOR][/B]"
+
+msgctxt "#56011"
+msgid "[B][COLOR limegreen][ RECEIVER / CAST ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ RECEIVER / CAST ][/COLOR][/B]"
+
+msgctxt "#56012"
+msgid "[B][COLOR limegreen][ DOWNLOADS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ DOWNLOADS ][/COLOR][/B]"
+
+msgctxt "#56013"
+msgid "[B][COLOR limegreen][ AUTOPLAY ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ AUTOPLAY ][/COLOR][/B]"
+
+msgctxt "#56014"
+msgid "[COLOR orange]►[/COLOR] INVIDIOUS"
+msgstr "[COLOR orange]►[/COLOR] INVIDIOUS"
+
+msgctxt "#56015"
+msgid "[B][COLOR limegreen][ INVIDIOUS SIGN-IN ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ INVIDIOUS SIGN-IN ][/COLOR][/B]"
+
+msgctxt "#56016"
+msgid "[B][COLOR limegreen][ INVIDIOUS SESSION ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ INVIDIOUS SESSION ][/COLOR][/B]"
+
+msgctxt "#56017"
+msgid "[B][COLOR limegreen][ FAVOURITES PLAYLIST ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ FAVOURITES PLAYLIST ][/COLOR][/B]"
+
+msgctxt "#56018"
+msgid "[COLOR orange]►[/COLOR] SEARCH"
+msgstr "[COLOR orange]►[/COLOR] SEARCH"
+
+msgctxt "#56019"
+msgid "[B][COLOR limegreen][ SEARCH HISTORY ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ SEARCH HISTORY ][/COLOR][/B]"
+
+msgctxt "#56020"
+msgid "[B][COLOR limegreen][ SEARCH LIMITS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ SEARCH LIMITS ][/COLOR][/B]"
+
+msgctxt "#56021"
+msgid "[B][COLOR limegreen][ QUERIES PARAMETERS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ QUERIES PARAMETERS ][/COLOR][/B]"
+
+msgctxt "#56022"
+msgid "[B][COLOR limegreen][ REGIONAL SETTINGS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ REGIONAL SETTINGS ][/COLOR][/B]"
+
+msgctxt "#56023"
+msgid "[COLOR orange]►[/COLOR] PLAYBACK"
+msgstr "[COLOR orange]►[/COLOR] PLAYBACK"
+
+msgctxt "#56024"
+msgid "[B][COLOR limegreen][ PLAYBACK SOURCE ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ PLAYBACK SOURCE ][/COLOR][/B]"
+
+msgctxt "#56025"
+msgid "[B][COLOR limegreen][ MPEG-DASH ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ MPEG-DASH ][/COLOR][/B]"
+
+msgctxt "#56026"
+msgid "[B][COLOR limegreen][ HLS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ HLS ][/COLOR][/B]"
+
+msgctxt "#56027"
+msgid "[B][COLOR limegreen][ VIDEO QUALITY ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ VIDEO QUALITY ][/COLOR][/B]"
+
+msgctxt "#56028"
+msgid "[B][COLOR limegreen][ • LEGACY MPEG-DASH : WITHOUT JAVASCRIPT ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ • LEGACY MPEG-DASH : WITHOUT JAVASCRIPT ][/COLOR][/B]"
+
+msgctxt "#56029"
+msgid "[B][COLOR limegreen][ SUBTITLES & TRANSLATION ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ SUBTITLES & TRANSLATION ][/COLOR][/B]"
+
+msgctxt "#56030"
+msgid "[B][COLOR limegreen][ WATCH HISTORY ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ WATCH HISTORY ][/COLOR][/B]"
+
+msgctxt "#56031"
+msgid "[B][COLOR limegreen][ SPONSORBLOCK ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ SPONSORBLOCK ][/COLOR][/B]"
+
+msgctxt "#56032"
+msgid "[COLOR orange]►[/COLOR] RADIO"
+msgstr "[COLOR orange]►[/COLOR] RADIO"
+
+msgctxt "#56033"
+msgid "[B][COLOR limegreen][ QUEUE LENGTH ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ QUEUE LENGTH ][/COLOR][/B]"
+
+msgctxt "#56034"
+msgid "[B][COLOR limegreen][ MUSIC STYLES ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ MUSIC STYLES ][/COLOR][/B]"
+
+msgctxt "#56035"
+msgid "[B][COLOR limegreen][ SAVED RADIO ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ SAVED RADIO ][/COLOR][/B]"
+
+msgctxt "#56036"
+msgid "[COLOR orange]►[/COLOR] CACHE & DATABASE"
+msgstr "[COLOR orange]►[/COLOR] CACHE & DATABASE"
+
+msgctxt "#56037"
+msgid "[B][COLOR limegreen][ QUICK ACTIONS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ QUICK ACTIONS ][/COLOR][/B]"
+
+msgctxt "#56038"
+msgid "[B][COLOR limegreen][ SQLITE DATABASE ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ SQLITE DATABASE ][/COLOR][/B]"
+
+msgctxt "#56039"
+msgid "[B][COLOR limegreen][ ADD-ON CACHE ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ ADD-ON CACHE ][/COLOR][/B]"
+
+msgctxt "#56040"
+msgid "[B][COLOR limegreen][ CACHE LIFETIMES ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ CACHE LIFETIMES ][/COLOR][/B]"
+
+msgctxt "#56041"
+msgid "[COLOR orange]►[/COLOR] INTERFACE"
+msgstr "[COLOR orange]►[/COLOR] INTERFACE"
+
+msgctxt "#56042"
+msgid "[B][COLOR limegreen][ MENU PROFILES ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ MENU PROFILES ][/COLOR][/B]"
+
+msgctxt "#56043"
+msgid "[B][COLOR limegreen][ WIDGETS & RECOMMENDATIONS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ WIDGETS & RECOMMENDATIONS ][/COLOR][/B]"
+
+msgctxt "#56044"
+msgid "[B][COLOR limegreen][ HOME MENU ITEMS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ HOME MENU ITEMS ][/COLOR][/B]"
+
+msgctxt "#56045"
+msgid "[B][COLOR limegreen][ CONTENT LISTS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ CONTENT LISTS ][/COLOR][/B]"
+
+msgctxt "#56046"
+msgid "[B][COLOR limegreen][ CONTEXT MENU ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ CONTEXT MENU ][/COLOR][/B]"
+
+msgctxt "#56047"
+msgid "[COLOR orange]►[/COLOR] LIBRARY"
+msgstr "[COLOR orange]►[/COLOR] LIBRARY"
+
+msgctxt "#56048"
+msgid "[B][COLOR limegreen][ LIBRARY WIDGETS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ LIBRARY WIDGETS ][/COLOR][/B]"
+
+msgctxt "#56049"
+msgid "[COLOR orange]►[/COLOR] YT-DLP / JS"
+msgstr "[COLOR orange]►[/COLOR] YT-DLP / JS"
+
+msgctxt "#56050"
+msgid "[B][COLOR limegreen][ JAVASCRIPT RUNTIMES ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ JAVASCRIPT RUNTIMES ][/COLOR][/B]"
+
+msgctxt "#56051"
+msgid "[B][COLOR limegreen][ ADVANCED YT-DLP ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ ADVANCED YT-DLP ][/COLOR][/B]"
+
+msgctxt "#56052"
+msgid "[B][COLOR limegreen][ YOUTUBE AGE VERIFICATION ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ YOUTUBE AGE VERIFICATION ][/COLOR][/B]"
+
+msgctxt "#56053"
+msgid "[COLOR orange]►[/COLOR] AF3 VIEWS"
+msgstr "[COLOR orange]►[/COLOR] AF3 VIEWS"
+
+msgctxt "#56054"
+msgid "[B][COLOR limegreen][ DEFAULT VIEW ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ DEFAULT VIEW ][/COLOR][/B]"
+
+msgctxt "#56055"
+msgid "[B][COLOR limegreen][ AF3 VIEWS BY SECTION ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ AF3 VIEWS BY SECTION ][/COLOR][/B]"
+
+msgctxt "#56056"
+msgid "[B][COLOR limegreen][ ARTWORK & BACKGROUNDS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ ARTWORK & BACKGROUNDS ][/COLOR][/B]"
+
+msgctxt "#56057"
+msgid "[B][COLOR limegreen][ AF3 / METADATA ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ AF3 / METADATA ][/COLOR][/B]"
+
+msgctxt "#56058"
+msgid "[COLOR orange]►[/COLOR] SHORTCUTS"
+msgstr "[COLOR orange]►[/COLOR] SHORTCUTS"
+
+msgctxt "#56059"
+msgid "[B][COLOR limegreen][ DIALOGS & LINKS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ DIALOGS & LINKS ][/COLOR][/B]"
+
+msgctxt "#56060"
+msgid "[B][COLOR limegreen][ TOOLS & MANAGEMENT ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ TOOLS & MANAGEMENT ][/COLOR][/B]"
+
+msgctxt "#56061"
+msgid "Account, Cast receiver and downloads for TubeHaus."
+msgstr "Account, Cast receiver and downloads for TubeHaus."
+
+msgctxt "#56062"
+msgid "ACTIVE SERVER"
+msgstr "ACTIVE SERVER"
+
+msgctxt "#56063"
+msgid "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]PUBLIC INSTANCE[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]PUBLIC INSTANCE[/COLOR]"
+
+msgctxt "#56064"
+msgid "Invidious address including http:// or https://."
+msgstr "Invidious address including http:// or https://."
+
+msgctxt "#56065"
+msgid "API PATH"
+msgstr "API PATH"
+
+msgctxt "#56066"
+msgid "Relative path to the Invidious API, usually api/v1."
+msgstr "Relative path to the Invidious API, usually api/v1."
+
+msgctxt "#56067"
+msgid "Routes video through the Invidious proxy instead of connecting directly."
+msgstr "Routes video through the Invidious proxy instead of connecting directly."
+
+msgctxt "#56068"
+msgid "Network response timeout in seconds."
+msgstr "Network response timeout in seconds."
+
+msgctxt "#56069"
+msgid "PROXY [ HTTP ]"
+msgstr "PROXY [ HTTP ]"
+
+msgctxt "#56070"
+msgid "PROXY [ HTTPS ]"
+msgstr "PROXY [ HTTPS ]"
+
+msgctxt "#56071"
+msgid "HTTPS address of the TubeHaus server."
+msgstr "HTTPS address of the TubeHaus server."
+
+msgctxt "#56072"
+msgid "Username for the TubeHaus account."
+msgstr "Username for the TubeHaus account."
+
+msgctxt "#56073"
+msgid "Password for the TubeHaus account. Kodi masks the characters on screen."
+msgstr "Password for the TubeHaus account. Kodi masks the characters on screen."
+
+msgctxt "#56074"
+msgid "STREAM RECEIVER"
+msgstr "STREAM RECEIVER"
+
+msgctxt "#56075"
+msgid "RECEIVE FROM ALL ACCOUNTS"
+msgstr "RECEIVE FROM ALL ACCOUNTS"
+
+msgctxt "#56076"
+msgid "The internal receiver ID is managed automatically."
+msgstr "The internal receiver ID is managed automatically."
+
+msgctxt "#56077"
+msgid "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]DOWNLOAD FOLDER[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]DOWNLOAD FOLDER[/COLOR]"
+
+msgctxt "#56078"
+msgid "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]TUBEHAUS AUTOPLAY PLAYLIST[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]TUBEHAUS AUTOPLAY PLAYLIST[/COLOR]"
+
+msgctxt "#56079"
+msgid "Opens the TubeHaus playlist picker for autoplay."
+msgstr "Opens the TubeHaus playlist picker for autoplay."
+
+msgctxt "#56080"
+msgid "ID of the TubeHaus playlist used for autoplay."
+msgstr "ID of the TubeHaus playlist used for autoplay."
+
+msgctxt "#56081"
+msgid "CONNECT TO SERVER"
+msgstr "CONNECT TO SERVER"
+
+msgctxt "#56082"
+msgid "Enables Invidious account features and private playlists."
+msgstr "Enables Invidious account features and private playlists."
+
+msgctxt "#56083"
+msgid "Username or email for the Invidious account."
+msgstr "Username or email for the Invidious account."
+
+msgctxt "#56084"
+msgid "Password used to obtain a SID from the Invidious server."
+msgstr "Password used to obtain a SID from the Invidious server."
+
+msgctxt "#56085"
+msgid "[B][COLOR orange][ SIGN IN ][/COLOR][/B] [COLOR white]GET SID[/COLOR]"
+msgstr "[B][COLOR orange][ SIGN IN ][/COLOR][/B] [COLOR white]GET SID[/COLOR]"
+
+msgctxt "#56086"
+msgid "Signs in to Invidious and saves the returned SID."
+msgstr "Signs in to Invidious and saves the returned SID."
+
+msgctxt "#56087"
+msgid "Invidious session identifier, entered manually or obtained by signing in."
+msgstr "Invidious session identifier, entered manually or obtained by signing in."
+
+msgctxt "#56088"
+msgid "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]FAVOURITES PLAYLIST[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]FAVOURITES PLAYLIST[/COLOR]"
+
+msgctxt "#56089"
+msgid "Opens the Invidious playlist picker for favourite videos."
+msgstr "Opens the Invidious playlist picker for favourite videos."
+
+msgctxt "#56090"
+msgid "ID of the Invidious playlist used for favourites."
+msgstr "ID of the Invidious playlist used for favourites."
+
+msgctxt "#56091"
+msgid "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]AUTOPLAY PLAYLIST[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]AUTOPLAY PLAYLIST[/COLOR]"
+
+msgctxt "#56092"
+msgid "Opens the Invidious playlist picker for autoplay."
+msgstr "Opens the Invidious playlist picker for autoplay."
+
+msgctxt "#56093"
+msgid "ID of the Invidious playlist used for autoplay."
+msgstr "ID of the Invidious playlist used for autoplay."
+
+msgctxt "#56094"
+msgid "SAVE SEARCH HISTORY"
+msgstr "SAVE SEARCH HISTORY"
+
+msgctxt "#56095"
+msgid "Saves recent queries in the local search history."
+msgstr "Saves recent queries in the local search history."
+
+msgctxt "#56096"
+msgid "TUBE.ER: RESULTS PER PAGE"
+msgstr "TUBE.ER: RESULTS PER PAGE"
+
+msgctxt "#56097"
+msgid "Number of results per page when searching inside the add-on."
+msgstr "Number of results per page when searching inside the add-on."
+
+msgctxt "#56098"
+msgid "AF3: RESULT LIMIT"
+msgstr "AF3: RESULT LIMIT"
+
+msgctxt "#56099"
+msgid "AF3: DELAY (MS)"
+msgstr "AF3: DELAY (MS)"
+
+msgctxt "#56100"
+msgid "Delay before a new AF3 query in milliseconds. Valid cached results skip the delay."
+msgstr "Delay before a new AF3 query in milliseconds. Valid cached results skip the delay."
+
+msgctxt "#56101"
+msgid "Chooses the type of content returned by search."
+msgstr "Chooses the type of content returned by search."
+
+msgctxt "#56102"
+msgid "Chooses the order in which the server returns search results."
+msgstr "Chooses the order in which the server returns search results."
+
+msgctxt "#56103"
+msgid "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]LANGUAGE[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]LANGUAGE[/COLOR]"
+
+msgctxt "#56104"
+msgid "Opens the language picker for server requests."
+msgstr "Opens the language picker for server requests."
+
+msgctxt "#56105"
+msgid "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]REGION[/COLOR]"
+msgstr "[B][COLOR orange][ SELECT ][/COLOR][/B] [COLOR white]REGION[/COLOR]"
+
+msgctxt "#56106"
+msgid "Opens the region picker for search and server listings."
+msgstr "Opens the region picker for search and server listings."
+
+msgctxt "#56107"
+msgid "Internal language code set by the language picker."
+msgstr "Internal language code set by the language picker."
+
+msgctxt "#56108"
+msgid "Shows the current language. Use the language picker to change it."
+msgstr "Shows the current language. Use the language picker to change it."
+
+msgctxt "#56109"
+msgid "Internal region code set by the region picker."
+msgstr "Internal region code set by the region picker."
+
+msgctxt "#56110"
+msgid "Shows the current region. Use the region picker to change it."
+msgstr "Shows the current region. Use the region picker to change it."
+
+msgctxt "#56111"
+msgid "SERVER TIMEOUT (S)"
+msgstr "SERVER TIMEOUT (S)"
+
+msgctxt "#56112"
+msgid "VERIFY STREAM BEFORE PLAYBACK"
+msgstr "VERIFY STREAM BEFORE PLAYBACK"
+
+msgctxt "#56113"
+msgid "ENABLE MPEG-DASH"
+msgstr "ENABLE MPEG-DASH"
+
+msgctxt "#56114"
+msgid "Allows adaptive MPEG-DASH playback when available."
+msgstr "Allows adaptive MPEG-DASH playback when available."
+
+msgctxt "#56115"
+msgid "Maximum resolution for adaptive stream selection."
+msgstr "Maximum resolution for adaptive stream selection."
+
+msgctxt "#56116"
+msgid "PREFER AAC"
+msgstr "PREFER AAC"
+
+msgctxt "#56117"
+msgid "Prefers AAC over Opus audio when selecting HLS."
+msgstr "Prefers AAC over Opus audio when selecting HLS."
+
+msgctxt "#56118"
+msgid "PREFER HLS"
+msgstr "PREFER HLS"
+
+msgctxt "#56119"
+msgid "Prefers an available HLS stream."
+msgstr "Prefers an available HLS stream."
+
+msgctxt "#56120"
+msgid "ASK FOR QUALITY"
+msgstr "ASK FOR QUALITY"
+
+msgctxt "#56121"
+msgid "Opens the quality picker before playback."
+msgstr "Opens the quality picker before playback."
+
+msgctxt "#56122"
+msgid "Default quality when playback starts without a manual selection."
+msgstr "Default quality when playback starts without a manual selection."
+
+msgctxt "#56123"
+msgid "FORMAT SELECTOR"
+msgstr "FORMAT SELECTOR"
+
+msgctxt "#56124"
+msgid "yt-dlp format selector used with custom quality."
+msgstr "yt-dlp format selector used with custom quality."
+
+msgctxt "#56125"
+msgid "AUTOMATIC TRANSLATION"
+msgstr "AUTOMATIC TRANSLATION"
+
+msgctxt "#56126"
+msgid "Enables automatic subtitle translation when available."
+msgstr "Enables automatic subtitle translation when available."
+
+msgctxt "#56127"
+msgid "TRANSLATION LANGUAGE"
+msgstr "TRANSLATION LANGUAGE"
+
+msgctxt "#56128"
+msgid "Translation target as a language code, for example cs or en."
+msgstr "Translation target as a language code, for example cs or en."
+
+msgctxt "#56129"
+msgid "SUBTITLE RETENTION (H)"
+msgstr "SUBTITLE RETENTION (H)"
+
+msgctxt "#56130"
+msgid "SYNC WATCH HISTORY"
+msgstr "SYNC WATCH HISTORY"
+
+msgctxt "#56131"
+msgid "Enables watch history sync; TubeHaus also stores playback positions."
+msgstr "Enables watch history sync; TubeHaus also stores playback positions."
+
+msgctxt "#56132"
+msgid "[B][COLOR orange][ SET ][/COLOR][/B] [COLOR white]SPONSORBLOCK[/COLOR]"
+msgstr "[B][COLOR orange][ SET ][/COLOR][/B] [COLOR white]SPONSORBLOCK[/COLOR]"
+
+msgctxt "#56133"
+msgid "Opens settings for the installed SponsorBlock add-on."
+msgstr "Opens settings for the installed SponsorBlock add-on."
+
+msgctxt "#56134"
+msgid "[COLOR orange]![/COLOR] SPONSORBLOCK REQUIRED"
+msgstr "[COLOR orange]![/COLOR] SPONSORBLOCK REQUIRED"
+
+msgctxt "#56135"
+msgid "Install and enable service.sponsorblock to skip segments."
+msgstr "Install and enable service.sponsorblock to skip segments."
+
+msgctxt "#56136"
+msgid "ENABLE SPONSORBLOCK"
+msgstr "ENABLE SPONSORBLOCK"
+
+msgctxt "#56137"
+msgid "Enables segment skipping through SponsorBlock."
+msgstr "Enables segment skipping through SponsorBlock."
+
+msgctxt "#56138"
+msgid "TRACK COUNT"
+msgstr "TRACK COUNT"
+
+msgctxt "#56139"
+msgid "Sets the number of tracks in a generated music queue."
+msgstr "Sets the number of tracks in a generated music queue."
+
+msgctxt "#56140"
+msgid "RADIO STYLES"
+msgstr "RADIO STYLES"
+
+msgctxt "#56141"
+msgid "Music styles for radio. Separate them with commas."
+msgstr "Music styles for radio. Separate them with commas."
+
+msgctxt "#56142"
+msgid "RANDOM STYLE POOL"
+msgstr "RANDOM STYLE POOL"
+
+msgctxt "#56143"
+msgid "Pool of styles for random music selection. Separate them with commas."
+msgstr "Pool of styles for random music selection. Separate them with commas."
+
+msgctxt "#56144"
+msgid "CACHE RADIO PLAYLISTS"
+msgstr "CACHE RADIO PLAYLISTS"
+
+msgctxt "#56145"
+msgid "Saves generated radio playlists for reuse."
+msgstr "Saves generated radio playlists for reuse."
+
+msgctxt "#56146"
+msgid "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]SAVED RADIO[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]SAVED RADIO[/COLOR]"
+
+msgctxt "#56147"
+msgid "LIFETIME (H)"
+msgstr "LIFETIME (H)"
+
+msgctxt "#56148"
+msgid "How long radio playlists stay cached, in hours."
+msgstr "How long radio playlists stay cached, in hours."
+
+msgctxt "#56149"
+msgid "MAXIMUM PLAYLISTS"
+msgstr "MAXIMUM PLAYLISTS"
+
+msgctxt "#56150"
+msgid "Maximum number of radio playlists kept in the cache."
+msgstr "Maximum number of radio playlists kept in the cache."
+
+msgctxt "#56151"
+msgid "[B][COLOR red][ CLEAR ][/COLOR][/B] [COLOR white]ADD-ON CACHE[/COLOR]"
+msgstr "[B][COLOR red][ CLEAR ][/COLOR][/B] [COLOR white]ADD-ON CACHE[/COLOR]"
+
+msgctxt "#56152"
+msgid "Immediately clears temporary add-on data. The next visit loads it again."
+msgstr "Immediately clears temporary add-on data. The next visit loads it again."
+
+msgctxt "#56153"
+msgid "ENABLE CACHE"
+msgstr "ENABLE CACHE"
+
+msgctxt "#56154"
+msgid "Caches temporary results so the same requests do not have to be repeated."
+msgstr "Caches temporary results so the same requests do not have to be repeated."
+
+msgctxt "#56155"
+msgid "GENERAL CACHE (H)"
+msgstr "GENERAL CACHE (H)"
+
+msgctxt "#56156"
+msgid "PLAYLISTS (H)"
+msgstr "PLAYLISTS (H)"
+
+msgctxt "#56157"
+msgid "CHANNELS (H)"
+msgstr "CHANNELS (H)"
+
+msgctxt "#56158"
+msgid "[B][COLOR orange][ VIEW ][/COLOR][/B] [COLOR white]DIAGNOSTICS[/COLOR]"
+msgstr "[B][COLOR orange][ VIEW ][/COLOR][/B] [COLOR white]DIAGNOSTICS[/COLOR]"
+
+msgctxt "#56159"
+msgid "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]RECOMMENDED MUSIC[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]RECOMMENDED MUSIC[/COLOR]"
+
+msgctxt "#56160"
+msgid "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]FAVOURITE TRACKS[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]FAVOURITE TRACKS[/COLOR]"
+
+msgctxt "#56161"
+msgid "[B][COLOR orange][ PLAY ][/COLOR][/B] [COLOR white]SHUFFLED MUSIC TIPS[/COLOR]"
+msgstr "[B][COLOR orange][ PLAY ][/COLOR][/B] [COLOR white]SHUFFLED MUSIC TIPS[/COLOR]"
+
+msgctxt "#56162"
+msgid "TRACKS IN WIDGET"
+msgstr "TRACKS IN WIDGET"
+
+msgctxt "#56163"
+msgid "MUSIC REFRESH (H)"
+msgstr "MUSIC REFRESH (H)"
+
+msgctxt "#56164"
+msgid "RECOMMENDATION REFRESH (MIN)"
+msgstr "RECOMMENDATION REFRESH (MIN)"
+
+msgctxt "#56165"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : SERVER MANAGEMENT[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : SERVER MANAGEMENT[/B]"
+
+msgctxt "#56166"
+msgid "Shows server management in the home menu. The widgets-only profile hides it."
+msgstr "Shows server management in the home menu. The widgets-only profile hides it."
+
+msgctxt "#56167"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : SERVER SWITCHER[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : SERVER SWITCHER[/B]"
+
+msgctxt "#56168"
+msgid "HOME MENU ARTWORK"
+msgstr "HOME MENU ARTWORK"
+
+msgctxt "#56169"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : LIBRARY[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : LIBRARY[/B]"
+
+msgctxt "#56170"
+msgid "Shows the local library in the custom menu profile."
+msgstr "Shows the local library in the custom menu profile."
+
+msgctxt "#56171"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : RADIO[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : RADIO[/B]"
+
+msgctxt "#56172"
+msgid "Shows radio in the custom menu profile."
+msgstr "Shows radio in the custom menu profile."
+
+msgctxt "#56173"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : CHANNELS[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : CHANNELS[/B]"
+
+msgctxt "#56174"
+msgid "Shows channels in the custom menu profile."
+msgstr "Shows channels in the custom menu profile."
+
+msgctxt "#56175"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : POPULAR[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : POPULAR[/B]"
+
+msgctxt "#56176"
+msgid "Shows popular videos in the custom menu profile."
+msgstr "Shows popular videos in the custom menu profile."
+
+msgctxt "#56177"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : TRENDING[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : TRENDING[/B]"
+
+msgctxt "#56178"
+msgid "Shows trending videos in the custom menu profile."
+msgstr "Shows trending videos in the custom menu profile."
+
+msgctxt "#56179"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : SETTINGS[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : SETTINGS[/B]"
+
+msgctxt "#56180"
+msgid "Shows the settings shortcut in the custom menu profile."
+msgstr "Shows the settings shortcut in the custom menu profile."
+
+msgctxt "#56181"
+msgid "Number of items per page when browsing a playlist."
+msgstr "Number of items per page when browsing a playlist."
+
+msgctxt "#56182"
+msgid "HIDE AUTOMATIC MIXES"
+msgstr "HIDE AUTOMATIC MIXES"
+
+msgctxt "#56183"
+msgid "[B][COLOR orange][ SET ][/COLOR][/B] [COLOR white]YT-DLP[/COLOR]"
+msgstr "[B][COLOR orange][ SET ][/COLOR][/B] [COLOR white]YT-DLP[/COLOR]"
+
+msgctxt "#56184"
+msgid "Opens settings for the installed service.yt-dlp add-on."
+msgstr "Opens settings for the installed service.yt-dlp add-on."
+
+msgctxt "#56185"
+msgid "[COLOR orange]![/COLOR] SERVICE.YT-DLP REQUIRED"
+msgstr "[COLOR orange]![/COLOR] SERVICE.YT-DLP REQUIRED"
+
+msgctxt "#56186"
+msgid "Install and enable service.yt-dlp for direct YouTube playback."
+msgstr "Install and enable service.yt-dlp for direct YouTube playback."
+
+msgctxt "#56187"
+msgid "Shows the direct YouTube playback action in the context menu. Requires service.yt-dlp."
+msgstr "Shows the direct YouTube playback action in the context menu. Requires service.yt-dlp."
+
+msgctxt "#56188"
+msgid "Shows the playback action for the YouTube add-on in the context menu."
+msgstr "Shows the playback action for the YouTube add-on in the context menu."
+
+msgctxt "#56189"
+msgid "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]WIDGET PLAYLISTS[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]WIDGET PLAYLISTS[/COLOR]"
+
+msgctxt "#56190"
+msgid "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]LOCAL LIBRARY[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]LOCAL LIBRARY[/COLOR]"
+
+msgctxt "#56191"
+msgid "[B][COLOR orange][ IMPORT ][/COLOR][/B] [COLOR white]LINKS & BACKUPS[/COLOR]"
+msgstr "[B][COLOR orange][ IMPORT ][/COLOR][/B] [COLOR white]LINKS & BACKUPS[/COLOR]"
+
+msgctxt "#56192"
+msgid "Opens the dialog for importing links or a backup into the local library."
+msgstr "Opens the dialog for importing links or a backup into the local library."
+
+msgctxt "#56193"
+msgid "[B][COLOR orange][ EXPORT ][/COLOR][/B] [COLOR white]PLAYLIST BACKUP[/COLOR]"
+msgstr "[B][COLOR orange][ EXPORT ][/COLOR][/B] [COLOR white]PLAYLIST BACKUP[/COLOR]"
+
+msgctxt "#56194"
+msgid "Opens local library export to create a backup."
+msgstr "Opens local library export to create a backup."
+
+msgctxt "#56195"
+msgid "VIDEOS IN WIDGET"
+msgstr "VIDEOS IN WIDGET"
+
+msgctxt "#56196"
+msgid "VIDEO THUMBNAILS"
+msgstr "VIDEO THUMBNAILS"
+
+msgctxt "#56197"
+msgid "[B][COLOR orange][ TEST ][/COLOR][/B] [COLOR white]JS RUNTIMES[/COLOR]"
+msgstr "[B][COLOR orange][ TEST ][/COLOR][/B] [COLOR white]JS RUNTIMES[/COLOR]"
+
+msgctxt "#56198"
+msgid "Tests available JavaScript runtimes."
+msgstr "Tests available JavaScript runtimes."
+
+msgctxt "#56199"
+msgid "[B][COLOR orange][ VIEW ][/COLOR][/B] [COLOR white]JS RUNTIME HELP[/COLOR]"
+msgstr "[B][COLOR orange][ VIEW ][/COLOR][/B] [COLOR white]JS RUNTIME HELP[/COLOR]"
+
+msgctxt "#56200"
+msgid "Opens the JavaScript runtime help."
+msgstr "Opens the JavaScript runtime help."
+
+msgctxt "#56201"
+msgid "ENABLE JS RUNTIMES"
+msgstr "ENABLE JS RUNTIMES"
+
+msgctxt "#56202"
+msgid "Allows yt-dlp to use JavaScript runtimes during extraction."
+msgstr "Allows yt-dlp to use JavaScript runtimes during extraction."
+
+msgctxt "#56203"
+msgid "PREFERRED JS RUNTIME"
+msgstr "PREFERRED JS RUNTIME"
+
+msgctxt "#56204"
+msgid "Chooses the preferred JavaScript runtime for yt-dlp."
+msgstr "Chooses the preferred JavaScript runtime for yt-dlp."
+
+msgctxt "#56205"
+msgid "REMOTE COMPONENTS"
+msgstr "REMOTE COMPONENTS"
+
+msgctxt "#56206"
+msgid "PLAYER CLIENTS"
+msgstr "PLAYER CLIENTS"
+
+msgctxt "#56207"
+msgid "COOKIES.TXT FILE"
+msgstr "COOKIES.TXT FILE"
+
+msgctxt "#56208"
+msgid "Sets the directory content type used by the skin to select a view."
+msgstr "Sets the directory content type used by the skin to select a view."
+
+msgctxt "#56209"
+msgid "FORCE VIEW ID"
+msgstr "FORCE VIEW ID"
+
+msgctxt "#56210"
+msgid "SEARCH VIEW ID"
+msgstr "SEARCH VIEW ID"
+
+msgctxt "#56211"
+msgid "HISTORY & LISTEN AGAIN"
+msgstr "HISTORY & LISTEN AGAIN"
+
+msgctxt "#56212"
+msgid "CHANNEL AS STUDIO"
+msgstr "CHANNEL AS STUDIO"
+
+msgctxt "#56213"
+msgid "[B][COLOR limegreen][ MENU APPEARANCE ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ MENU APPEARANCE ][/COLOR][/B]"
+
+msgctxt "#56214"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : PLAY FROM YOUTUBE[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : PLAY FROM YOUTUBE[/B]"
+
+msgctxt "#56215"
+msgid "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : PLAY WITH YOUTUBE[/B]"
+msgstr "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR] [B]SHOW : PLAY WITH YOUTUBE[/B]"
+
+msgctxt "#56216"
+msgid "Shows the server switcher in the home menu. The widgets-only profile hides it."
+msgstr "Shows the server switcher in the home menu. The widgets-only profile hides it."
+
+msgctxt "#56220"
+msgid "[B][COLOR limegreen][ DIAGNOSTICS ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ DIAGNOSTICS ][/COLOR][/B]"
+
+msgctxt "#56221"
+msgid "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]PERFORMANCE DIAGNOSTICS[/COLOR]"
+msgstr "[B][COLOR orange][ OPEN ][/COLOR][/B] [COLOR white]PERFORMANCE DIAGNOSTICS[/COLOR]"
+
+msgctxt "#56222"
+msgid "Show recent playback, widget and search timings. Kodi command (e.g. Yatse): RunScript(plugin.video.tube_er,showDiagnostics)"
+msgstr "Show recent playback, widget and search timings. Kodi command (e.g. Yatse): RunScript(plugin.video.tube_er,showDiagnostics)"
+
+msgctxt "#56223"
+msgid "[B][COLOR orange]►[/COLOR] [COLOR white]TUBE.ER  |  PERFORMANCE DIAGNOSTICS[/COLOR][/B]"
+msgstr "[B][COLOR orange]►[/COLOR] [COLOR white]TUBE.ER  |  PERFORMANCE DIAGNOSTICS[/COLOR][/B]"
+
+msgctxt "#56224"
+msgid "LAST WIDGET LOAD"
+msgstr "LAST WIDGET LOAD"
+
+msgctxt "#56225"
+msgid "Waiting for service lock"
+msgstr "Waiting for service lock"
+
+msgctxt "#56226"
+msgid "Server metadata"
+msgstr "Server metadata"
+
+msgctxt "#56227"
+msgid "Stream preparation"
+msgstr "Stream preparation"
+
+msgctxt "#56228"
+msgid "SERVER"
+msgstr "SERVER"
+
+msgctxt "#56229"
+msgid "SUBSCRIPTIONS"
+msgstr "SUBSCRIPTIONS"
+
+msgctxt "#56230"
+msgid "CONTINUE WATCHING"
+msgstr "CONTINUE WATCHING"
+
+msgctxt "#56231"
+msgid "RECOMMENDATIONS"
+msgstr "RECOMMENDATIONS"
+
+msgctxt "#56232"
+msgid "MUSIC RECOMMENDATIONS"
+msgstr "MUSIC RECOMMENDATIONS"
+
+msgctxt "#56233"
+msgid "LOCAL LIBRARY"
+msgstr "LOCAL LIBRARY"
+
+msgctxt "#56234"
+msgid "Current Kodi session. Opening diagnostics sends no requests. Playback shows the last route tried; its elapsed time excludes lock wait and time to first frame. Widget timings cover building the list in TUBE.ER."
+msgstr "Current Kodi session. Opening diagnostics sends no requests. Playback shows the last route tried; its elapsed time excludes lock wait and time to first frame. Widget timings cover building the list in TUBE.ER."
+
+msgctxt "#56235"
+msgid "ENABLE ADD-ON SUBTITLES"
+msgstr "ENABLE ADD-ON SUBTITLES"
+
+msgctxt "#56236"
+msgid "Allow the add-on to download, translate and attach subtitles. On by default; this does not control subtitles provided by Kodi or the stream. A download already in progress may finish, but will not be activated."
+msgstr "Allow the add-on to download, translate and attach subtitles. On by default; this does not control subtitles provided by Kodi or the stream. A download already in progress may finish, but will not be activated."
+
+msgctxt "#56991"
+msgid "[B][COLOR orange][ UPDATE ][/COLOR][/B] [COLOR white]YT-DLP / EJS (STABLE)[/COLOR]"
+msgstr "[B][COLOR orange][ UPDATE ][/COLOR][/B] [COLOR white]YT-DLP / EJS (STABLE)[/COLOR]"
+
+msgctxt "#56992"
+msgid "[B][COLOR orange][ UPDATE ][/COLOR][/B] [COLOR white]YT-DLP / EJS (NIGHTLY)[/COLOR]"
+msgstr "[B][COLOR orange][ UPDATE ][/COLOR][/B] [COLOR white]YT-DLP / EJS (NIGHTLY)[/COLOR]"
+
+msgctxt "#56993"
+msgid "[B][COLOR orange][ RESTORE ][/COLOR][/B] [COLOR white]PREVIOUS YT-DLP / EJS VERSION[/COLOR]"
+msgstr "[B][COLOR orange][ RESTORE ][/COLOR][/B] [COLOR white]PREVIOUS YT-DLP / EJS VERSION[/COLOR]"
+
+msgctxt "#56994"
+msgid "Could not change the yt-dlp release. See the Kodi log for details."
+msgstr ""
+
+
+msgctxt "#56237"
+msgid "[B][COLOR limegreen][ YATSE / CONNECT ][/COLOR][/B]"
+msgstr "[B][COLOR limegreen][ YATSE / CONNECT ][/COLOR][/B]"
+
+msgctxt "#56238"
+msgid "HTTP(S) AUDIO GATEWAY"
+msgstr "HTTP(S) AUDIO GATEWAY"
+
+msgctxt "#56239"
+msgid "HTTPS via reverse proxy or HTTP on private LAN / VPN. Links expire after 24 hours or service restart."
+msgstr "HTTPS via reverse proxy or HTTP on private LAN / VPN. Links expire after 24 hours or service restart."
+
+msgctxt "#56240"
+msgid "PRIMARY AUDIO ORIGIN (HTTP / HTTPS)"
+msgstr "PRIMARY AUDIO ORIGIN (HTTP / HTTPS)"
+
+msgctxt "#56241"
+msgid "GATEWAY BIND ADDRESS (IPv4)"
+msgstr "GATEWAY BIND ADDRESS (IPv4)"
+
+msgctxt "#56242"
+msgid "GATEWAY PORT"
+msgstr "GATEWAY PORT"
+
+
+msgctxt "#56243"
+msgid "[B][COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white] MUSIC  : [/COLOR][COLOR red] YATSE CONNECT[/COLOR][/B]"
+msgstr "[B][COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white] MUSIC  : [/COLOR][COLOR red] YATSE CONNECT[/COLOR][/B]"
+
+msgctxt "#56244"
+msgid "MY PLAYLISTS"
+msgstr "MY PLAYLISTS"
+
+msgctxt "#56245"
+msgid "LIKED TRACKS"
+msgstr "LIKED TRACKS"
+
+msgctxt "#56246"
+msgid "SONG HISTORY"
+msgstr "SONG HISTORY"
+
+msgctxt "#56247"
+msgid "MUSIC FEED / RECOMMENDED"
+msgstr "MUSIC FEED / RECOMMENDED"
+
+msgctxt "#56248"
+msgid "MUSIC CHARTS"
+msgstr "MUSIC CHARTS"
+
+msgctxt "#56249"
+msgid "NEXT TRACKS"
+msgstr "NEXT TRACKS"
+
+msgctxt "#56250"
+msgid "SECONDARY AUDIO ORIGIN (OPTIONAL)"
+msgstr "SECONDARY AUDIO ORIGIN (OPTIONAL)"
+
+msgctxt "#56251"
+msgid "HTTPS / REVERSE PROXY"
+msgstr "HTTPS / REVERSE PROXY"
+
+msgctxt "#56252"
+msgid "HTTP / LAN / WIREGUARD"
+msgstr "HTTP / LAN / WIREGUARD"
+
+msgctxt "#56253"
+msgid "Optional second origin using the other protocol. HTTP must match the private bind IPv4 and gateway port."
+msgstr "Optional second origin using the other protocol. HTTP must match the private bind IPv4 and gateway port."
+
+msgctxt "#56254"
+msgid "SEARCH"
+msgstr "SEARCH"
+
+msgctxt "#56255"
+msgid "SHUFFLE TRACKS"
+msgstr "SHUFFLE TRACKS"
+
+msgctxt "#56256"
+msgid "PLAY TRACKS"
+msgstr "PLAY TRACKS"
+
+msgctxt "#56257"
+msgid "SAVE / FAVOURITES"
+msgstr "SAVE / FAVOURITES"
+
+msgctxt "#56258"
+msgid "LIKE SONG"
+msgstr "LIKE SONG"
+
+msgctxt "#56259"
+msgid "REMOVE FROM LIKED SONGS"
+msgstr "REMOVE FROM LIKED SONGS"
+
+msgctxt "#56260"
+msgid "CREATE PLAYLIST"
+msgstr "CREATE PLAYLIST"
+
+msgctxt "#56261"
+msgid "SAVE A COPY OF THIS PLAYLIST"
+msgstr "SAVE A COPY OF THIS PLAYLIST"
+
+msgctxt "#56262"
+msgid "ADD TO PLAYLIST"
+msgstr "ADD TO PLAYLIST"
+
+msgctxt "#56263"
+msgid "SAVED"
+msgstr "SAVED"
+
+msgctxt "#56264"
+msgid "SAVE FAILED"
+msgstr "SAVE FAILED"
+
+msgctxt "#56265"
+msgid "FEATURED PLAYLISTS"
+msgstr "FEATURED PLAYLISTS"
+
+msgctxt "#56266"
+msgid "ARTIST"
+msgstr "ARTIST"
+
+msgctxt "#56267"
+msgid "ALBUM"
+msgstr "ALBUM"
+
+msgctxt "#56268"
+msgid "NEXT PLAYLISTS"
+msgstr "NEXT PLAYLISTS"
+
+msgctxt "#56269"
+msgid "CANCELLED"
+msgstr "CANCELLED"
+
+msgctxt "#56270"
+msgid "REMOVED FROM LIKED SONGS"
+msgstr "REMOVED FROM LIKED SONGS"
+
+msgctxt "#56271"
+msgid "HAND OFF TO KODI"
+msgstr "HAND OFF TO KODI"
+
+msgctxt "#56272"
+msgid "TRACKS PER PAGE"
+msgstr "TRACKS PER PAGE"
+
+msgctxt "#56273"
+msgid "Number of tracks per page in YATSE CONNECT. Smaller pages may load faster. This does not limit playback of the entire playlist."
+msgstr "Number of tracks per page in YATSE CONNECT. Smaller pages may load faster. This does not limit playback of the entire playlist."
+
+msgctxt "#56274"
+msgid "QUICK PICKS"
+msgstr "QUICK PICKS"
+
+msgctxt "#56275"
+msgid "LISTEN AGAIN"
+msgstr "LISTEN AGAIN"
+
+msgctxt "#56276"
+msgid "RECENT ALBUMS / ARTISTS"
+msgstr "RECENT ALBUMS / ARTISTS"
+
+msgctxt "#56277"
+msgid "RECOMMENDED PLAYLISTS"
+msgstr "RECOMMENDED PLAYLISTS"
+
+msgctxt "#56278"
+msgid "YOUTUBE MUSIC CHARTS"
+msgstr "YOUTUBE MUSIC CHARTS"
+
+msgctxt "#56279"
+msgid "RECENT SEARCHES"
+msgstr "RECENT SEARCHES"
+
+msgctxt "#56280"
+msgid "MUSIC VIDEOS ON YOUTUBE"
+msgstr "MUSIC VIDEOS ON YOUTUBE"
+
+msgctxt "#56281"
+msgid "PLAY A SONG FIRST · SEARCH"
+msgstr "PLAY A SONG FIRST · SEARCH"
+
+msgctxt "#56282"
+msgid "NO SUGGESTIONS · SEARCH"
+msgstr "NO SUGGESTIONS · SEARCH"
+
+msgctxt "#56283"
+msgid "NO RECENT ALBUMS OR ARTISTS · SEARCH"
+msgstr "NO RECENT ALBUMS OR ARTISTS · SEARCH"
+
+msgctxt "#56284"
+msgid "PLAY ALL"
+msgstr "PLAY ALL"
+
+msgctxt "#56285"
+msgid "SHUFFLE ALL"
+msgstr "SHUFFLE ALL"
+
+msgctxt "#56286"
+msgid "MY MUSIC PLAYLISTS"
+msgstr "MY MUSIC PLAYLISTS"
+
+msgctxt "#56287"
+msgid "MUSIC IN THIS VIDEO"
+msgstr "MUSIC IN THIS VIDEO"
+
+msgctxt "#56288"
+msgid "[B][COLOR orange][ ADD ][/COLOR][/B] [COLOR white]YATSE AUDIO SOURCE[/COLOR]"
+msgstr "[B][COLOR orange][ ADD ][/COLOR][/B] [COLOR white]YATSE AUDIO SOURCE[/COLOR]"
+
+msgctxt "#56289"
+msgid "Save the gateway settings first. Adds shared audio paths to sources.xml for Kodi VFS. Existing sources are backed up before changes."
+msgstr "Save the gateway settings first. Adds shared audio paths to sources.xml for Kodi VFS. Existing sources are backed up before changes."
+
+msgctxt "#56290"
+msgid "Audio sources updated. Restart Kodi to load the changes."
+msgstr "Audio sources updated. Restart Kodi to load the changes."
+
+msgctxt "#56291"
+msgid "Audio sources are already shared. No changes needed."
+msgstr "Audio sources are already shared. No changes needed."
+
+msgctxt "#56292"
+msgid "Enable the gateway and save a valid address and port first."
+msgstr "Enable the gateway and save a valid address and port first."
+
+msgctxt "#56293"
+msgid "Could not update sources.xml. Check file permissions, XML and grouped sources."
+msgstr "Could not update sources.xml. Check file permissions, XML and grouped sources."
+
+msgctxt "#56294"
+msgid "UNGROUPED SUBSCRIPTIONS"
+msgstr "UNGROUPED SUBSCRIPTIONS"
+
+msgctxt "#56295"
+msgid "PLAYLIST NAME"
+msgstr "PLAYLIST NAME"
+
+msgctxt "#56296"
+msgid "Use a TXT file with one YouTube video link per line."
+msgstr "Use a TXT file with one YouTube video link per line."
+
+msgctxt "#56297"
+msgid "Import up to 5,000 videos? A playlist of the same name will be merged."
+msgstr "Import up to 5,000 videos? A playlist of the same name will be merged."
+
+msgctxt "#56298"
+msgid "Playlist import completed."
+msgstr "Playlist import completed."
+
+msgctxt "#56299"
+msgid "Playlist could not be saved."
+msgstr "Playlist could not be saved."
+
+msgctxt "#56300"
+msgid "No saved Connect queue for this profile."
+msgstr "No saved Connect queue for this profile."
+
+msgctxt "#56301"
+msgid "Replace the Kodi queue and play track {0} of {1} from {2}:{3:02d}?"
+msgstr "Replace the Kodi queue and play track {0} of {1} from {2}:{3:02d}?"
+
+msgctxt "#56302"
+msgid "FAST M4A PLAYBACK (CHROME MODE)"
+msgstr "FAST M4A PLAYBACK (CHROME MODE)"
+
+msgctxt "#56303"
+msgid "Use the same M4A format as Chrome in Connect. Turn off if a track requires a different M4A format. Restart Kodi after changing this setting."
+msgstr "Use the same M4A format as Chrome in Connect. Turn off if a track requires a different M4A format. Restart Kodi after changing this setting."
